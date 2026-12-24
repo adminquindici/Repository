@@ -51,6 +51,12 @@
   <channel id="Nove.it">
     <display-name lang="it">Nove.it</display-name>
   </channel>
+  <channel id="QVC.it">
+    <display-name lang="it">QVC.it</display-name>
+  </channel>
+  <channel id="RTL102.5TV.it">
+    <display-name lang="it">RTL102.5TV.it</display-name>
+  </channel>
   <channel id="Rai1.it">
     <display-name lang="it">Rai1.it</display-name>
   </channel>
@@ -2450,20 +2456,6 @@ Intanto, House viene a sapere che Amber e Wilson stanno insieme da alcuni mesi. 
   </programme>
   <programme start="20261229060000 +0100" stop="20261229070000 +0100" channel="AlmaTV.it">
     <title lang="it">Dolci tentazioni</title>
-  </programme>
-  <programme start="20261224032500 +0100" stop="20261224033500 +0100" channel="Boing.it">
-    <title lang="it">Lo straordinario mondo di Gumball - I pupazzi</title>
-    <desc lang="it">Gumball è un simpatico gatto blu combina - guai che ogni giorno vive straordinarie avventure assieme a Darwin, l'amico pesciolino. - -</desc>
-    <category lang="it">scoperta e avventura</category>
-    <episode-num system="onscreen">S5 E40</episode-num>
-    <episode-num system="xmltv_ns">4 . 39 . </episode-num>
-  </programme>
-  <programme start="20261224033500 +0100" stop="20261224034500 +0100" channel="Boing.it">
-    <title lang="it">Lo straordinario mondo di Gumball - Il travestimento</title>
-    <desc lang="it">Gumball è un simpatico gatto blu combina - guai che ogni giorno vive straordinarie avventure assieme a Darwin, l'amico pesciolino. - -</desc>
-    <category lang="it">scoperta e avventura</category>
-    <episode-num system="onscreen">S6 E1</episode-num>
-    <episode-num system="xmltv_ns">5 . 0 . </episode-num>
   </programme>
   <programme start="20261224034500 +0100" stop="20261224040000 +0100" channel="Boing.it">
     <title lang="it">Lo straordinario mondo di Gumball - Il bullo sconfitto</title>
@@ -7009,34 +7001,6 @@ Intanto, House viene a sapere che Amber e Wilson stanno insieme da alcuni mesi. 
     <desc lang="it">Quanto vale il tuo intuito? Michelle Hunziker guida Club dell'1%, il game show che mette alla prova logica e ingegno per conquistare un ricco jackpot. - -</desc>
     <category lang="it">talent show</category>
   </programme>
-  <programme start="20261224033000 +0100" stop="20261224033500 +0100" channel="Cartoonito.it">
-    <title lang="it">Simone - Il migliore amico di Simone</title>
-    <desc lang="it">Simone è un coniglietto pieno di energia, dinamico, creativo e birichino, gli piace credere di essere un supereroe mascherandosi da Superconiglio! Di fronte a una difficoltà o a una paura, torna spesso ad essere un piccolo coniglio. E non si vergogna di confidarsi con i suoi genitori e di chiedere loro un consiglio e la loro protezione. - -</desc>
-    <category lang="it">per i bimbi piccoli</category>
-    <episode-num system="onscreen">S1 E25</episode-num>
-    <episode-num system="xmltv_ns">0 . 24 . </episode-num>
-  </programme>
-  <programme start="20261224033500 +0100" stop="20261224034000 +0100" channel="Cartoonito.it">
-    <title lang="it">Simone - Pidocchi</title>
-    <desc lang="it">Simone è un coniglietto pieno di energia, dinamico, creativo e birichino, gli piace credere di essere un supereroe mascherandosi da Superconiglio! Di fronte a una difficoltà o a una paura, torna spesso ad essere un piccolo coniglio. E non si vergogna di confidarsi con i suoi genitori e di chiedere loro un consiglio e la loro protezione. - -</desc>
-    <category lang="it">per i bimbi piccoli</category>
-    <episode-num system="onscreen">S1 E26</episode-num>
-    <episode-num system="xmltv_ns">0 . 25 . </episode-num>
-  </programme>
-  <programme start="20261224034000 +0100" stop="20261224034500 +0100" channel="Cartoonito.it">
-    <title lang="it">Simone - Meglio piccoli</title>
-    <desc lang="it">Simone è un coniglietto pieno di energia, dinamico, creativo e birichino, gli piace credere di essere un supereroe mascherandosi da Superconiglio! Di fronte a una difficoltà o a una paura, torna spesso ad essere un piccolo coniglio. E non si vergogna di confidarsi con i suoi genitori e di chiedere loro un consiglio e la loro protezione. - -</desc>
-    <category lang="it">per i bimbi piccoli</category>
-    <episode-num system="onscreen">S1 E27</episode-num>
-    <episode-num system="xmltv_ns">0 . 26 . </episode-num>
-  </programme>
-  <programme start="20261224034500 +0100" stop="20261224035500 +0100" channel="Cartoonito.it">
-    <title lang="it">Simone - Litigi fra amici</title>
-    <desc lang="it">Simone è un coniglietto pieno di energia, dinamico, creativo e birichino, gli piace credere di essere un supereroe mascherandosi da Superconiglio! Di fronte a una difficoltà o a una paura, torna spesso ad essere un piccolo coniglio. E non si vergogna di confidarsi con i suoi genitori e di chiedere loro un consiglio e la loro protezione. - -</desc>
-    <category lang="it">per i bimbi piccoli</category>
-    <episode-num system="onscreen">S1 E28</episode-num>
-    <episode-num system="xmltv_ns">0 . 27 . </episode-num>
-  </programme>
   <programme start="20261224035500 +0100" stop="20261224040000 +0100" channel="Cartoonito.it">
     <title lang="it">C'erano una volta...gli oggetti - La gomma</title>
     <desc lang="it">Il cartone animato, destinato a un pubblico di bambini e adulti, illustra, con l'aiuto di personaggi animati, il funzionamento del corpo umano. - -</desc>
@@ -11363,13 +11327,6 @@ Intanto, House viene a sapere che Amber e Wilson stanno insieme da alcuni mesi. 
     <episode-num system="onscreen">S1 E50</episode-num>
     <episode-num system="xmltv_ns">0 . 49 . </episode-num>
   </programme>
-  <programme start="20261224025500 +0100" stop="20261224034000 +0100" channel="Cielo.it">
-    <title lang="it">Affari di famiglia</title>
-    <desc lang="it">Arma del passato - Le vicende della famiglia Harrison, proprietaria di un grande banco dei pegni. Rick e' pronto a testare una rara arma del XVIII secolo. - -</desc>
-    <category lang="it" />
-    <episode-num system="onscreen">S16 E1</episode-num>
-    <episode-num system="xmltv_ns">15 . 0 . </episode-num>
-  </programme>
   <programme start="20261224034000 +0100" stop="20261224042000 +0100" channel="Cielo.it">
     <title lang="it">Affari di famiglia</title>
     <desc lang="it">Premiati a cavallo - Mentre Corey punta tutto su un originale trofeo Triple Crown, una reliquia della Guerra Civile e' motivo di scontro tra Rick e un cliente. - -</desc>
@@ -12896,13 +12853,6 @@ Intanto, House viene a sapere che Amber e Wilson stanno insieme da alcuni mesi. 
     <title lang="it">Che ora è?</title>
     <desc lang="it">Padre e figlio, due opposte visioni del mondo. Michele è un giovane laureato in lettere timido e senza ambizioni; suo padre, Raffaele, un avvocato di successo che vorrebbe il meglio per lui: gli offre un attico in centro a Roma, una bella auto, il denaro, tutte "cose" che Michele non apprezza. Ma Raffaele sa davvero cos'è meglio per suo figlio? Che ne sa di Michele, che ha sempre trascurato per il lavoro? Questi due semi - sconosciuti, divisi da un muro di incomunicabilità ma legati da un profondo affetto, troveranno un punto di incontro? - -</desc>
     <category lang="it">drammatico</category>
-  </programme>
-  <programme start="20261224030200 +0100" stop="20261224034700 +0100" channel="Focus.it">
-    <title lang="it">Vietato entrare! - I luoghi piu' segreti del mondo - DMZ</title>
-    <desc lang="it">Uno dei confini più militarizzati del pianeta, tra postazioni di sorveglianza, tunnel segreti e tensioni geopolitiche che persistono dalla Guerra di Corea. - -</desc>
-    <category lang="it">scienza e tecnologia</category>
-    <episode-num system="onscreen">S1 E4</episode-num>
-    <episode-num system="xmltv_ns">0 . 3 . </episode-num>
   </programme>
   <programme start="20261224034700 +0100" stop="20261224043700 +0100" channel="Focus.it">
     <title lang="it">Rottnest island: Il regno dei quokka - S1 Ep1</title>
@@ -15181,10 +15131,6 @@ Un premio oscar per il film che racconta dei difficili rapporti familiari tra Ca
     <title lang="it">Il colore viola</title>
     <desc lang="it">Una donna di colore, dal sud, lotta per ritrovare la sua identità dopo quarant'anni di abusi da parte del padre, e non solo. - -</desc>
   </programme>
-  <programme start="20261224021700 +0100" stop="20261224034200 +0100" channel="Italia1.it">
-    <title lang="it">Un tipo imprevedibile</title>
-    <desc lang="it">Happy Gilmore sogna di diventare un campione di hockey su ghiaccio. Il problema è che non sa giocare e tantomeno pattinare. In compenso è un maestro nel "colpo secco", un lancio fortissimo insegnatogli dal padre. Questo lo porterà ad entrare nel mondo del golf. - -</desc>
-  </programme>
   <programme start="20261224034200 +0100" stop="20261224040300 +0100" channel="Italia1.it">
     <title lang="it">Cose di questo mondo - La maledizione del mostro marino - ii parte</title>
     <desc lang="it">Una strana massa fa breccia nella superficie di un oceano vicino all'Antartide, scatenando le voci di un mostro marino mitologico. - -</desc>
@@ -15837,20 +15783,6 @@ Un premio oscar per il film che racconta dei difficili rapporti familiari tra Ca
     <category lang="it">avventura</category>
     <category lang="it">azione</category>
     <category lang="it">drammatico</category>
-  </programme>
-  <programme start="20261224031200 +0100" stop="20261224033400 +0100" channel="Italia2.it">
-    <title lang="it">Detective conan - Minaccia allo stadio - ii parte</title>
-    <desc lang="it">Le indagini continuano ma tutti sembrano brancolare nel buio. Soltanto Conan pare capirci qualcosa. - -</desc>
-    <category lang="it">anime</category>
-    <episode-num system="onscreen">S2 E11</episode-num>
-    <episode-num system="xmltv_ns">1 . 10 . </episode-num>
-  </programme>
-  <programme start="20261224033400 +0100" stop="20261224035700 +0100" channel="Italia2.it">
-    <title lang="it">Naruto Shippuden - Jiraiya e Kakashi</title>
-    <desc lang="it">Jiraiya ha avuto sin da giovane un debole per le donne e tenta di coinvolgere Orochimaru in un piano per fare colpo su Tsunade, ma senza successo. Jiraiya, Orochimaru e Tsunade discutono dei loro sogni. Tsunade vuole viaggiare per il mondo e giocare d'azzardo, Jiraiyavorrebbe accompagnarla, con grande disappunto di lei, e Orochimaru inizialmente afferma di non avere sogni, ma successivamente, di voler padroneggiare le tecniche ninja e diventare più forte. I tre improvvisamente vengono attaccati dai ninja del Villaggio della Nebbia. Un giovane Kakashi cucina e fa tutte le faccende di casa mentre all'Accademia si nota sempre di più il suo talento. Rin e Obito passano sempre più tempo insieme alui , iniziando a costruire la loro amicizia. - -</desc>
-    <category lang="it">anime</category>
-    <episode-num system="onscreen">S11 E33</episode-num>
-    <episode-num system="xmltv_ns">10 . 32 . </episode-num>
   </programme>
   <programme start="20261224035700 +0100" stop="20261224042000 +0100" channel="Italia2.it">
     <title lang="it">Naruto Shippuden - La storia di Sasuke: L'alba - I parte: Gli umani esplosivi</title>
@@ -20318,13 +20250,6 @@ Arriva cosi'poco dopo il direttore della Sip il quale assicura a Sandra che il c
     <desc lang="it">Chi ha ucciso Pierina Paganelli, la pensionata massacrata con 29 coltellate nel garage del suo condominio a Rimini? Se non è stato Louis Dassilva, assolto in primo grado dopo 694 giorni di carcere, chi può essere stato? Nello speciale di Gaston Zama e Marco Occhipinti, Dassilva e la moglie Valeria Bartolucci raccontano in esclusiva il ritorno alla libertà, mentre Zama ripercorre le indagini con nuovi elementi. - -</desc>
     <category lang="it">factual</category>
   </programme>
-  <programme start="20261224025500 +0100" stop="20261224034500 +0100" channel="Nove.it">
-    <title lang="it">Nudi e crudi (Il signore dei ratti)</title>
-    <desc lang="it">Uno stacanovista e una tipa solitaria trascorreranno 3 settimane nella selvaggia Thailandia. Dovranno lottare con le scimmie e i topi per il cibo: riusciranno a lavorare in squadra? - -</desc>
-    <category lang="it" />
-    <episode-num system="onscreen">S2 E6</episode-num>
-    <episode-num system="xmltv_ns">1 . 5 . </episode-num>
-  </programme>
   <programme start="20261224034500 +0100" stop="20261224044000 +0100" channel="Nove.it">
     <title lang="it">Nudi e crudi (In Guyana)</title>
     <desc lang="it">Una mamma di tre bambini e un esperto berretto verde affrontano le remote paludi della Guyana. Saranno pronti ad affrontare questa avventura? - -</desc>
@@ -20969,6 +20894,294 @@ Arriva cosi'poco dopo il direttore della Sip il quale assicura a Sandra che il c
     <category lang="it" />
     <episode-num system="onscreen">S9 E2</episode-num>
     <episode-num system="xmltv_ns">8 . 1 . </episode-num>
+  </programme>
+  <programme start="20261224060000 +0100" stop="20261225000000 +0100" channel="QVC.it">
+    <title lang="it">EPG non disponibile</title>
+  </programme>
+  <programme start="20261225000000 +0100" stop="20261225020000 +0100" channel="QVC.it">
+    <title lang="it">EPG non disponibile</title>
+  </programme>
+  <programme start="20261225060000 +0100" stop="20261226000000 +0100" channel="QVC.it">
+    <title lang="it">EPG non disponibile</title>
+  </programme>
+  <programme start="20261226000000 +0100" stop="20261226020000 +0100" channel="QVC.it">
+    <title lang="it">EPG non disponibile</title>
+  </programme>
+  <programme start="20261226060000 +0100" stop="20261227000000 +0100" channel="QVC.it">
+    <title lang="it">EPG non disponibile</title>
+  </programme>
+  <programme start="20261227000000 +0100" stop="20261227020000 +0100" channel="QVC.it">
+    <title lang="it">EPG non disponibile</title>
+  </programme>
+  <programme start="20261227060000 +0100" stop="20261228000000 +0100" channel="QVC.it">
+    <title lang="it">EPG non disponibile</title>
+  </programme>
+  <programme start="20261228000000 +0100" stop="20261228020000 +0100" channel="QVC.it">
+    <title lang="it">EPG non disponibile</title>
+  </programme>
+  <programme start="20261228060000 +0100" stop="20261229000000 +0100" channel="QVC.it">
+    <title lang="it">EPG non disponibile</title>
+  </programme>
+  <programme start="20261229000000 +0100" stop="20261229020000 +0100" channel="QVC.it">
+    <title lang="it">EPG non disponibile</title>
+  </programme>
+  <programme start="20261229060000 +0100" stop="20261230000000 +0100" channel="QVC.it">
+    <title lang="it">EPG non disponibile</title>
+  </programme>
+  <programme start="20261224030000 +0100" stop="20261224060000 +0100" channel="RTL102.5TV.it">
+    <title lang="it">Ma la notte no</title>
+    <desc lang="it">Ma la notte no e' il programma del fine settimana di RTL 102.5 dedicato a chi ama fare le ore piccole. Dal sabato al lunedi', dalle 03:00 alle 06:00, spazio ai racconti della notte, agli aneddoti di c - -</desc>
+    <category lang="it" />
+  </programme>
+  <programme start="20261224060000 +0100" stop="20261224090000 +0100" channel="RTL102.5TV.it">
+    <title lang="it">Non Stop News</title>
+    <desc lang="it">Non Stop News e' il magazine di informazione di RTL 102.5, a cura della redazione giornalistica. Attualita', cronaca e approfondimenti, con collegamenti dei corrispondenti dall'Italia e dall'estero e - -</desc>
+    <category lang="it" />
+  </programme>
+  <programme start="20261224090000 +0100" stop="20261224110000 +0100" channel="RTL102.5TV.it">
+    <title lang="it">La Famiglia Giu' Al Nord</title>
+    <desc lang="it">La famiglia giu' al nord e' la famiglia piu' allargata della radiofonia italiana! Dal lunedi' al venerdi', dalle 09:00 alle 11:00, humor, simpatia e la migliore musica di RTL 102.5 accompagnano l'iniz - -</desc>
+    <category lang="it" />
+  </programme>
+  <programme start="20261224110000 +0100" stop="20261224130000 +0100" channel="RTL102.5TV.it">
+    <title lang="it">W l'Italia</title>
+    <desc lang="it">W l'Italia e' il programma di RTL 102.5 che racconta e commenta le notizie dei quotidiani e dei siti internazionali, le tendenze dei social e i principali temi di attualita', sempre con uno sguardo de - -</desc>
+    <category lang="it" />
+  </programme>
+  <programme start="20261224130000 +0100" stop="20261224150000 +0100" channel="RTL102.5TV.it">
+    <title lang="it">Miseria e nobilta'</title>
+    <desc lang="it">Miseria e Nobilta' e' il programma di RTL 102.5 che, dal lunedi' al venerdi', dalle 13:00 alle 15:00, propone due ore di intrattenimento, bella musica e tanta ironia. Ogni intervento affronta un argom - -</desc>
+    <category lang="it" />
+  </programme>
+  <programme start="20261224150000 +0100" stop="20261224170000 +0100" channel="RTL102.5TV.it">
+    <title lang="it">The Flight</title>
+    <desc lang="it">The Flight e' il programma di RTL 102.5 dedicato alla musica e alle novita' del panorama musicale. Dal lunedi' al venerdi', dalle 15:00 alle 17:00, due ore con interviste ad artisti italiani e interna - -</desc>
+    <category lang="it" />
+  </programme>
+  <programme start="20261224170000 +0100" stop="20261224190000 +0100" channel="RTL102.5TV.it">
+    <title lang="it">Password</title>
+    <desc lang="it">Password e' il magazine di attualita' e costume del drive time pomeridiano di RTL 102.5. Dal lunedi' al giovedi', dalle 17:00 alle 19:00, la migliore musica si alterna a curiosita', notizie e aggiorna - -</desc>
+    <category lang="it" />
+  </programme>
+  <programme start="20261224190000 +0100" stop="20261224210000 +0100" channel="RTL102.5TV.it">
+    <title lang="it">Protagonisti</title>
+    <desc lang="it">Protagonisti e' il programma di RTL 102.5 pensato per accompagnare il rientro a casa. Dal lunedi' al venerdi', dalle 19:00 alle 21:00, la fine della giornata e' scandita dalle notizie piu' curiose del - -</desc>
+    <category lang="it" />
+  </programme>
+  <programme start="20261224210000 +0100" stop="20261224230000 +0100" channel="RTL102.5TV.it">
+    <title lang="it">Suite 102.5</title>
+    <desc lang="it">Suite 102.5 e' la suite piu' glamour ed elegante della radiofonia, dove gli ascoltatori hanno le chiavi e sono protagonisti della serata. Dalle 21:00 alle 24:00, intervengono in diretta e si confronta - -</desc>
+    <category lang="it" />
+  </programme>
+  <programme start="20261224230000 +0100" stop="20261225000000 +0100" channel="RTL102.5TV.it">
+    <title lang="it">Santa Messa di Natale</title>
+    <desc lang="it">Il 24 dicembre, in collegamento dalla Cittadella Cielo della comunita' Nuovi Orizzonti di Frosinone, RTL 102.5 celebra il Natale trasmettendo in diretta la Santa Messa della Vigilia. La celebrazione e - -</desc>
+    <category lang="it" />
+  </programme>
+  <programme start="20261225000000 +0100" stop="20261225030000 +0100" channel="RTL102.5TV.it">
+    <title lang="it">I Nottambuli</title>
+    <desc lang="it">I Nottambuli vi tengono compagnia dal lunedi' al venerdi', dalle 00:00 alle 03:00, con tanta bella musica, chiacchiere, sorrisi e la loro inconfondibile ironia. Un appuntamento dedicato alle emozioni, - -</desc>
+    <category lang="it" />
+  </programme>
+  <programme start="20261225030000 +0100" stop="20261225060000 +0100" channel="RTL102.5TV.it">
+    <title lang="it">Crazy Club</title>
+    <desc lang="it">Crazy Club e' il programma storico della notte di RTL 102.5, in onda dal lunedi' al venerdi', dalle 03:00 alle 06:00. E' il punto di riferimento per chi vive e lavora quando il resto del mondo dorme: - -</desc>
+    <category lang="it" />
+  </programme>
+  <programme start="20261225060000 +0100" stop="20261225090000 +0100" channel="RTL102.5TV.it">
+    <title lang="it">Non Stop News</title>
+    <desc lang="it">Non Stop News e' il magazine di informazione di RTL 102.5, a cura della redazione giornalistica. Attualita', cronaca e approfondimenti, con collegamenti dei corrispondenti dall'Italia e dall'estero e - -</desc>
+    <category lang="it" />
+  </programme>
+  <programme start="20261225090000 +0100" stop="20261225110000 +0100" channel="RTL102.5TV.it">
+    <title lang="it">La Famiglia Giu' Al Nord</title>
+    <desc lang="it">La famiglia giu' al nord e' la famiglia piu' allargata della radiofonia italiana! Dal lunedi' al venerdi', dalle 09:00 alle 11:00, humor, simpatia e la migliore musica di RTL 102.5 accompagnano l'iniz - -</desc>
+    <category lang="it" />
+  </programme>
+  <programme start="20261225110000 +0100" stop="20261225130000 +0100" channel="RTL102.5TV.it">
+    <title lang="it">No problem - W l'Italia</title>
+    <desc lang="it">No problem - W l'Italia racconta pregi, difetti e particolarita' degli italiani con simpatica ironia. Dal venerdi' alla domenica, dalle 11:00 alle 13:00, gli spunti per chiacchierare arrivano dagli in - -</desc>
+    <category lang="it" />
+  </programme>
+  <programme start="20261225130000 +0100" stop="20261225150000 +0100" channel="RTL102.5TV.it">
+    <title lang="it">Miseria e nobilta'</title>
+    <desc lang="it">Miseria e Nobilta' e' il programma di RTL 102.5 che, dal lunedi' al venerdi', dalle 13:00 alle 15:00, propone due ore di intrattenimento, bella musica e tanta ironia. Ogni intervento affronta un argom - -</desc>
+    <category lang="it" />
+  </programme>
+  <programme start="20261225150000 +0100" stop="20261225170000 +0100" channel="RTL102.5TV.it">
+    <title lang="it">The Flight</title>
+    <desc lang="it">The Flight e' il programma di RTL 102.5 dedicato alla musica e alle novita' del panorama musicale. Dal lunedi' al venerdi', dalle 15:00 alle 17:00, due ore con interviste ad artisti italiani e interna - -</desc>
+    <category lang="it" />
+  </programme>
+  <programme start="20261225170000 +0100" stop="20261225190000 +0100" channel="RTL102.5TV.it">
+    <title lang="it">Pop around the clock</title>
+    <desc lang="it">Pop around the clock e' la colonna sonora del fine settimana di RTL 102.5. Il venerdi' dalle 17:00 alle 18:00 e il sabato e la domenica dalle 17:00 alle 19:00, la migliore musica accompagna il weekend - -</desc>
+    <category lang="it" />
+  </programme>
+  <programme start="20261225190000 +0100" stop="20261225210000 +0100" channel="RTL102.5TV.it">
+    <title lang="it">Protagonisti</title>
+    <desc lang="it">Protagonisti e' il programma di RTL 102.5 pensato per accompagnare il rientro a casa. Dal lunedi' al venerdi', dalle 19:00 alle 21:00, la fine della giornata e' scandita dalle notizie piu' curiose del - -</desc>
+    <category lang="it" />
+  </programme>
+  <programme start="20261225210000 +0100" stop="20261226000000 +0100" channel="RTL102.5TV.it">
+    <title lang="it">Suite 102.5</title>
+    <desc lang="it">Suite 102.5 e' la suite piu' glamour ed elegante della radiofonia, dove gli ascoltatori hanno le chiavi e sono protagonisti della serata. Dalle 21:00 alle 24:00, intervengono in diretta e si confronta - -</desc>
+    <category lang="it" />
+  </programme>
+  <programme start="20261226000000 +0100" stop="20261226030000 +0100" channel="RTL102.5TV.it">
+    <title lang="it">I Nottambuli</title>
+    <desc lang="it">I Nottambuli vi tengono compagnia dal lunedi' al venerdi', dalle 00:00 alle 03:00, con tanta bella musica, chiacchiere, sorrisi e la loro inconfondibile ironia. Un appuntamento dedicato alle emozioni, - -</desc>
+    <category lang="it" />
+  </programme>
+  <programme start="20261226030000 +0100" stop="20261226060000 +0100" channel="RTL102.5TV.it">
+    <title lang="it">Ma la notte no</title>
+    <desc lang="it">Ma la notte no e' il programma del fine settimana di RTL 102.5 dedicato a chi ama fare le ore piccole. Dal sabato al lunedi', dalle 03:00 alle 06:00, spazio ai racconti della notte, agli aneddoti di c - -</desc>
+    <category lang="it" />
+  </programme>
+  <programme start="20261226060000 +0100" stop="20261226090000 +0100" channel="RTL102.5TV.it">
+    <title lang="it">Non Stop News</title>
+    <desc lang="it">Non Stop News e' il magazine di informazione di RTL 102.5, a cura della redazione giornalistica. Attualita', cronaca e approfondimenti, con collegamenti dei corrispondenti dall'Italia e dall'estero e - -</desc>
+    <category lang="it" />
+  </programme>
+  <programme start="20261226090000 +0100" stop="20261226110000 +0100" channel="RTL102.5TV.it">
+    <title lang="it">Chi c'e' c'e', chi non c'e' non parla</title>
+    <desc lang="it">Chi c'e' c'e', chi non c'e' non parla e' la 'piazza' di RTL 102.5 del weekend: ogni sabato, dalle 09:00 alle 11:00, musica e informazione leggera per accompagnare l'inizio del fine settimana con iro - -</desc>
+    <category lang="it" />
+  </programme>
+  <programme start="20261226110000 +0100" stop="20261226130000 +0100" channel="RTL102.5TV.it">
+    <title lang="it">No problem - W l'Italia</title>
+    <desc lang="it">No problem - W l'Italia racconta pregi, difetti e particolarita' degli italiani con simpatica ironia. Dal venerdi' alla domenica, dalle 11:00 alle 13:00, gli spunti per chiacchierare arrivano dagli in - -</desc>
+    <category lang="it" />
+  </programme>
+  <programme start="20261226130000 +0100" stop="20261226150000 +0100" channel="RTL102.5TV.it">
+    <title lang="it">Hello Weekend</title>
+    <desc lang="it">Hello Weekend e' il programma di RTL 102.5 che accompagna il fine settimana con due ore di intrattenimento e la migliore musica. Spazio anche ai fatti di costume e societa', all'attualita' e alle noti - -</desc>
+    <category lang="it" />
+  </programme>
+  <programme start="20261226150000 +0100" stop="20261226170000 +0100" channel="RTL102.5TV.it">
+    <title lang="it">Mai visto alla radio</title>
+    <desc lang="it">Mai visto alla radio e' l'appuntamento di RTL 102.5 dedicato allo sport. Il sabato e la domenica, dalle 15:00 alle 17:00, aggiornamenti in diretta dagli stadi e una finestra aperta anche sugli altri g - -</desc>
+    <category lang="it" />
+  </programme>
+  <programme start="20261226170000 +0100" stop="20261226190000 +0100" channel="RTL102.5TV.it">
+    <title lang="it">Pop around the clock</title>
+    <desc lang="it">Pop around the clock e' la colonna sonora del fine settimana di RTL 102.5. Il venerdi' dalle 17:00 alle 18:00 e il sabato e la domenica dalle 17:00 alle 19:00, la migliore musica accompagna il weekend - -</desc>
+    <category lang="it" />
+  </programme>
+  <programme start="20261226190000 +0100" stop="20261226210000 +0100" channel="RTL102.5TV.it">
+    <title lang="it">Shaker</title>
+    <desc lang="it">Shaker e' il programma di RTL 102.5 che accompagna l'ora dell'aperitivo con il meglio della playlist dell'emittente, sapientemente shakerato tra ritmo e sound piacevole. Sabato e domenica, dalle 19:00 - -</desc>
+    <category lang="it" />
+  </programme>
+  <programme start="20261226210000 +0100" stop="20261227000000 +0100" channel="RTL102.5TV.it">
+    <title lang="it">Suite 102.5</title>
+    <desc lang="it">Suite 102.5 e' la suite piu' glamour ed elegante della radiofonia, dove gli ascoltatori hanno le chiavi e sono protagonisti della serata. Dalle 21:00 alle 24:00, intervengono in diretta e si confronta - -</desc>
+    <category lang="it" />
+  </programme>
+  <programme start="20261227000000 +0100" stop="20261227030000 +0100" channel="RTL102.5TV.it">
+    <title lang="it">La Discoteca Nazionale</title>
+    <desc lang="it">La Discoteca Nazionale e' l'appuntamento dance di RTL 102.5 che accende la febbre del sabato sera e trasforma auto, case e locali nella piu' grande discoteca d'Italia. Ogni sabato, da mezzanotte alle - -</desc>
+    <category lang="it" />
+  </programme>
+  <programme start="20261227030000 +0100" stop="20261227060000 +0100" channel="RTL102.5TV.it">
+    <title lang="it">Ma la notte no</title>
+    <desc lang="it">Ma la notte no e' il programma del fine settimana di RTL 102.5 dedicato a chi ama fare le ore piccole. Dal sabato al lunedi', dalle 03:00 alle 06:00, spazio ai racconti della notte, agli aneddoti di c - -</desc>
+    <category lang="it" />
+  </programme>
+  <programme start="20261227060000 +0100" stop="20261227090000 +0100" channel="RTL102.5TV.it">
+    <title lang="it">Non Stop News</title>
+    <desc lang="it">Non Stop News e' il magazine di informazione di RTL 102.5, a cura della redazione giornalistica. Attualita', cronaca e approfondimenti, con collegamenti dei corrispondenti dall'Italia e dall'estero e - -</desc>
+    <category lang="it" />
+  </programme>
+  <programme start="20261227090000 +0100" stop="20261227110000 +0100" channel="RTL102.5TV.it">
+    <title lang="it">Chi c'e' c'e', chi non c'e' non parla</title>
+    <desc lang="it">Chi c'e' c'e', chi non c'e' non parla e' la 'piazza' di RTL 102.5 del weekend: ogni sabato, dalle 09:00 alle 11:00, musica e informazione leggera per accompagnare l'inizio del fine settimana con iro - -</desc>
+    <category lang="it" />
+  </programme>
+  <programme start="20261227110000 +0100" stop="20261227130000 +0100" channel="RTL102.5TV.it">
+    <title lang="it">No problem - W l'Italia</title>
+    <desc lang="it">No problem - W l'Italia racconta pregi, difetti e particolarita' degli italiani con simpatica ironia. Dal venerdi' alla domenica, dalle 11:00 alle 13:00, gli spunti per chiacchierare arrivano dagli in - -</desc>
+    <category lang="it" />
+  </programme>
+  <programme start="20261227130000 +0100" stop="20261227150000 +0100" channel="RTL102.5TV.it">
+    <title lang="it">Hello Weekend</title>
+    <desc lang="it">Hello Weekend e' il programma di RTL 102.5 che accompagna il fine settimana con due ore di intrattenimento e la migliore musica. Spazio anche ai fatti di costume e societa', all'attualita' e alle noti - -</desc>
+    <category lang="it" />
+  </programme>
+  <programme start="20261227150000 +0100" stop="20261227170000 +0100" channel="RTL102.5TV.it">
+    <title lang="it">Mai visto alla radio</title>
+    <desc lang="it">Mai visto alla radio e' l'appuntamento di RTL 102.5 dedicato allo sport. Il sabato e la domenica, dalle 15:00 alle 17:00, aggiornamenti in diretta dagli stadi e una finestra aperta anche sugli altri g - -</desc>
+    <category lang="it" />
+  </programme>
+  <programme start="20261227170000 +0100" stop="20261227190000 +0100" channel="RTL102.5TV.it">
+    <title lang="it">Pop around the clock</title>
+    <desc lang="it">Pop around the clock e' la colonna sonora del fine settimana di RTL 102.5. Il venerdi' dalle 17:00 alle 18:00 e il sabato e la domenica dalle 17:00 alle 19:00, la migliore musica accompagna il weekend - -</desc>
+    <category lang="it" />
+  </programme>
+  <programme start="20261227190000 +0100" stop="20261227210000 +0100" channel="RTL102.5TV.it">
+    <title lang="it">Shaker</title>
+    <desc lang="it">Shaker e' il programma di RTL 102.5 che accompagna l'ora dell'aperitivo con il meglio della playlist dell'emittente, sapientemente shakerato tra ritmo e sound piacevole. Sabato e domenica, dalle 19:00 - -</desc>
+    <category lang="it" />
+  </programme>
+  <programme start="20261227210000 +0100" stop="20261228000000 +0100" channel="RTL102.5TV.it">
+    <title lang="it">Suite 102.5</title>
+    <desc lang="it">Suite 102.5 e' la suite piu' glamour ed elegante della radiofonia, dove gli ascoltatori hanno le chiavi e sono protagonisti della serata. Dalle 21:00 alle 24:00, intervengono in diretta e si confronta - -</desc>
+    <category lang="it" />
+  </programme>
+  <programme start="20261228000000 +0100" stop="20261228030000 +0100" channel="RTL102.5TV.it">
+    <title lang="it">I Nottambuli</title>
+    <desc lang="it">I Nottambuli vi tengono compagnia dal lunedi' al venerdi', dalle 00:00 alle 03:00, con tanta bella musica, chiacchiere, sorrisi e la loro inconfondibile ironia. Un appuntamento dedicato alle emozioni, - -</desc>
+    <category lang="it" />
+  </programme>
+  <programme start="20261228030000 +0100" stop="20261228060000 +0100" channel="RTL102.5TV.it">
+    <title lang="it">Ma la notte no</title>
+    <desc lang="it">Ma la notte no e' il programma del fine settimana di RTL 102.5 dedicato a chi ama fare le ore piccole. Dal sabato al lunedi', dalle 03:00 alle 06:00, spazio ai racconti della notte, agli aneddoti di c - -</desc>
+    <category lang="it" />
+  </programme>
+  <programme start="20261228060000 +0100" stop="20261228090000 +0100" channel="RTL102.5TV.it">
+    <title lang="it">Non Stop News</title>
+    <desc lang="it">Non Stop News e' il magazine di informazione di RTL 102.5, a cura della redazione giornalistica. Attualita', cronaca e approfondimenti, con collegamenti dei corrispondenti dall'Italia e dall'estero e - -</desc>
+    <category lang="it" />
+  </programme>
+  <programme start="20261228090000 +0100" stop="20261228110000 +0100" channel="RTL102.5TV.it">
+    <title lang="it">La Famiglia Giu' Al Nord</title>
+    <desc lang="it">La famiglia giu' al nord e' la famiglia piu' allargata della radiofonia italiana! Dal lunedi' al venerdi', dalle 09:00 alle 11:00, humor, simpatia e la migliore musica di RTL 102.5 accompagnano l'iniz - -</desc>
+    <category lang="it" />
+  </programme>
+  <programme start="20261228110000 +0100" stop="20261228130000 +0100" channel="RTL102.5TV.it">
+    <title lang="it">W l'Italia</title>
+    <desc lang="it">W l'Italia e' il programma di RTL 102.5 che racconta e commenta le notizie dei quotidiani e dei siti internazionali, le tendenze dei social e i principali temi di attualita', sempre con uno sguardo de - -</desc>
+    <category lang="it" />
+  </programme>
+  <programme start="20261228130000 +0100" stop="20261228150000 +0100" channel="RTL102.5TV.it">
+    <title lang="it">Miseria e nobilta'</title>
+    <desc lang="it">Miseria e Nobilta' e' il programma di RTL 102.5 che, dal lunedi' al venerdi', dalle 13:00 alle 15:00, propone due ore di intrattenimento, bella musica e tanta ironia. Ogni intervento affronta un argom - -</desc>
+    <category lang="it" />
+  </programme>
+  <programme start="20261228150000 +0100" stop="20261228170000 +0100" channel="RTL102.5TV.it">
+    <title lang="it">The Flight</title>
+    <desc lang="it">The Flight e' il programma di RTL 102.5 dedicato alla musica e alle novita' del panorama musicale. Dal lunedi' al venerdi', dalle 15:00 alle 17:00, due ore con interviste ad artisti italiani e interna - -</desc>
+    <category lang="it" />
+  </programme>
+  <programme start="20261228170000 +0100" stop="20261228190000 +0100" channel="RTL102.5TV.it">
+    <title lang="it">Password</title>
+    <desc lang="it">Password e' il magazine di attualita' e costume del drive time pomeridiano di RTL 102.5. Dal lunedi' al giovedi', dalle 17:00 alle 19:00, la migliore musica si alterna a curiosita', notizie e aggiorna - -</desc>
+    <category lang="it" />
+  </programme>
+  <programme start="20261228190000 +0100" stop="20261228210000 +0100" channel="RTL102.5TV.it">
+    <title lang="it">Protagonisti</title>
+    <desc lang="it">Protagonisti e' il programma di RTL 102.5 pensato per accompagnare il rientro a casa. Dal lunedi' al venerdi', dalle 19:00 alle 21:00, la fine della giornata e' scandita dalle notizie piu' curiose del - -</desc>
+    <category lang="it" />
+  </programme>
+  <programme start="20261228210000 +0100" stop="20261229000000 +0100" channel="RTL102.5TV.it">
+    <title lang="it">Suite 102.5</title>
+    <desc lang="it">Suite 102.5 e' la suite piu' glamour ed elegante della radiofonia, dove gli ascoltatori hanno le chiavi e sono protagonisti della serata. Dalle 21:00 alle 24:00, intervengono in diretta e si confronta - -</desc>
+    <category lang="it" />
+  </programme>
+  <programme start="20261229000000 +0100" stop="20261229030000 +0100" channel="RTL102.5TV.it">
+    <title lang="it">I Nottambuli</title>
+    <desc lang="it">I Nottambuli vi tengono compagnia dal lunedi' al venerdi', dalle 00:00 alle 03:00, con tanta bella musica, chiacchiere, sorrisi e la loro inconfondibile ironia. Un appuntamento dedicato alle emozioni, - -</desc>
+    <category lang="it" />
   </programme>
   <programme start="20261224033000 +0100" stop="20261224041500 +0100" channel="Rai1.it">
     <title lang="it">Doc Martin S5E4</title>
@@ -23969,13 +24182,6 @@ Arriva cosi'poco dopo il direttore della Sip il quale assicura a Sandra che il c
     <episode-num system="onscreen">S7 E4</episode-num>
     <episode-num system="xmltv_ns">6 . 3 . </episode-num>
   </programme>
-  <programme start="20261224030600 +0100" stop="20261224034600 +0100" channel="Rai4.it">
-    <title lang="it">Coroner S4E7 Non c'è pace, per gli empi</title>
-    <desc lang="it">Elijah, Jenny, Donovan e Malik si ritrovano nel luogo dove è stato rinvenuto un cadavare impalato ad un blocco di cemento ed iniziano le indagini, Malik vede una similitudine con un serial killer che abbandonava le vittime proprio in quel posto abbandonato e che era stato fermato prima che potesse uccidere una nuova vittima; quella persona era il fidanzato di Arjune, Blake, che è il cadavere appena trovato. - -</desc>
-    <category lang="it" />
-    <episode-num system="onscreen">S4 E7</episode-num>
-    <episode-num system="xmltv_ns">3 . 6 . </episode-num>
-  </programme>
   <programme start="20261224034600 +0100" stop="20261224042800 +0100" channel="Rai4.it">
     <title lang="it">Coroner S4E8 Io sono leggenda</title>
     <desc lang="it">Mentre Cassidy è arrivata al raduno di Surmount che si svolte in un luogo isolato, Jenny inizia una vera e propria corsa contro il tempo per escludere il suicidio di numerose persone facenti parte del gruppo che sono state trovate senza vita in circostanze sospette. Presto scopre che tutte le vittime hanno una cosa in comune, si erano salvate in precedenza e che la stessa circostanza le ha portate anni dopo alla loro morte. - -</desc>
@@ -25926,20 +26132,6 @@ Arriva cosi'poco dopo il direttore della Sip il quale assicura a Sandra che il c
     <title lang="it">Maratona di New York (Film)</title>
     <desc lang="it">Mario e Steve si allenano da settimane per la Maratona di New York, ma quella sera qualcosa è diverso. Tra boschi e silenzi, la loro corsa diventa un confronto serrato, sospeso tra mistero e verità nascoste che affiorano lentamente nella nebbia. - -</desc>
     <category lang="it" />
-  </programme>
-  <programme start="20261224032500 +0100" stop="20261224033500 +0100" channel="RaiGulp.it">
-    <title lang="it">OGM Travels - S2E9 - L'oasi deserta nel deserto</title>
-    <desc lang="it">Alla OGM Travels si aggiunge un nuovo membro: Pepè! Al topolino del deserto tocca passare da concorrente a dipendente quando il suo resort diventa vittima di misteriosi crolli. Una personalità ingombrante come la sua però spinge presto i nostri eroi a cercare una soluzione al suo problema andando ad indagare sul posto. Qual è la causa di queste misteriose frane sabbiose? E perché Elvis e Buddy sono convinti che le loro pile di spazzatura siano in realtà opere d'arte? - -</desc>
-    <category lang="it" />
-    <episode-num system="onscreen">S2 E9</episode-num>
-    <episode-num system="xmltv_ns">1 . 8 . </episode-num>
-  </programme>
-  <programme start="20261224033500 +0100" stop="20261224035000 +0100" channel="RaiGulp.it">
-    <title lang="it">OGM Travels - S2E10 - Tartarughe si nasce</title>
-    <desc lang="it">Incredibile! Una tartaruga marina ha deposto le sue uova proprio nella spiaggia davanti all'agenzia! La schiusa è un evento così raro e meraviglioso... che sarebbe un peccato non renderlo un'attrazione turistica! I nostri eroi non sono i soli a voler sfruttare questa occasione: la OGM Travels dovrà scontrarsi con Lenny della Universo Deluxe per guadagnarsi il favore di una folla di turisti intergalattici. Toccherà a Johnson proteggere le tartarughine da tutto questo trambusto! Riusciranno a raggiungere il mare? - -</desc>
-    <category lang="it" />
-    <episode-num system="onscreen">S2 E10</episode-num>
-    <episode-num system="xmltv_ns">1 . 9 . </episode-num>
   </programme>
   <programme start="20261224035000 +0100" stop="20261224040000 +0100" channel="RaiGulp.it">
     <title lang="it">Tiny &amp; Co. - S1E9 - Super puzza</title>
@@ -29792,11 +29984,6 @@ Arriva cosi'poco dopo il direttore della Sip il quale assicura a Sandra che il c
     <episode-num system="onscreen">S2 E9</episode-num>
     <episode-num system="xmltv_ns">1 . 8 . </episode-num>
   </programme>
-  <programme start="20261224010500 +0100" stop="20261224034000 +0100" channel="RaiMovie.it">
-    <title lang="it">Il patriota</title>
-    <desc lang="it">Carolina del Sud, 1776. Durante la guerra d'indipendenza, Benjamin Martin, vedovo con sette figli, vorrebbe restare neutrale, lasciando il conflitto aldilà del suo podere. Ma quando il figlio maggiore si arruola e rischia l'impiccagione, è costretto a intervenire, abbandonando i buoni propositi di pace. 3 candidature agli Oscar. Disponibile anche in lingua originale. - -</desc>
-    <category lang="it" />
-  </programme>
   <programme start="20261224034000 +0100" stop="20261224050000 +0100" channel="RaiMovie.it">
     <title lang="it">Stasera ho vinto anch'io</title>
     <desc lang="it">Ingannato dal manager che lucrava sulle sue sconfitte, un pugile bollito cerca di strappare per KO il suo ultimo incontro. Ispirato a un poema di Joseph Moncure March. - -</desc>
@@ -30982,11 +31169,6 @@ Arriva cosi'poco dopo il direttore della Sip il quale assicura a Sandra che il c
   <programme start="20261229225000 +0100" stop="20261230002500 +0100" channel="RaiPremium.it">
     <title lang="it">Un duca all'improvviso</title>
     <desc lang="it">Johnny, meccanico di Philadelphia, scopre di essere erede di un Duca inglese. Immerso nell'aristocrazia di Glasswick, affronta tradizioni, un cugino ambizioso e le sue insicurezze. Grazie a Prudence, brillante consigliera, trova coraggio, scopre segreti di famiglia, nuove responsabilità e forse anche l'amore. Riuscirà a diventare un duca provetto? - -</desc>
-    <category lang="it" />
-  </programme>
-  <programme start="20261224025500 +0100" stop="20261224035500 +0100" channel="RaiStoria.it">
-    <title lang="it">Diario civile - Rapido 904. Una strage al buio</title>
-    <desc lang="it">A distanza di tanti anni, le vittime della strage del Rapido 904 sono ancora segnate da quella esperienza, nel corpo e nello spirito. - -</desc>
     <category lang="it" />
   </programme>
   <programme start="20261224035500 +0100" stop="20261224041500 +0100" channel="RaiStoria.it">
@@ -32381,41 +32563,6 @@ Arriva cosi'poco dopo il direttore della Sip il quale assicura a Sandra che il c
     <category lang="it" />
     <episode-num system="onscreen">S2026 E8</episode-num>
     <episode-num system="xmltv_ns">2025 . 7 . </episode-num>
-  </programme>
-  <programme start="20261224033000 +0100" stop="20261224033500 +0100" channel="RaiYoyo.it">
-    <title lang="it">Molang - S5E39 - Il robot perfetto</title>
-    <desc lang="it">Molang e Piu Piu ordinano un robot che fa tutto, ma non si rende conto quando sta facendo troppo... - -</desc>
-    <category lang="it" />
-    <episode-num system="onscreen">S5 E39</episode-num>
-    <episode-num system="xmltv_ns">4 . 38 . </episode-num>
-  </programme>
-  <programme start="20261224033500 +0100" stop="20261224034000 +0100" channel="RaiYoyo.it">
-    <title lang="it">Molang - S5E40 - L'ombrello</title>
-    <desc lang="it">Molang e Piu Piu, ingegneri alla corte di Luigi XIV, inventano un ombrello per proteggere il re e la sua parrucca. Ma i risultati sono tutt'altro che soddisfacenti... - -</desc>
-    <category lang="it" />
-    <episode-num system="onscreen">S5 E40</episode-num>
-    <episode-num system="xmltv_ns">4 . 39 . </episode-num>
-  </programme>
-  <programme start="20261224034000 +0100" stop="20261224034500 +0100" channel="RaiYoyo.it">
-    <title lang="it">Molang - S5E41 - Il giavellotto</title>
-    <desc lang="it">Durante i Giochi Olimpici, Molang e Piu Piu devono portare un giavellotto a un atleta. Ma mentre Molang ci sta giocando, il giavellotto cade in un labirinto... - -</desc>
-    <category lang="it" />
-    <episode-num system="onscreen">S5 E41</episode-num>
-    <episode-num system="xmltv_ns">4 . 40 . </episode-num>
-  </programme>
-  <programme start="20261224034500 +0100" stop="20261224035000 +0100" channel="RaiYoyo.it">
-    <title lang="it">Molang - S5E42 - In sala d'attesa</title>
-    <desc lang="it">Grazie all'aiuto e all'incoraggiamento di Molang, Piu Piu diventa giudice. Ma, molto impegnato con il suo lavoro, Piu Piu sembra aver dimenticato Molang… - -</desc>
-    <category lang="it" />
-    <episode-num system="onscreen">S5 E42</episode-num>
-    <episode-num system="xmltv_ns">4 . 41 . </episode-num>
-  </programme>
-  <programme start="20261224035000 +0100" stop="20261224035500 +0100" channel="RaiYoyo.it">
-    <title lang="it">Molang - S5E43 - La nuvoletta</title>
-    <desc lang="it">Molang e Piu Piu incontrano una nuvoletta in cerca d'attenzioni e l'aiutano a ritrovare il proprio posto nel mondo. - -</desc>
-    <category lang="it" />
-    <episode-num system="onscreen">S5 E43</episode-num>
-    <episode-num system="xmltv_ns">4 . 42 . </episode-num>
   </programme>
   <programme start="20261224035500 +0100" stop="20261224040000 +0100" channel="RaiYoyo.it">
     <title lang="it">Molang - S5E44 - Il giocattolo</title>
@@ -39953,10 +40100,6 @@ Enver torna a casa per raccogliere le ultime cose e discute con Hatice riguardo 
     <desc lang="it">News - -</desc>
     <category lang="it" />
   </programme>
-  <programme start="20261224031600 +0100" stop="20261224034200 +0100" channel="TGCom24.it">
-    <title lang="it">Tgcom24 diretta roma 2026</title>
-    <desc lang="it">Tgcom24 diretta roma 2026 - -</desc>
-  </programme>
   <programme start="20261224034200 +0100" stop="20261224041900 +0100" channel="TGCom24.it">
     <title lang="it">Tgcom24 diretta roma 2026</title>
     <desc lang="it">Tgcom24 diretta roma 2026 - -</desc>
@@ -43178,10 +43321,6 @@ Enver torna a casa per raccogliere le ultime cose e discute con Hatice riguardo 
     <url>http://www.tv.blue.ch</url>
     <display-name lang="it">Rai.News.24.ch</display-name>
   </channel>
-  <channel id="Mezzo.ch">
-    <url>http://www.tv.blue.ch</url>
-    <display-name lang="it">Mezzo.ch</display-name>
-  </channel>
   <channel id="Discovery.Channel.I.ch">
     <url>http://www.tv.blue.ch</url>
     <display-name lang="it">Discovery.Channel.I.ch</display-name>
@@ -43202,10 +43341,6 @@ Enver torna a casa per raccogliere le ultime cose e discute con Hatice riguardo 
     <url>http://www.tv.blue.ch</url>
     <display-name lang="it">Rai.Sport.+.ch</display-name>
   </channel>
-  <channel id="Eurosport.2.I.ch">
-    <url>http://www.tv.blue.ch</url>
-    <display-name lang="it">Eurosport.2.I.ch</display-name>
-  </channel>
   <channel id="K2.ch">
     <url>http://www.tv.blue.ch</url>
     <display-name lang="it">K2.ch</display-name>
@@ -43217,10 +43352,6 @@ Enver torna a casa per raccogliere le ultime cose e discute con Hatice riguardo 
   <channel id="La.7d.ch">
     <url>http://www.tv.blue.ch</url>
     <display-name lang="it">La.7d.ch</display-name>
-  </channel>
-  <channel id="Eurosport.1.I.ch">
-    <url>http://www.tv.blue.ch</url>
-    <display-name lang="it">Eurosport.1.I.ch</display-name>
   </channel>
   <channel id="Frisbee.ch">
     <url>http://www.tv.blue.ch</url>
@@ -46932,19 +47063,6 @@ Enver torna a casa per raccogliere le ultime cose e discute con Hatice riguardo 
       <value>12+</value>
     </rating>
   </programme>
-  <programme channel="Motor.Trend.ch" start="20261224032000 +0000" stop="20261224034500 +0000">
-    <title lang="it">Come è fatto</title>
-    <sub-title lang="it">Pompe per il carburante; Mazze da cricket; Macchinette per il resto</sub-title>
-    <desc lang="it">Passiamo altri oggetti d'uso quotidiano sotto la lente d'ingrandimento, come le pompe per il carburante, le mazze da cricket, i distributori di monete e i tubi in ferro duttile.</desc>
-    <credits>
-      <director>Yves Allard</director>
-      <director>Jean-Francois Despres</director>
-      <director>Gabriel Hoss</director>
-      <director>Grégoire Viau</director>
-    </credits>
-    <date>2008</date>
-    <country lang="it">CA</country>
-  </programme>
   <programme channel="Motor.Trend.ch" start="20261224034500 +0000" stop="20261224041000 +0000">
     <title lang="it">Come è fatto</title>
     <sub-title lang="it">Barili in legno, Idranti, Sedili per le auto, Tubi a raggi catodici</sub-title>
@@ -48221,20 +48339,6 @@ Enver torna a casa per raccogliere le ultime cose e discute con Hatice riguardo 
     <date>2014</date>
     <country lang="it">IT</country>
   </programme>
-  <programme channel="Food.Network.IT.ch" start="20261224032000 +0000" stop="20261224034500 +0000">
-    <title lang="it">Spie al ristorante</title>
-    <sub-title lang="it">Che fregatura</sub-title>
-    <desc lang="it">Dopo le insinuazioni di alcuni clienti secondo cui la serata del quiz sarebbe truccata, i sospetti del proprietario del Venture Inn di Philadelphia, Bob, cadono sul manager.</desc>
-    <credits>
-      <director>Peter Cohen</director>
-    </credits>
-    <date>2013</date>
-    <country lang="it">US</country>
-    <episode-num system="onscreen">S4 E12</episode-num>
-    <rating system="FSK">
-      <value>12+</value>
-    </rating>
-  </programme>
   <programme channel="Food.Network.IT.ch" start="20261224034500 +0000" stop="20261224041000 +0000">
     <title lang="it">Spie al ristorante</title>
     <sub-title lang="it">La mascotte combinaguai</sub-title>
@@ -49313,481 +49417,6 @@ Enver torna a casa per raccogliere le ultime cose e discute con Hatice riguardo 
     <date>2023</date>
     <country lang="it">IT</country>
   </programme>
-  <programme channel="Eurosport.1.I.ch" start="20261224020000 +0000" stop="20261224040000 +0000">
-    <title lang="it">World Snooker Tour</title>
-    <sub-title lang="it">Northern Ireland Open: Finale</sub-title>
-    <desc lang="it">Dall'11 al 18 gennaio all'Alexandra Palace di Londra, in Inghilterra, va in scena la 52esima edizione del Masters, torneo con i primi 16 giocatori del ranking mondiale.</desc>
-    <date>2026</date>
-  </programme>
-  <programme channel="Eurosport.1.I.ch" start="20261224040000 +0000" stop="20261224073000 +0000">
-    <title lang="it">Mondiale Endurance: 24 Ore di Le Mans : Gara (1a parte)</title>
-    <desc lang="it">Tra incognite e spettacolo, torna il mito della 24 Ore di Le Mans, la gara endurance più famosa al mondo.</desc>
-    <date>2026</date>
-  </programme>
-  <programme channel="Eurosport.1.I.ch" start="20261224073000 +0000" stop="20261224090000 +0000">
-    <title lang="it">World Snooker Tour</title>
-    <sub-title lang="it">Northern Ireland Open: Finale</sub-title>
-    <desc lang="it">Dall'11 al 18 gennaio all'Alexandra Palace di Londra, in Inghilterra, va in scena la 52esima edizione del Masters, torneo con i primi 16 giocatori del ranking mondiale.</desc>
-    <date>2026</date>
-  </programme>
-  <programme channel="Eurosport.1.I.ch" start="20261224090000 +0000" stop="20261224100000 +0000">
-    <title lang="it">FIS Salto con gli sci Coppa del Mondo: Engelberg: HS140 uomini</title>
-    <desc lang="it">Da Lillehammer alle finali di Planica, passando per il Gross-Titlis-Schanze e i Quattro Trampolini, occhi puntati sulla 49ª stagione di Coppa del Mondo di salto.</desc>
-    <date>2026</date>
-  </programme>
-  <programme channel="Eurosport.1.I.ch" start="20261224100000 +0000" stop="20261224110000 +0000">
-    <title lang="it">FIS Sci alpino Coppa del Mondo: Madonna Di Campiglio, Slalom maschile: 2a manche</title>
-    <desc lang="it">Le gare del circuito internazionale di Coppa del Mondo FIS di sci alpino.</desc>
-    <date>2026</date>
-  </programme>
-  <programme channel="Eurosport.1.I.ch" start="20261224110000 +0000" stop="20261224130000 +0000">
-    <title lang="it">World Snooker Tour</title>
-    <sub-title lang="it">Northern Ireland Open: Finale</sub-title>
-    <desc lang="it">Dall'11 al 18 gennaio all'Alexandra Palace di Londra, in Inghilterra, va in scena la 52esima edizione del Masters, torneo con i primi 16 giocatori del ranking mondiale.</desc>
-    <date>2026</date>
-  </programme>
-  <programme channel="Eurosport.1.I.ch" start="20261224130000 +0000" stop="20261224134500 +0000">
-    <title lang="it">IBU Biathlon Coppa del Mondo: Le Grand Bornand: Inseguimento donne</title>
-    <desc lang="it">Le gare del circuito internazionale di Coppa del Mondo IBU Biathlon.</desc>
-    <date>2026</date>
-  </programme>
-  <programme channel="Eurosport.1.I.ch" start="20261224134500 +0000" stop="20261224143000 +0000">
-    <title lang="it">IBU Biathlon Coppa del Mondo: Le Grand Bornand: Inseguimento uomini</title>
-    <desc lang="it">Le gare del circuito internazionale di Coppa del Mondo IBU Biathlon.</desc>
-    <date>2026</date>
-  </programme>
-  <programme channel="Eurosport.1.I.ch" start="20261224143000 +0000" stop="20261224151500 +0000">
-    <title lang="it">IBU Biathlon Coppa del Mondo: Le Grand Bornand: Mass start donne</title>
-    <desc lang="it">La Coppa del Mondo di biathlon propone dieci tappe da non perdere, una in più rispetto alle abitudini: tappa francese nell'Alta Savoia per la stagione che si chiude a marzo a Oslo, in Norvegia.</desc>
-    <date>2026</date>
-  </programme>
-  <programme channel="Eurosport.1.I.ch" start="20261224151500 +0000" stop="20261224160000 +0000">
-    <title lang="it">IBU Biathlon Coppa del Mondo: Le Grand Bornand: Mass start uomini</title>
-    <desc lang="it">La Coppa del Mondo di biathlon propone dieci tappe da non perdere, una in più rispetto alle abitudini: tappa francese nell'Alta Savoia per la stagione che si chiude a marzo a Oslo, in Norvegia.</desc>
-    <date>2026</date>
-  </programme>
-  <programme channel="Eurosport.1.I.ch" start="20261224160000 +0000" stop="20261224170000 +0000">
-    <title lang="it">FIS Sci alpino Coppa del Mondo: Madonna Di Campiglio, Slalom maschile: 2a manche</title>
-    <desc lang="it">Le gare del circuito internazionale di Coppa del Mondo FIS di sci alpino.</desc>
-    <date>2026</date>
-  </programme>
-  <programme channel="Eurosport.1.I.ch" start="20261224170000 +0000" stop="20261224180000 +0000">
-    <title lang="it">Vela</title>
-    <sub-title lang="it">Sailing the Ocean Race : Anteprima</sub-title>
-    <desc lang="it">Da Alicante, in Spagna, le presentazioni dei 16 velisti e delle squadre, collegamenti con le città ospitanti, focus tecnologici sugli IMOCA foiling e anticipazioni sul percorso della 15ma edizione.</desc>
-    <date>2026</date>
-    <country lang="it">US</country>
-  </programme>
-  <programme channel="Eurosport.1.I.ch" start="20261224180000 +0000" stop="20261224190000 +0000">
-    <title lang="it">Trail Highlights</title>
-    <sub-title lang="it">Sintesi della stagione</sub-title>
-    <desc lang="it">Le Golden Trail World Series rappresentano uno degli eventi di punta del trail running internazionale, con tappe ambientate negli scenari naturali più affascinanti al mondo.</desc>
-    <date>2026</date>
-    <country lang="it">FR</country>
-  </programme>
-  <programme channel="Eurosport.1.I.ch" start="20261224190000 +0000" stop="20261224210000 +0000">
-    <title lang="it">World Snooker Championship 2026</title>
-    <desc lang="it">Il torneo internazionale più antico e prestigioso di Snooker per 17 giorni vede sfidarsi i migliori giocatori del mondo nella splendida cornice del Crucible Theatre a Sheffield, in Inghilterra.</desc>
-    <date>2026</date>
-  </programme>
-  <programme channel="Eurosport.1.I.ch" start="20261224210000 +0000" stop="20261224213000 +0000">
-    <title lang="it">IBU Biathlon Coppa del Mondo: Le Grand Bornand: Inseguimento donne</title>
-    <desc lang="it">Le gare del circuito internazionale di Coppa del Mondo IBU Biathlon.</desc>
-    <date>2026</date>
-  </programme>
-  <programme channel="Eurosport.1.I.ch" start="20261224213000 +0000" stop="20261224220000 +0000">
-    <title lang="it">IBU Biathlon Coppa del Mondo: Le Grand Bornand: Inseguimento uomini</title>
-    <desc lang="it">Le gare del circuito internazionale di Coppa del Mondo IBU Biathlon.</desc>
-    <date>2026</date>
-  </programme>
-  <programme channel="Eurosport.1.I.ch" start="20261224220000 +0000" stop="20261224223000 +0000">
-    <title lang="it">IBU Biathlon Coppa del Mondo: Le Grand Bornand: Mass start donne</title>
-    <desc lang="it">La Coppa del Mondo di biathlon propone dieci tappe da non perdere, una in più rispetto alle abitudini: tappa francese nell'Alta Savoia per la stagione che si chiude a marzo a Oslo, in Norvegia.</desc>
-    <date>2026</date>
-  </programme>
-  <programme channel="Eurosport.1.I.ch" start="20261224223000 +0000" stop="20261224230000 +0000">
-    <title lang="it">IBU Biathlon Coppa del Mondo: Le Grand Bornand: Mass start uomini</title>
-    <desc lang="it">La Coppa del Mondo di biathlon propone dieci tappe da non perdere, una in più rispetto alle abitudini: tappa francese nell'Alta Savoia per la stagione che si chiude a marzo a Oslo, in Norvegia.</desc>
-    <date>2026</date>
-  </programme>
-  <programme channel="Eurosport.1.I.ch" start="20261224230000 +0000" stop="20261225000000 +0000">
-    <title lang="it">Giochi Olimpici</title>
-    <sub-title lang="it">Hall of Fame : Milano Cortina 2026</sub-title>
-    <desc lang="it">Approfondimenti, curiosità, collegamenti e interviste esclusive: non perdiamoci neppure un istante e viviamo tutte le emozioni dei Giochi Olimpici di Milano Cortina 2026.</desc>
-    <date>2026</date>
-    <country lang="it">GB</country>
-  </programme>
-  <programme channel="Eurosport.1.I.ch" start="20261225000000 +0000" stop="20261225003000 +0000">
-    <title lang="it">FIS Sci di fondo Coppa del Mondo: Davos: Sprint a squadre</title>
-    <desc lang="it">Le gare del circuito internazionale di Coppa del Mondo FIS Sci di fondo.</desc>
-    <date>2026</date>
-  </programme>
-  <programme channel="Eurosport.1.I.ch" start="20261225003000 +0000" stop="20261225011500 +0000">
-    <title lang="it">FIS Sci di fondo Coppa del Mondo: Davos: Sprint a tecnica libera Maschile</title>
-    <desc lang="it">Le gare del circuito internazionale di Coppa del Mondo FIS Sci di fondo.</desc>
-    <date>2026</date>
-  </programme>
-  <programme channel="Eurosport.1.I.ch" start="20261225011500 +0000" stop="20261225020000 +0000">
-    <title lang="it">FIS Sci alpino Coppa del Mondo: Madonna Di Campiglio, Slalom maschile: 2a manche</title>
-    <desc lang="it">Le gare del circuito internazionale di Coppa del Mondo FIS di sci alpino.</desc>
-    <date>2026</date>
-  </programme>
-  <programme channel="Eurosport.1.I.ch" start="20261225020000 +0000" stop="20261225040000 +0000">
-    <title lang="it">World Snooker Tour: International Championship: Primo turno</title>
-    <desc lang="it">Dodicesima edizione per l'International Championship, in programma dal 31 ottobre al 7 novembre a Nanjing, in Cina. A trionfare nel 2025 è stato Wu Yize.</desc>
-    <date>2026</date>
-  </programme>
-  <programme channel="Eurosport.1.I.ch" start="20261225040000 +0000" stop="20261225053000 +0000">
-    <title lang="it">Ciclismo: Sintesi della stagione</title>
-    <desc lang="it">Segui le tappe, le crono, le salite, le volate e gli inseguimenti del grande ciclismo.</desc>
-    <date>2026</date>
-  </programme>
-  <programme channel="Eurosport.1.I.ch" start="20261225053000 +0000" stop="20261225064500 +0000">
-    <title lang="it">Ciclismo: Sintesi della stagione</title>
-    <desc lang="it">Segui le tappe, le crono, le salite, le volate e gli inseguimenti del grande ciclismo.</desc>
-    <date>2026</date>
-  </programme>
-  <programme channel="Eurosport.1.I.ch" start="20261225064500 +0000" stop="20261225073000 +0000">
-    <title lang="it">FIS Sci alpino Coppa del Mondo: Madonna Di Campiglio, Slalom maschile: 2a manche</title>
-    <desc lang="it">Le gare del circuito internazionale di Coppa del Mondo FIS di sci alpino.</desc>
-    <date>2026</date>
-  </programme>
-  <programme channel="Eurosport.1.I.ch" start="20261225073000 +0000" stop="20261225090000 +0000">
-    <title lang="it">World Snooker Tour: International Championship: Primo turno</title>
-    <desc lang="it">Dodicesima edizione per l'International Championship, in programma dal 31 ottobre al 7 novembre a Nanjing, in Cina. A trionfare nel 2025 è stato Wu Yize.</desc>
-    <date>2026</date>
-  </programme>
-  <programme channel="Eurosport.1.I.ch" start="20261225090000 +0000" stop="20261225100000 +0000">
-    <title lang="it">FIS Sci di fondo Coppa del Mondo: Davos: Sprint a tecnica libera Maschile</title>
-    <desc lang="it">Le gare del circuito internazionale di Coppa del Mondo FIS Sci di fondo.</desc>
-    <date>2026</date>
-  </programme>
-  <programme channel="Eurosport.1.I.ch" start="20261225100000 +0000" stop="20261225110000 +0000">
-    <title lang="it">The Match That Changed Tennis</title>
-    <date>2026</date>
-    <country lang="it">GB</country>
-  </programme>
-  <programme channel="Eurosport.1.I.ch" start="20261225110000 +0000" stop="20261225120000 +0000">
-    <title lang="it">World Snooker Tour: International Championship: Primo turno</title>
-    <desc lang="it">Dodicesima edizione per l'International Championship, in programma dal 31 ottobre al 7 novembre a Nanjing, in Cina. A trionfare nel 2025 è stato Wu Yize.</desc>
-    <date>2026</date>
-  </programme>
-  <programme channel="Eurosport.1.I.ch" start="20261225120000 +0000" stop="20261225123500 +0000">
-    <title lang="it">X2O Badkamers Trophy Cyclo-cross Series: Loenhout: Prova femminile</title>
-    <date>2026</date>
-  </programme>
-  <programme channel="Eurosport.1.I.ch" start="20261225123500 +0000" stop="20261225134500 +0000">
-    <title lang="it">Cyclo-cross Superprestige: Heusden-Zolder: Prova femminile</title>
-    <desc lang="it">Con cinque prove già in archivio, il ciclocross si avvia alla fine della stagione di Superprestige con la tappa numero sei, quella natalizia, in Belgio.</desc>
-    <date>2026</date>
-    <premiere />
-  </programme>
-  <programme channel="Eurosport.1.I.ch" start="20261225134500 +0000" stop="20261225140500 +0000">
-    <title lang="it">X2O Badkamers Trophy Cyclo-cross Series: Loenhout: Prova maschile</title>
-    <date>2026</date>
-  </programme>
-  <programme channel="Eurosport.1.I.ch" start="20261225140500 +0000" stop="20261225151500 +0000">
-    <title lang="it">Cyclo-cross Superprestige: Heusden-Zolder: Prova maschile</title>
-    <desc lang="it">Con cinque prove già in archivio, il ciclocross si avvia alla fine della stagione di Superprestige con la tappa numero sei, quella natalizia, in Belgio.</desc>
-    <date>2026</date>
-    <premiere />
-  </programme>
-  <programme channel="Eurosport.1.I.ch" start="20261225151500 +0000" stop="20261225161500 +0000">
-    <title lang="it">Ciclismo: Tadej Pogačar: Anatomy of a G.O.A.T</title>
-    <desc lang="it">Segui le tappe, le crono, le salite, le volate e gli inseguimenti del grande ciclismo.</desc>
-    <date>2026</date>
-  </programme>
-  <programme channel="Eurosport.1.I.ch" start="20261225161500 +0000" stop="20261225171500 +0000">
-    <title lang="it">Trail Highlights</title>
-    <sub-title lang="it">Sintesi della stagione</sub-title>
-    <desc lang="it">Le Golden Trail World Series rappresentano uno degli eventi di punta del trail running internazionale, con tappe ambientate negli scenari naturali più affascinanti al mondo.</desc>
-    <date>2026</date>
-    <country lang="it">FR</country>
-  </programme>
-  <programme channel="Eurosport.1.I.ch" start="20261225171500 +0000" stop="20261225180000 +0000">
-    <title lang="it">FIS Sci di fondo Coppa del Mondo: Davos: Sprint a tecnica libera Maschile</title>
-    <desc lang="it">Le gare del circuito internazionale di Coppa del Mondo FIS Sci di fondo.</desc>
-    <date>2026</date>
-  </programme>
-  <programme channel="Eurosport.1.I.ch" start="20261225180000 +0000" stop="20261225190000 +0000">
-    <title lang="it">FIS Sci alpino Coppa del Mondo: Courchevel, Donne, Slalom: 2a manche</title>
-    <desc lang="it">Le gare del circuito internazionale di Coppa del Mondo FIS di sci alpino.</desc>
-    <date>2026</date>
-  </programme>
-  <programme channel="Eurosport.1.I.ch" start="20261225190000 +0000" stop="20261225210000 +0000">
-    <title lang="it">World Snooker Tour: International Championship: Primo turno</title>
-    <desc lang="it">Dodicesima edizione per l'International Championship, in programma dal 31 ottobre al 7 novembre a Nanjing, in Cina. A trionfare nel 2025 è stato Wu Yize.</desc>
-    <date>2026</date>
-  </programme>
-  <programme channel="Eurosport.1.I.ch" start="20261225210000 +0000" stop="20261225220000 +0000">
-    <title lang="it">Cyclo-cross Superprestige: Heusden-Zolder: Prova maschile</title>
-    <desc lang="it">Con cinque prove già in archivio, il ciclocross si avvia alla fine della stagione di Superprestige con la tappa numero sei, quella natalizia, in Belgio.</desc>
-    <date>2026</date>
-  </programme>
-  <programme channel="Eurosport.1.I.ch" start="20261225220000 +0000" stop="20261225230000 +0000">
-    <title lang="it">Trail Highlights</title>
-    <sub-title lang="it">Sintesi della stagione</sub-title>
-    <desc lang="it">Le Golden Trail World Series rappresentano uno degli eventi di punta del trail running internazionale, con tappe ambientate negli scenari naturali più affascinanti al mondo.</desc>
-    <date>2026</date>
-    <country lang="it">FR</country>
-  </programme>
-  <programme channel="Eurosport.1.I.ch" start="20261225230000 +0000" stop="20261226000000 +0000">
-    <title lang="it">FIS Salto con gli sci Coppa del Mondo: Engelberg: uomini HS 140</title>
-    <desc lang="it">Segui la gara di salto con gli sci valevole per la Coppa del Mondo.</desc>
-    <date>2026</date>
-  </programme>
-  <programme channel="Eurosport.1.I.ch" start="20261226000000 +0000" stop="20261226003000 +0000">
-    <title lang="it">FIS Sci alpino Coppa del Mondo: Courchevel, Donne, Slalom: 2a manche</title>
-    <desc lang="it">Le gare del circuito internazionale di Coppa del Mondo FIS di sci alpino.</desc>
-    <date>2026</date>
-  </programme>
-  <programme channel="Eurosport.1.I.ch" start="20261226003000 +0000" stop="20261226010000 +0000">
-    <title lang="it">FIS Sci di fondo Coppa del Mondo</title>
-    <desc lang="it">Le gare del circuito internazionale di Coppa del Mondo FIS Sci di fondo.</desc>
-    <date>2026</date>
-  </programme>
-  <programme channel="Eurosport.1.I.ch" start="20261226010000 +0000" stop="20261226020000 +0000">
-    <title lang="it">Giochi Olimpici</title>
-    <sub-title lang="it">Hall of Fame : Milano Cortina 2026</sub-title>
-    <desc lang="it">Approfondimenti, curiosità, collegamenti e interviste esclusive: non perdiamoci neppure un istante e viviamo tutte le emozioni dei Giochi Olimpici di Milano Cortina 2026.</desc>
-    <date>2026</date>
-    <country lang="it">GB</country>
-  </programme>
-  <programme channel="Eurosport.1.I.ch" start="20261226020000 +0000" stop="20261226040000 +0000">
-    <title lang="it">World Snooker Tour: UK Championship: Finale</title>
-    <desc lang="it">Allo York Barbican si accendono i riflettori sul primo dei tre eventi del Triple Crown: si gioca l'UK Championship. Detentore del titolo l'inglese Mark Selby.</desc>
-    <date>2026</date>
-  </programme>
-  <programme channel="Eurosport.1.I.ch" start="20261226040000 +0000" stop="20261226073000 +0000">
-    <title lang="it">Mondiale Endurance: 24 Ore di Le Mans : Gara (1a parte)</title>
-    <desc lang="it">Tra incognite e spettacolo, torna il mito della 24 Ore di Le Mans, la gara endurance più famosa al mondo.</desc>
-    <date>2026</date>
-  </programme>
-  <programme channel="Eurosport.2.I.ch" start="20261224030000 +0000" stop="20261224040000 +0000">
-    <title lang="it">FIS Sci alpino Coppa del Mondo: Courchevel, Donne, Slalom: 2a manche</title>
-    <desc lang="it">Le gare del circuito internazionale di Coppa del Mondo FIS di sci alpino.</desc>
-    <date>2026</date>
-  </programme>
-  <programme channel="Eurosport.2.I.ch" start="20261224040000 +0000" stop="20261224060000 +0000">
-    <title lang="it">World Snooker Tour</title>
-    <sub-title lang="it">Northern Ireland Open: Finale</sub-title>
-    <desc lang="it">Dall'11 al 18 gennaio all'Alexandra Palace di Londra, in Inghilterra, va in scena la 52esima edizione del Masters, torneo con i primi 16 giocatori del ranking mondiale.</desc>
-    <date>2026</date>
-  </programme>
-  <programme channel="Eurosport.2.I.ch" start="20261224060000 +0000" stop="20261224073000 +0000">
-    <title lang="it">FIS Salto con gli sci Coppa del Mondo: Engelberg: HS140 uomini</title>
-    <desc lang="it">Da Lillehammer alle finali di Planica, passando per il Gross-Titlis-Schanze e i Quattro Trampolini, occhi puntati sulla 49ª stagione di Coppa del Mondo di salto.</desc>
-    <date>2026</date>
-  </programme>
-  <programme channel="Eurosport.2.I.ch" start="20261224073000 +0000" stop="20261224083000 +0000">
-    <title lang="it">Sport invernali</title>
-    <sub-title lang="it">Cortina d'Ampezzo: Sintesi</sub-title>
-    <desc lang="it">Il magazine dedicato agli appassionati degli sport invernali.</desc>
-    <date>2026</date>
-    <country lang="it">SE</country>
-  </programme>
-  <programme channel="Eurosport.2.I.ch" start="20261224083000 +0000" stop="20261224090000 +0000">
-    <title lang="it">FIS Sci alpino Coppa del Mondo: Madonna Di Campiglio, Slalom maschile: 2a manche</title>
-    <desc lang="it">Le gare del circuito internazionale di Coppa del Mondo FIS di sci alpino.</desc>
-    <date>2026</date>
-  </programme>
-  <programme channel="Eurosport.2.I.ch" start="20261224090000 +0000" stop="20261224110000 +0000">
-    <title lang="it">World Snooker Tour</title>
-    <sub-title lang="it">Northern Ireland Open: Finale</sub-title>
-    <desc lang="it">Dall'11 al 18 gennaio all'Alexandra Palace di Londra, in Inghilterra, va in scena la 52esima edizione del Masters, torneo con i primi 16 giocatori del ranking mondiale.</desc>
-    <date>2026</date>
-  </programme>
-  <programme channel="Eurosport.2.I.ch" start="20261224110000 +0000" stop="20261224114500 +0000">
-    <title lang="it">FIS Sci alpino Coppa del Mondo: Madonna Di Campiglio, Slalom maschile: 1a manche</title>
-    <desc lang="it">Le gare del circuito internazionale di Coppa del Mondo FIS di sci alpino.</desc>
-    <date>2026</date>
-  </programme>
-  <programme channel="Eurosport.2.I.ch" start="20261224114500 +0000" stop="20261224123000 +0000">
-    <title lang="it">FIS Sci alpino Coppa del Mondo: Madonna Di Campiglio, Slalom maschile: 2a manche</title>
-    <desc lang="it">Le gare del circuito internazionale di Coppa del Mondo FIS di sci alpino.</desc>
-    <date>2026</date>
-  </programme>
-  <programme channel="Eurosport.2.I.ch" start="20261224123000 +0000" stop="20261224133000 +0000">
-    <title lang="it">Coppa del Mondo di Mountain Bike</title>
-    <sub-title lang="it">Diggers and Dreamers</sub-title>
-    <desc lang="it">Il Darkfest è un festival annuale di mountain bike freeride su invito che si tiene a Stellenbosch, in Sudafrica, famoso per i salti di terra progettati dagli stessi rider.</desc>
-    <date>2026</date>
-    <country lang="it">US</country>
-  </programme>
-  <programme channel="Eurosport.2.I.ch" start="20261224133000 +0000" stop="20261224150000 +0000">
-    <title lang="it">Ciclismo: Sintesi della stagione</title>
-    <desc lang="it">Segui le tappe, le crono, le salite, le volate e gli inseguimenti del grande ciclismo.</desc>
-    <date>2026</date>
-  </programme>
-  <programme channel="Eurosport.2.I.ch" start="20261224150000 +0000" stop="20261224160000 +0000">
-    <title lang="it">Ciclismo: Tadej Pogačar: Anatomy of a G.O.A.T</title>
-    <desc lang="it">Segui le tappe, le crono, le salite, le volate e gli inseguimenti del grande ciclismo.</desc>
-    <date>2026</date>
-  </programme>
-  <programme channel="Eurosport.2.I.ch" start="20261224160000 +0000" stop="20261224180000 +0000">
-    <title lang="it">World Snooker Tour</title>
-    <sub-title lang="it">Northern Ireland Open: Finale</sub-title>
-    <desc lang="it">Dall'11 al 18 gennaio all'Alexandra Palace di Londra, in Inghilterra, va in scena la 52esima edizione del Masters, torneo con i primi 16 giocatori del ranking mondiale.</desc>
-    <date>2026</date>
-  </programme>
-  <programme channel="Eurosport.2.I.ch" start="20261224180000 +0000" stop="20261224190000 +0000">
-    <title lang="it">Vela</title>
-    <sub-title lang="it">Sailing the Ocean Race : Anteprima</sub-title>
-    <desc lang="it">Da Alicante, in Spagna, le presentazioni dei 16 velisti e delle squadre, collegamenti con le città ospitanti, focus tecnologici sugli IMOCA foiling e anticipazioni sul percorso della 15ma edizione.</desc>
-    <date>2026</date>
-    <country lang="it">US</country>
-  </programme>
-  <programme channel="Eurosport.2.I.ch" start="20261224190000 +0000" stop="20261224200000 +0000">
-    <title lang="it">Trail Highlights</title>
-    <sub-title lang="it">Sintesi della stagione</sub-title>
-    <desc lang="it">Le Golden Trail World Series rappresentano uno degli eventi di punta del trail running internazionale, con tappe ambientate negli scenari naturali più affascinanti al mondo.</desc>
-    <date>2026</date>
-    <country lang="it">FR</country>
-  </programme>
-  <programme channel="Eurosport.2.I.ch" start="20261224200000 +0000" stop="20261224210000 +0000">
-    <title lang="it">Coppa del Mondo di Mountain Bike</title>
-    <sub-title lang="it">Diggers and Dreamers</sub-title>
-    <desc lang="it">Il Darkfest è un festival annuale di mountain bike freeride su invito che si tiene a Stellenbosch, in Sudafrica, famoso per i salti di terra progettati dagli stessi rider.</desc>
-    <date>2026</date>
-    <country lang="it">US</country>
-  </programme>
-  <programme channel="Eurosport.2.I.ch" start="20261224210000 +0000" stop="20261224230000 +0000">
-    <title lang="it">World Snooker Tour</title>
-    <sub-title lang="it">Northern Ireland Open: Finale</sub-title>
-    <desc lang="it">Dall'11 al 18 gennaio all'Alexandra Palace di Londra, in Inghilterra, va in scena la 52esima edizione del Masters, torneo con i primi 16 giocatori del ranking mondiale.</desc>
-    <date>2026</date>
-  </programme>
-  <programme channel="Eurosport.2.I.ch" start="20261224230000 +0000" stop="20261225000000 +0000">
-    <title lang="it">Coppa del Mondo di Mountain Bike</title>
-    <desc lang="it">Riviviamo tutte le emozioni dell'ultima stagione della specialità XCO nelle World Series di Mountain Bike.</desc>
-    <date>2026</date>
-    <country lang="it">US</country>
-  </programme>
-  <programme channel="Eurosport.2.I.ch" start="20261225000000 +0000" stop="20261225010000 +0000">
-    <title lang="it">Coppa del Mondo di Mountain Bike</title>
-    <sub-title lang="it">Diggers and Dreamers</sub-title>
-    <desc lang="it">Il Darkfest è un festival annuale di mountain bike freeride su invito che si tiene a Stellenbosch, in Sudafrica, famoso per i salti di terra progettati dagli stessi rider.</desc>
-    <date>2026</date>
-    <country lang="it">US</country>
-  </programme>
-  <programme channel="Eurosport.2.I.ch" start="20261225010000 +0000" stop="20261225020000 +0000">
-    <title lang="it">World Snooker Tour: International Championship: Primo turno</title>
-    <desc lang="it">Dodicesima edizione per l'International Championship, in programma dal 31 ottobre al 7 novembre a Nanjing, in Cina. A trionfare nel 2025 è stato Wu Yize.</desc>
-    <date>2026</date>
-  </programme>
-  <programme channel="Eurosport.2.I.ch" start="20261225020000 +0000" stop="20261225030000 +0000">
-    <title lang="it">FIS Sci alpino Coppa del Mondo: Courchevel, Donne, Slalom: 2a manche</title>
-    <desc lang="it">Le gare del circuito internazionale di Coppa del Mondo FIS di sci alpino.</desc>
-    <date>2026</date>
-  </programme>
-  <programme channel="Eurosport.2.I.ch" start="20261225030000 +0000" stop="20261225040000 +0000">
-    <title lang="it">FIS Sci alpino Coppa del Mondo: Madonna Di Campiglio, Slalom maschile: 2a manche</title>
-    <desc lang="it">Le gare del circuito internazionale di Coppa del Mondo FIS di sci alpino.</desc>
-    <date>2026</date>
-  </programme>
-  <programme channel="Eurosport.2.I.ch" start="20261225040000 +0000" stop="20261225060000 +0000">
-    <title lang="it">World Snooker Tour: International Championship: Primo turno</title>
-    <desc lang="it">Dodicesima edizione per l'International Championship, in programma dal 31 ottobre al 7 novembre a Nanjing, in Cina. A trionfare nel 2025 è stato Wu Yize.</desc>
-    <date>2026</date>
-  </programme>
-  <programme channel="Eurosport.2.I.ch" start="20261225060000 +0000" stop="20261225081500 +0000">
-    <title lang="it">Mondiale Endurance: 24 Ore di Le Mans : Gara (1a parte)</title>
-    <desc lang="it">Tra incognite e spettacolo, torna il mito della 24 Ore di Le Mans, la gara endurance più famosa al mondo.</desc>
-    <date>2026</date>
-  </programme>
-  <programme channel="Eurosport.2.I.ch" start="20261225081500 +0000" stop="20261225090000 +0000">
-    <title lang="it">FIS Salto con gli sci Coppa del Mondo: Engelberg: HS140 uomini</title>
-    <desc lang="it">Da Lillehammer alle finali di Planica, passando per il Gross-Titlis-Schanze e i Quattro Trampolini, occhi puntati sulla 49ª stagione di Coppa del Mondo di salto.</desc>
-    <date>2026</date>
-  </programme>
-  <programme channel="Eurosport.2.I.ch" start="20261225090000 +0000" stop="20261225110000 +0000">
-    <title lang="it">World Snooker Tour: International Championship: Primo turno</title>
-    <desc lang="it">Dodicesima edizione per l'International Championship, in programma dal 31 ottobre al 7 novembre a Nanjing, in Cina. A trionfare nel 2025 è stato Wu Yize.</desc>
-    <date>2026</date>
-  </programme>
-  <programme channel="Eurosport.2.I.ch" start="20261225110000 +0000" stop="20261225120000 +0000">
-    <title lang="it">Roland Garros 2026: Doppio uomini : Finale</title>
-    <desc lang="it">Dal 24 maggio al 7 giugno, i campioni del tennis si sfidano a Parigi nel più grande appuntamento dell'anno sulla terra rossa: il Roland Garros.</desc>
-    <date>2026</date>
-  </programme>
-  <programme channel="Eurosport.2.I.ch" start="20261225120000 +0000" stop="20261225130000 +0000">
-    <title lang="it">FIS Sci di fondo Coppa del Mondo: Davos: Sprint a tecnica libera Maschile</title>
-    <desc lang="it">Le gare del circuito internazionale di Coppa del Mondo FIS Sci di fondo.</desc>
-    <date>2026</date>
-  </programme>
-  <programme channel="Eurosport.2.I.ch" start="20261225130000 +0000" stop="20261225133000 +0000">
-    <title lang="it">FIS Sci di fondo Coppa del Mondo</title>
-    <desc lang="it">Le gare del circuito internazionale di Coppa del Mondo FIS Sci di fondo.</desc>
-    <date>2026</date>
-  </programme>
-  <programme channel="Eurosport.2.I.ch" start="20261225133000 +0000" stop="20261225140000 +0000">
-    <title lang="it">FIS Sci di fondo Coppa del Mondo</title>
-    <desc lang="it">Le gare del circuito internazionale di Coppa del Mondo FIS Sci di fondo.</desc>
-    <date>2026</date>
-  </programme>
-  <programme channel="Eurosport.2.I.ch" start="20261225140000 +0000" stop="20261225150000 +0000">
-    <title lang="it">FIS Sci alpino Coppa del Mondo: Madonna Di Campiglio, Slalom maschile: 1a manche</title>
-    <desc lang="it">Le gare del circuito internazionale di Coppa del Mondo FIS di sci alpino.</desc>
-    <date>2026</date>
-  </programme>
-  <programme channel="Eurosport.2.I.ch" start="20261225150000 +0000" stop="20261225160000 +0000">
-    <title lang="it">FIS Sci alpino Coppa del Mondo: Madonna Di Campiglio, Slalom maschile: 2a manche</title>
-    <desc lang="it">Le gare del circuito internazionale di Coppa del Mondo FIS di sci alpino.</desc>
-    <date>2026</date>
-  </programme>
-  <programme channel="Eurosport.2.I.ch" start="20261225160000 +0000" stop="20261225180000 +0000">
-    <title lang="it">World Snooker Tour: International Championship: Primo turno</title>
-    <desc lang="it">Dodicesima edizione per l'International Championship, in programma dal 31 ottobre al 7 novembre a Nanjing, in Cina. A trionfare nel 2025 è stato Wu Yize.</desc>
-    <date>2026</date>
-  </programme>
-  <programme channel="Eurosport.2.I.ch" start="20261225180000 +0000" stop="20261225190000 +0000">
-    <title lang="it">The Match That Changed Tennis</title>
-    <date>2026</date>
-    <country lang="it">GB</country>
-  </programme>
-  <programme channel="Eurosport.2.I.ch" start="20261225190000 +0000" stop="20261225200000 +0000">
-    <title lang="it">Cyclo-cross Superprestige: Heusden-Zolder: Prova femminile</title>
-    <desc lang="it">Con cinque prove già in archivio, il ciclocross si avvia alla fine della stagione di Superprestige con la tappa numero sei, quella natalizia, in Belgio.</desc>
-    <date>2026</date>
-  </programme>
-  <programme channel="Eurosport.2.I.ch" start="20261225200000 +0000" stop="20261225210000 +0000">
-    <title lang="it">Cyclo-cross Superprestige: Heusden-Zolder: Prova maschile</title>
-    <desc lang="it">Con cinque prove già in archivio, il ciclocross si avvia alla fine della stagione di Superprestige con la tappa numero sei, quella natalizia, in Belgio.</desc>
-    <date>2026</date>
-  </programme>
-  <programme channel="Eurosport.2.I.ch" start="20261225210000 +0000" stop="20261225230000 +0000">
-    <title lang="it">World Snooker Tour: International Championship: Primo turno</title>
-    <desc lang="it">Dodicesima edizione per l'International Championship, in programma dal 31 ottobre al 7 novembre a Nanjing, in Cina. A trionfare nel 2025 è stato Wu Yize.</desc>
-    <date>2026</date>
-  </programme>
-  <programme channel="Eurosport.2.I.ch" start="20261225230000 +0000" stop="20261226000000 +0000">
-    <title lang="it">Mondiale Endurance: 24 ore di Le Mans</title>
-    <desc lang="it">Riviviamo i momenti chiave della 24 Ore di Le Mans 2026, la più grande gara di Endurance del mondo.</desc>
-    <date>2026</date>
-    <rating system="FSK">
-      <value>12+</value>
-    </rating>
-  </programme>
-  <programme channel="Eurosport.2.I.ch" start="20261226000000 +0000" stop="20261226020000 +0000">
-    <title lang="it">World Snooker Tour: UK Championship: Finale</title>
-    <desc lang="it">Allo York Barbican si accendono i riflettori sul primo dei tre eventi del Triple Crown: si gioca l'UK Championship. Detentore del titolo l'inglese Mark Selby.</desc>
-    <date>2026</date>
-  </programme>
-  <programme channel="Eurosport.2.I.ch" start="20261226020000 +0000" stop="20261226030000 +0000">
-    <title lang="it">FIS Sci di fondo Coppa del Mondo: Davos: Sprint a squadre</title>
-    <desc lang="it">Le gare del circuito internazionale di Coppa del Mondo FIS Sci di fondo.</desc>
-    <date>2026</date>
-  </programme>
-  <programme channel="Eurosport.2.I.ch" start="20261226030000 +0000" stop="20261226040000 +0000">
-    <title lang="it">FIS Sci di fondo Coppa del Mondo: Davos: Sprint a tecnica libera Maschile</title>
-    <desc lang="it">Le gare del circuito internazionale di Coppa del Mondo FIS Sci di fondo.</desc>
-    <date>2026</date>
-  </programme>
-  <programme channel="Eurosport.2.I.ch" start="20261226040000 +0000" stop="20261226060000 +0000">
-    <title lang="it">World Snooker Tour: UK Championship: Finale</title>
-    <desc lang="it">Allo York Barbican si accendono i riflettori sul primo dei tre eventi del Triple Crown: si gioca l'UK Championship. Detentore del titolo l'inglese Mark Selby.</desc>
-    <date>2026</date>
-  </programme>
   <programme channel="Rai.Sport.+.ch" start="20261224033000 +0000" stop="20261224043000 +0000">
     <title lang="it">FIS Sci alpino Coppa del Mondo: Madonna Di Campiglio, Slalom maschile: 2a manche</title>
     <desc lang="it">Le gare del circuito internazionale di Coppa del Mondo FIS di sci alpino.</desc>
@@ -50563,21 +50192,6 @@ Enver torna a casa per raccogliere le ultime cose e discute con Hatice riguardo 
     <desc lang="it">Sintesi e approfondimenti dedicati alle partite del Manchester City.</desc>
     <date>2014</date>
     <country lang="it">IT</country>
-  </programme>
-  <programme channel="K2.ch" start="20261224033000 +0000" stop="20261224035500 +0000">
-    <title lang="it">Zig &amp; Sharko</title>
-    <sub-title lang="it">Se la scarpa calza</sub-title>
-    <desc lang="it">Marina e Sharko hanno nostalgia e decidono di tornare sull'isola, per la gioia di Zig. Sulla spiaggia, la sirena incontra un gruppo di persone e trova un paio di infradito.</desc>
-    <credits>
-      <director>Yani Ouabdesselam</director>
-      <director>Nicolas Bougard</director>
-    </credits>
-    <date>2023</date>
-    <country lang="it">FR</country>
-    <episode-num system="onscreen">S4 E1</episode-num>
-    <rating system="FSK">
-      <value>6+</value>
-    </rating>
   </programme>
   <programme channel="K2.ch" start="20261224035500 +0000" stop="20261224041500 +0000">
     <title lang="it">Zig &amp; Sharko</title>
@@ -52437,19 +52051,6 @@ Enver torna a casa per raccogliere le ultime cose e discute con Hatice riguardo 
     </credits>
     <date>2023</date>
     <country lang="it">FR</country>
-    <rating system="FSK">
-      <value>6+</value>
-    </rating>
-  </programme>
-  <programme channel="Frisbee.ch" start="20261224032500 +0000" stop="20261224034500 +0000">
-    <title lang="it">Oggy e i maledetti scarafaggi</title>
-    <desc lang="it">Jack intende partecipare a un rodeo organizzato da Buffalo Bill e anche Joey punta al primo premio. Quando Jack si ritira, chiede a Oggy di sostituirlo.</desc>
-    <credits>
-      <director>Olivier Jean-Marie</director>
-    </credits>
-    <date>2017</date>
-    <country lang="it">FR</country>
-    <episode-num system="onscreen">S5 E7</episode-num>
     <rating system="FSK">
       <value>6+</value>
     </rating>
@@ -54365,12 +53966,6 @@ Enver torna a casa per raccogliere le ultime cose e discute con Hatice riguardo 
       <value>6+</value>
     </rating>
   </programme>
-  <programme channel="Super!.ch" start="20261224032500 +0000" stop="20261224035000 +0000">
-    <title lang="it">Steven Street of Magic</title>
-    <sub-title lang="it">Liceo</sub-title>
-    <desc lang="it">Steven vorrebbe tornare indietro nel tempo per dire al sé stesso giovane di studiare di più a scuola. Siccome la sua magia non arriva ancora a tanto, si reca in un liceo.</desc>
-    <country lang="it">IT</country>
-  </programme>
   <programme channel="Super!.ch" start="20261224035000 +0000" stop="20261224043000 +0000">
     <title lang="it">Camilla Store</title>
     <sub-title lang="it">L'evento</sub-title>
@@ -55785,356 +55380,6 @@ Enver torna a casa per raccogliere le ultime cose e discute con Hatice riguardo 
     <desc lang="it">Fiore ci accompagna alla scoperta dei quartieri più in voga di Tokyo, luoghi di tendenza e di incontro fra i giovani ragazzi giapponesi.</desc>
     <country lang="it">IT</country>
     <episode-num system="onscreen">S5 E5</episode-num>
-  </programme>
-  <programme channel="Mezzo.ch" start="20261224023500 +0000" stop="20261224044500 +0000">
-    <title lang="fr">Mozart: The Great Mass</title>
-    <desc lang="fr">Mozart: The Great Mass Uwe Scholz (chorégraphie).</desc>
-    <date>2013</date>
-  </programme>
-  <programme channel="Mezzo.ch" start="20261224044500 +0000" stop="20261224073000 +0000">
-    <title lang="fr">Haendel: Il trionfo del Tempo e del Disinganno - Giovanni Antonini</title>
-    <desc lang="fr">Giovanni Antonini dirige l'orchestre Il Giardino Armonico dans "Le triomphe du temps et de la désillusion" de Georg Friedrich Haendel, sur un livret de Benedetto Pamphili. Festival Wratislavia Cantans, 5 septembre 2024.</desc>
-    <date>2025</date>
-    <country lang="fr">FR</country>
-  </programme>
-  <programme channel="Mezzo.ch" start="20261224073000 +0000" stop="20261224091000 +0000">
-    <title lang="fr">Young Euro Classic - Ryan Corbett, National Youth Orchestra of Scotland</title>
-    <desc lang="fr">Anna Clyne 1980 - This Midnight Hour Jay Capperauld 1989 - Galvanic Dances for accordion and orchestra Hector Berlioz 1803 - 1869 Symphonie fantastique Op. 14.</desc>
-    <credits>
-      <director>Torben Jacobsen</director>
-    </credits>
-    <date>2026</date>
-    <country lang="fr">DE</country>
-  </programme>
-  <programme channel="Mezzo.ch" start="20261224091000 +0000" stop="20261224092500 +0000">
-    <title lang="fr">Kaiser-Walzer</title>
-    <desc lang="fr">Johann II Strauss - Verbier Festival Orchestra.</desc>
-    <date>2026</date>
-  </programme>
-  <programme channel="Mezzo.ch" start="20261224092500 +0000" stop="20261224093000 +0000">
-    <title lang="fr">Concerto Grosso Op 6 No 1 - Largo</title>
-    <desc lang="fr">Les Talens Lyriques, dirigés par Christophe Rousset, interprètent le "Concerto grosso en ré majeur, op. 6 n° 1", d'Arcangelo Corelli. Une représentation donnée le 8 septembre 2024 lors du Bayreuth Baroque Opera Festival, en Allemagne.</desc>
-    <date>2025</date>
-    <country lang="fr">FR</country>
-  </programme>
-  <programme channel="Mezzo.ch" start="20261224093000 +0000" stop="20261224105500 +0000">
-    <title lang="fr">Jascha Heifetz : le violoniste de Dieu</title>
-    <desc lang="fr">On n'avait pas vu un tel magicien du violon depuis Paganini : Jascha Heifetz. Ce documentaire présente des clips vintage inédits et des films amateurs, qui montrent pourquoi Heifetz était le premier virtuose du violon vraiment moderne.</desc>
-    <date>2015</date>
-    <country lang="fr">FR</country>
-  </programme>
-  <programme channel="Mezzo.ch" start="20261224105500 +0000" stop="20261224123000 +0000">
-    <title lang="fr">Orchestre National du Capitole, González-Monjas, Stéphane Degout: Respighi, Chausson, Ropartz</title>
-    <desc lang="fr">Ottorino Respighi 1879 - 1936 Les Fontaines de Rome Ernest Chausson 1855 - 1899 Poème de l'amour et de la mer Guy Ropartz 1864 - 1955 Quatre poèmes d'après l'Intermezzo d'Henri Heine Ottorino Respighi Les Pins de Rome.</desc>
-    <date>2026</date>
-  </programme>
-  <programme channel="Mezzo.ch" start="20261224123000 +0000" stop="20261224123500 +0000">
-    <title lang="fr">Pavana</title>
-    <desc lang="fr">Francisco Guérau (1649-1722) Pavane Attribuée à Sebastián Durón et José de Torres (vers 1670-1738) "Oui, je peux consentir sans debo". "Yo hermosísima Ninfa" (Récitatif et air de la zarzuela 'El impossible mayor en amor le vence Amor').</desc>
-    <credits>
-      <director>John Blanch</director>
-    </credits>
-    <date>2025</date>
-  </programme>
-  <programme channel="Mezzo.ch" start="20261224123500 +0000" stop="20261224124000 +0000">
-    <title lang="fr">Roméo et Juliette - Premiers transports</title>
-    <desc lang="fr">Une troupe d'artistes lyriques monte sur scène pour offrir une prestation étincelante autour de "Roméo et Juliette", une œuvre majeure.</desc>
-    <date>2024</date>
-  </programme>
-  <programme channel="Mezzo.ch" start="20261224124000 +0000" stop="20261224124500 +0000">
-    <title lang="fr">John Dowland - Can She Excuse my Wrongs</title>
-    <desc lang="fr">Un ensemble livre une interprétation étincelante de "Can She Excuse My Wrongs", une chanson de la fin du 16e siècle composée par John Dowland.</desc>
-    <date>2024</date>
-  </programme>
-  <programme channel="Mezzo.ch" start="20261224124500 +0000" stop="20261224125000 +0000">
-    <title lang="fr">Je suis Titania la blonde</title>
-    <desc lang="fr">Jodie Devos, dans le rôle de Philine, interprète l'aria "Je suis Titania la blonde", tiré de "Mignon" d'Ambroise Thomas. Une représentation donnée le 7 avril 2022 à l'Opéra Royal de Wallonie-Liège, en Belgique.</desc>
-    <credits>
-      <director>Stéphane Vérité</director>
-    </credits>
-    <date>2024</date>
-    <country lang="fr">BE</country>
-  </programme>
-  <programme channel="Mezzo.ch" start="20261224125000 +0000" stop="20261224130000 +0000">
-    <title lang="fr">Don Juan ----- Dance of the furies</title>
-    <desc lang="fr">Il Pomo d'Oro, dirigé par Maxim Emelyanychev, interprète "La danse des furies" tirée de "Don Juan", de Christoph Willibald von Gluck. Une représentation donnée le 29 août 2024 au Festival de musique de Turku, en Finlande.</desc>
-    <credits>
-      <director>Patrick Lauze</director>
-    </credits>
-    <date>2025</date>
-    <country lang="fr">FI</country>
-  </programme>
-  <programme channel="Mezzo.ch" start="20261224130000 +0000" stop="20261224150500 +0000">
-    <title lang="fr">Sleeping Beauty - Christian Spuck</title>
-    <desc lang="fr">Une troupe de danseurs talentueux interprète la chorégraphie enchanteresse de Christian Spuck pour "Sleeping Beauty", captivant ainsi le public.</desc>
-    <date>2024</date>
-  </programme>
-  <programme channel="Mezzo.ch" start="20261224150500 +0000" stop="20261224163500 +0000">
-    <title lang="fr">The Cleveland Orchestra, Marc-André Hamelin, David Robertson : Copland, Gershwin, Ellington</title>
-    <desc lang="fr">Avec le pianiste Marc-André Hamelin et le chef David Robertson, l'Orchestre de Cleveland se frotte au jazz. Place à des œuvres de George Gershwin, Duke Ellington… le groove symphonique !</desc>
-    <credits>
-      <director>Clyde Scott</director>
-    </credits>
-    <date>2026</date>
-    <country lang="fr">US</country>
-  </programme>
-  <programme channel="Mezzo.ch" start="20261224163500 +0000" stop="20261224164000 +0000">
-    <title lang="fr">Messiah - For unto us a child is born</title>
-    <desc lang="fr">John Nelson dirige The English Concert sur "Le Messie" de Georg Friedrich Haendel. Une représentation donnée le 24 novembre 2022 à la Cathédrale Saint-Michel de Coventry, en Angleterre.</desc>
-    <date>2024</date>
-    <country lang="fr">GB</country>
-  </programme>
-  <programme channel="Mezzo.ch" start="20261224164000 +0000" stop="20261224164500 +0000">
-    <title lang="fr">La Traviata : Di Provenza il mar, il suol</title>
-    <desc lang="fr">Massimo Cavalletti et l'Orchestre Philharmonique de Monte-Carlo, dirigés par Massimo Zanetti, interprètent "Di Provenza il mar, il suol" tiré de "La traviata" de Verdi. Une représentation donnée le 23 mars 2023 à l'Opéra de Monte-Carlo, à Monaco.</desc>
-    <date>2024</date>
-    <country lang="fr">MC</country>
-  </programme>
-  <programme channel="Mezzo.ch" start="20261224164500 +0000" stop="20261224165500 +0000">
-    <title lang="fr">Symphonie n° 1, allegro</title>
-    <desc lang="fr">L'Orchestre Philharmonique d'Oslo, dirigé par Klaus Mäkelä, interprète le 2e mouvement de la "Symphonie no 1", de Chostakovitch. Une représentation donnée le 16 janvier 2025 à la salle Konserthus d'Oslo, en Norvège.</desc>
-    <credits>
-      <director>Patrick Lauze</director>
-    </credits>
-    <date>2025</date>
-    <country lang="fr">NO</country>
-  </programme>
-  <programme channel="Mezzo.ch" start="20261224165500 +0000" stop="20261224192000 +0000">
-    <title lang="fr">Handel: Messiah - Coventry Cathedral</title>
-    <desc lang="fr">Georg Frideric Handel (1685 - 1759) Messiah.</desc>
-    <date>2024</date>
-    <country lang="fr">FR</country>
-  </programme>
-  <programme channel="Mezzo.ch" start="20261224192000 +0000" stop="20261224192500 +0000">
-    <title lang="fr">Partita No. 6 ----- Gigue</title>
-    <desc lang="fr">La pianiste Alexandra Dovgan interprète la "Partita n° 6 en mi mineur BWV 830" de Johann Sebastian Bach. Une représentation donnée le 30 juillet 2023 lors du Verbier Festival, en Suisse.</desc>
-    <credits>
-      <director>Sébastien Glas</director>
-    </credits>
-    <date>2024</date>
-    <country lang="fr">CH</country>
-  </programme>
-  <programme channel="Mezzo.ch" start="20261224192500 +0000" stop="20261224193000 +0000">
-    <title lang="fr">Serse - Nemmen coll'ombre</title>
-    <desc lang="fr">La soprano Mari Eriksmoen, accompagnée par l'Orchestre de l'Opéra de Rouen Normandie, interprète "Nemmen coll'ombre" tirée de l'opéra "Serse" d'Haendel. Une représentation donnée le 14 mars 2023 à l'Opéra de Rouen.</desc>
-    <date>2024</date>
-    <country lang="fr">FR</country>
-  </programme>
-  <programme channel="Mezzo.ch" start="20261224193000 +0000" stop="20261224201500 +0000">
-    <title lang="fr">Miles Davis, 100 ans d'avance : Bitches Brew - Yazz Ahmed</title>
-    <desc lang="fr">À l'occasion du centième anniversaire de Miles Davis, cinq hommages pour revisiter ses albums iconiques avec cinq concerts enregistrés au studio de l'Ermitage à Paris.</desc>
-    <credits>
-      <director>David Unger</director>
-      <director>Samuel Thiebaut</director>
-    </credits>
-    <date>2026</date>
-    <country lang="fr">FR</country>
-  </programme>
-  <programme channel="Mezzo.ch" start="20261224201500 +0000" stop="20261224212000 +0000">
-    <title lang="fr">Jowee Omicil 'sMiles' - Hommage à Miles Davis</title>
-    <credits>
-      <director>Nathan Benisty</director>
-    </credits>
-    <date>2026</date>
-  </programme>
-  <programme channel="Mezzo.ch" start="20261224212000 +0000" stop="20261224230000 +0000">
-    <title lang="fr">Chucho Valdés Royal Quartet - Halle aux Grains, Toulouse</title>
-    <desc lang="fr">Un style de jazz afro-cubain chaleureux et virtuose, mêlant rythmes cubains, harmonies contemporaines et influences jazz, rock et classiques.</desc>
-    <date>2026</date>
-  </programme>
-  <programme channel="Mezzo.ch" start="20261224230000 +0000" stop="20261224234500 +0000">
-    <title lang="fr">Brahms : Quintette avec piano Op.34 - Takacs Quartet, Zoltan Kocsis</title>
-    <desc lang="fr">Johannes Brahms 1833 – 1897 Quintette avec piano en fa mineur, opus 34.</desc>
-    <credits>
-      <director>János Darvas</director>
-    </credits>
-    <date>2025</date>
-    <country lang="fr">FR</country>
-  </programme>
-  <programme channel="Mezzo.ch" start="20261224234500 +0000" stop="20261225001500 +0000">
-    <title lang="fr">Brahms : Quintette à cordes n° 1 Op.88 - Takacs Quartet, Nobuko Imai</title>
-    <desc lang="fr">Johannes Brahms (1833-1897) Quintette à cordes n° 1 en fa majeur, opus 88.</desc>
-    <credits>
-      <director>János Darvas</director>
-    </credits>
-    <date>2025</date>
-    <country lang="fr">FR</country>
-  </programme>
-  <programme channel="Mezzo.ch" start="20261225001500 +0000" stop="20261225005000 +0000">
-    <title lang="fr">Brahms : Quintette à cordes n° 2 Op.111 - Takacs Quartet, Nobuko Imai</title>
-    <desc lang="fr">Johannes Brahms (1833-1897) Quintette à cordes n° 2 en sol majeur, opus 111.</desc>
-    <credits>
-      <director>János Darvas</director>
-    </credits>
-    <date>2025</date>
-    <country lang="fr">DE</country>
-  </programme>
-  <programme channel="Mezzo.ch" start="20261225005000 +0000" stop="20261225012000 +0000">
-    <title lang="fr">Brahms : Quintette à cordes n° 2 Op.111 - Takacs Quartet, Nobuko Imai</title>
-    <desc lang="fr">Johannes Brahms (1833-1897) Quintette à cordes n° 2 en sol majeur, opus 111.</desc>
-    <credits>
-      <director>János Darvas</director>
-    </credits>
-    <date>2025</date>
-    <country lang="fr">DE</country>
-  </programme>
-  <programme channel="Mezzo.ch" start="20261225012000 +0000" stop="20261225025500 +0000">
-    <title lang="fr">Royal Concertgebouw Orchestra, Jakub Hrůša, Yunchan Lim: Schumann, Dvořák, Suk</title>
-    <desc lang="fr">Le pianiste Yunchan Lim et le Royal Concertgebouw Orchestra, dirigé par Jakub Hrůša, interprètent des oeuvres de Schumann, Dvořák et Suk. Une représentation donnée le 18 janvier 2026 au Concertgebouw d'Amsterdam.</desc>
-    <date>2026</date>
-    <country lang="fr">FR</country>
-  </programme>
-  <programme channel="Mezzo.ch" start="20261225025500 +0000" stop="20261225041500 +0000">
-    <title lang="fr">Utopia Currentzis Requiem Brahms Musikfest Bremen 24 08 26</title>
-    <date>2026</date>
-    <country lang="fr">DE</country>
-  </programme>
-  <programme channel="Mezzo.ch" start="20261225041500 +0000" stop="20261225050000 +0000">
-    <title lang="fr">Brahms: Quintette avec clarinette Op.115, Berliner Solisten</title>
-    <desc lang="fr">Le Quintette avec clarinette en si mineur, opus 115, est né pendant la dernière période créative de la vie de Brahms. Les Berliner Solisten apportent spontanéité et subtilité à ce pilier du répertoire de chambre.</desc>
-    <date>2025</date>
-    <country lang="fr">DE</country>
-  </programme>
-  <programme channel="Mezzo.ch" start="20261225050000 +0000" stop="20261225064000 +0000">
-    <title lang="fr">Mozart : Sérénades, Orchestre symphonique de la Radio bavaroise, Sir Colin Davis</title>
-    <desc lang="fr">Le Bavarian Radio Symphony Orchestra, dirigé par Sir Colin Davis, interprète la "Sérénade n° 11 en mi bémol majeur" de Mozart. Une représentation donnée le 15 mars 1991 à la Herkulessaal de Munich.</desc>
-    <credits>
-      <director>Hugo Käch</director>
-    </credits>
-    <date>2003</date>
-    <country lang="fr">DE</country>
-  </programme>
-  <programme channel="Mezzo.ch" start="20261225064000 +0000" stop="20261225075000 +0000">
-    <title lang="fr">Dueñas, Kozhukhin, Capuçon, Ridout, Ma, Ax: Brahms - Rencontres Musicales d'Evian</title>
-    <desc lang="fr">Johannes Brahms 1833 - 1897 Sonate pour violon et piano n° 3 en ré mineur op. 108 Quatuor pour piano et cordes n° 3 en ut mineur op. 60.</desc>
-    <date>2026</date>
-    <country lang="fr">FR</country>
-  </programme>
-  <programme channel="Mezzo.ch" start="20261225075000 +0000" stop="20261225091500 +0000">
-    <title lang="fr">Kenny Garrett Sounds From the Ancestors : Jazz à La Villette</title>
-    <desc lang="fr">Fidèle du festival Jazz à La Villette, Kenny Garrett présente le répertoire de son dernier disque en date, qui remonte à 2021, Sounds From the Ancestors. C'est un album qui invoque le spectre de Coltrane et de sa composition Equinox.</desc>
-    <date>2025</date>
-    <country lang="fr">FR</country>
-  </programme>
-  <programme channel="Mezzo.ch" start="20261225091500 +0000" stop="20261225103500 +0000">
-    <title lang="fr">Rocío Molina, Trilogie sur la guitare III : Vuelta a uno</title>
-    <desc lang="fr">La chorégraphe et danseuse Rocío Molina et le guitariste Yerai Cortés interprètent "Trilogie sur la guitare III : Vuelta a uno". Une représentation donnée le 12 mars 2023 au Théâtre national de Catalogne de Barcelone.</desc>
-    <credits>
-      <director>Emilio Belmonte</director>
-    </credits>
-    <date>2023</date>
-    <country lang="fr">ES</country>
-  </programme>
-  <programme channel="Mezzo.ch" start="20261225103500 +0000" stop="20261225120000 +0000">
-    <title lang="fr">Concours Mahler de direction d'orchestre 2026 : Concert final</title>
-    <desc lang="fr">Thomas Adès Suite en trois pièces de 'Powder Her Face' ---- - 1. Ouverture - 2. Valse - 3. Finale Béla Bartók Suite de danses, Sz. 77 ---- - 1. Moderato - 2. Allegro molto - 3. Allegro vivace - 4. Molto tranquillo - 5. Comodo - 6. Finale.</desc>
-    <date>2026</date>
-    <country lang="fr">FR</country>
-  </programme>
-  <programme channel="Mezzo.ch" start="20261225120000 +0000" stop="20261225121000 +0000">
-    <title lang="fr">String Quartet : assez vif, très rythmé</title>
-    <desc lang="fr">Le Modigliani Quartet interprète le deuxième mouvement du "Quatuor à cordes en fa majeur" de Maurice Ravel. Une représentation donnée le 21 novembre 2024 au Thessalonique Concert Hall, en Grèce.</desc>
-    <credits>
-      <director>John Blanch</director>
-    </credits>
-    <date>2025</date>
-    <country lang="fr">GR</country>
-  </programme>
-  <programme channel="Mezzo.ch" start="20261225121000 +0000" stop="20261225145500 +0000">
-    <title lang="fr">Monterverdi : Le Couronnement de Poppée, Théâtre des Champs-Elysées, Paris</title>
-    <desc lang="fr">L'ensemble I Gemelli avec la soprano Mari Eriksmoen dans le rôle-titre, dirigé par Emiliano Gonzalez Toro, interprètent «Le Couronnement de Poppée» de Monteverdi. Une représentation donnée le 25 mai 2023 au Théâtre des Champs-Elysées à Paris.</desc>
-    <credits>
-      <director>Yan Proefrock</director>
-    </credits>
-    <date>2023</date>
-    <country lang="fr">FR</country>
-  </programme>
-  <programme channel="Mezzo.ch" start="20261225145500 +0000" stop="20261225163000 +0000">
-    <title lang="fr">Chaplin - Leipziger Ballett</title>
-    <desc lang="fr">Chaplin Mario Schröder (chorégraphie). Musique de Charlie Chaplin, Benjamin Britten, Samuel Barber, John Adams, Richard Wagner, Charles Ives, Kurt Schwertsik.</desc>
-    <date>2026</date>
-  </programme>
-  <programme channel="Mezzo.ch" start="20261225163000 +0000" stop="20261225164000 +0000">
-    <title lang="fr">Andante &amp; Variations for piano 4 hands K. 501</title>
-    <desc lang="fr">Wolfgang Mozart : Andante et cinq variations en sol majeur pour piano à quatre mains, K. 501.</desc>
-    <credits>
-      <director>Elisabeth Malzer</director>
-    </credits>
-    <date>2024</date>
-    <country lang="fr">FR</country>
-  </programme>
-  <programme channel="Mezzo.ch" start="20261225164000 +0000" stop="20261225164500 +0000">
-    <title lang="fr">Don Juan ----- Dance of the furies</title>
-    <desc lang="fr">Il Pomo d'Oro, dirigé par Maxim Emelyanychev, interprète "La danse des furies" tirée de "Don Juan", de Christoph Willibald von Gluck. Une représentation donnée le 29 août 2024 au Festival de musique de Turku, en Finlande.</desc>
-    <credits>
-      <director>Patrick Lauze</director>
-    </credits>
-    <date>2025</date>
-    <country lang="fr">FI</country>
-  </programme>
-  <programme channel="Mezzo.ch" start="20261225164500 +0000" stop="20261225174500 +0000">
-    <title lang="fr">Trombone Shorty : Jazz à Vienne</title>
-    <desc lang="fr">Concert de Trombone Shorty &amp; Orleans Avenue au festival Jazz à Vienne le 10 juillet 2022. Son style brouille les frontières entre funk, soul, R&amp;B, jazz, hip-hop et rock, un style auquel il a donné un nom : le supafunkrock.</desc>
-    <date>2022</date>
-    <country lang="fr">FR</country>
-  </programme>
-  <programme channel="Mezzo.ch" start="20261225174500 +0000" stop="20261225182500 +0000">
-    <title lang="fr">Miles Davis, 100 ans d'avance : Tutu - Emma-Jean Thackray</title>
-    <desc lang="fr">Dernier grand manifeste sonore de Miles, Tutu relie le jazz, le funk et l'électronique dans une esthétique urbaine, synthétique, stylée et visionnaire.</desc>
-    <date>2026</date>
-    <country lang="fr">FR</country>
-  </programme>
-  <programme channel="Mezzo.ch" start="20261225182500 +0000" stop="20261225191500 +0000">
-    <title lang="fr">Miles Davis - 100 ans d'avance 4 - Hermon Mehari Quintet</title>
-    <desc lang="fr">Hermon Mehari se montre à la hauteur du défi titanesque consistant à reprendre l'un des albums les plus célèbres jamais enregistrés : "Kind of Blue" de Miles Davis.</desc>
-    <credits>
-      <director>David Unger</director>
-      <director>Samuel Thiebaut</director>
-    </credits>
-    <date>2026</date>
-    <country lang="fr">FR</country>
-  </programme>
-  <programme channel="Mezzo.ch" start="20261225191500 +0000" stop="20261225193000 +0000">
-    <title lang="fr">L'apprenti sorcier</title>
-    <desc lang="fr">L'orchestre Les Siècles, dirigé par François-Xavier Roth, interprète "L'Apprenti sorcier" de Paul Dukas. Une représentation donnée le 10 janvier 2023 au Théâtre des Champs-Élysées, à Paris.</desc>
-    <credits>
-      <director>Yan Proefrock</director>
-    </credits>
-    <date>2024</date>
-    <country lang="fr">FR</country>
-  </programme>
-  <programme channel="Mezzo.ch" start="20261225193000 +0000" stop="20261225211000 +0000">
-    <title lang="fr">Morricone dirige Morricone</title>
-    <desc lang="fr">Lors de ce concert donné en 2004, le compositeur et chef d'orchestre italien Ennio Morricone dirige ses propres compositions devenues de grands classiques de la musique de film de cinéma.</desc>
-    <date>2021</date>
-    <country lang="fr">DE</country>
-  </programme>
-  <programme channel="Mezzo.ch" start="20261225211000 +0000" stop="20261225230000 +0000">
-    <title lang="fr">John Eliot Gardiner dirige la Messe en si mineur de Bach</title>
-    <desc lang="fr">John Eliot Gardiner dirige The English Baroque Soloists et le Monteverdi Choir sur "La Messe en si mineur" de Bach. Une représentation donnée le 8 avril 2023 au Château de Versailles.</desc>
-    <date>2023</date>
-    <country lang="fr">FR</country>
-  </programme>
-  <programme channel="Mezzo.ch" start="20261225230000 +0000" stop="20261226015000 +0000">
-    <title lang="fr">Le Couronnement de Poppée de Monteverdi à Versailles</title>
-    <desc lang="fr">L'ensemble Cappella Mediterranea, dirigé par Leonardo García Alarcón, avec Elsa Benoit dans le rôle-titre interprète "Le Couronnement de Poppée" de Monteverdi. Une représentation donnée le 29 janvier 2023 à l'Opéra Royal de Versailles.</desc>
-    <date>2023</date>
-    <country lang="fr">FR</country>
-  </programme>
-  <programme channel="Mezzo.ch" start="20261226015000 +0000" stop="20261226024500 +0000">
-    <title lang="fr">Bugatti Step : l'avant-garde tchèque entre les deux guerres mondiales</title>
-    <desc lang="fr">Inspirés par la pilote Eliška Junková, des compositeurs tchèques comme Jaroslav Ježek et Bohuslav Martinů révolutionnent la musique avec le jazz dans l'entre-deux-guerres.</desc>
-    <date>2026</date>
-    <country lang="fr">CZ</country>
-  </programme>
-  <programme channel="Mezzo.ch" start="20261226024500 +0000" stop="20261226044000 +0000">
-    <title lang="fr">Jonas Kaufmann, Ludovic Tézier - Verdi, Ponchielli - Baden-Baden</title>
-    <desc lang="fr">Ludovic Tézier et Jonas Kaufmann interprètent des compositions de Verdi et Ponchielli, accompagnés par le Deutsche Radio Philharmonie Saarbrücken Kaiserslautern, dirigé par Jochen Rieder. Une représentation donnée le 8 janvier 2023 à Baden-Baden.</desc>
-    <credits>
-      <director>Andreas Morell</director>
-    </credits>
-    <date>2024</date>
-    <country lang="fr">DE</country>
   </programme>
   <programme channel="Mezzo.Live.ch" start="20261224024500 +0000" stop="20261224043500 +0000">
     <title lang="fr">Czech Philharmonic, Semyon Bychkov, Lisa Batiashvili: Beethoven, Strauss</title>
