@@ -27,10 +27,6 @@ https://64b16f23efbee.streamlock.net/teleliguriasud/teleliguriasud/playlist.m3u8
 https://1aadf145546f475282c5b4e658c0ac4b.msvdn.net/live/324149/hlbAWtl/playlist.m3u8
 #EXTINF:-1 tvg-id="Stingray.Classica.I.ch" tvg-name="Stingray.Classica.I.ch" tvg-logo="https://raw.githubusercontent.com/adminquindici/Repository/refs/heads/main/Foto/src.png" tvg-shift="-2",Stingray Classica
 https://lotus.stingray.com/manifest/classica-cla008-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="Mezzo.Live.ch" tvg-name="Mezzo.Live.ch" tvg-logo="https://raw.githubusercontent.com/adminquindici/Repository/refs/heads/main/Foto/mz.jpg",Mezzo Live
-http://stream.mcquack.net/276/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/TpXs1qA.png",Classic Music
-http://stream.mcquack.net/312/index.m3u8
 #EXTINF:-1 tvg-id="Classic Arts Showcase" tvg-name="Classic Arts Showcase" tvg-logo="https://i.imgur.com/M6FFkc3.png",Classic Arts Showcase
 https://classicarts.akamaized.net/hls/live/1024257/CAS/master.m3u8
 #EXTINF:-1 tvg-id="20Mediaset.it" tvg-name="20Mediaset.it" tvg-logo="https://i.imgur.com/It13jwX.png",20 20 Mediaset
@@ -57,7 +53,7 @@ https://d15umi5iaezxgx.cloudfront.net/HBBTV/LA7D/DASH/Live.mpd
 https://live02-seg.msf.cdn.mediaset.net/live/ch-ka/ka-clr.isml/index.m3u8
 #EXTINF:-1 tvg-id="Real.Time.ch" tvg-name="Real.Time.ch" tvg-logo="https://raw.githubusercontent.com/adminquindici/Repository/refs/heads/main/Foto/real.jpg",31 Real Time
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/REALTIME/CMAF/index.m3u8
-#EXTINF:-1 tvg-id="QVC" tvg-name="QVC" tvg-logo="https://i.imgur.com/Ea7iUX2.png",32 QVC
+#EXTINF:-1 tvg-id="QVC.it" tvg-name="QVC.it" tvg-logo="https://raw.githubusercontent.com/adminquindici/Repository/refs/heads/main/Foto/qv.png",32 QVC
 https://qrg.akamaized.net/hls/live/2017383/lsqvc1it/master.m3u8
 #EXTINF:-1 tvg-id="Food.Network.IT.ch" tvg-name="Food.Network.IT.ch" tvg-logo="https://raw.githubusercontent.com/adminquindici/Repository/refs/heads/main/Foto/fn.jpg",33 Food Network
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/FOODNETWORK/CMAF/index.m3u8
@@ -65,7 +61,7 @@ https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out
 https://live02-seg.msf.cdn.mediaset.net/live/ch-b6/b6-clr.isml/index.m3u8
 #EXTINF:-1 tvg-id="Focus.it" tvg-name="Focus.it" tvg-logo="https://i.imgur.com/M4smqpF.png",35 Focus
 https://live02-seg.msf.cdn.mediaset.net/live/ch-fu/fu-clr.isml/index.m3u8
-#EXTINF:-1 tvg-id="RTL 102.5 TV" tvg-name="RTL 102.5 TV" tvg-logo="https://i.imgur.com/KdissvS.png",36 RTL 102.5 TV
+#EXTINF:-1 tvg-id="RTL102.5TV.it" tvg-name="RTL102.5TV.it" tvg-logo="https://raw.githubusercontent.com/adminquindici/Repository/refs/heads/main/Foto/rtl.jpg",36 RTL 102.5 TV
 https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S97044836/tbbP8T1ZRPBL/playlist.m3u8
 #EXTINF:-1 tvg-id="Discovery.Channel.I.ch" tvg-name="Discovery.Channel.I.ch" tvg-logo="https://raw.githubusercontent.com/adminquindici/Repository/refs/heads/main/Foto/discov.png",37 Discovery Channel
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DISCOVERYCHANNEL/CMAF/index.m3u8
@@ -101,7 +97,7 @@ https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746990&output=7
 https://live02-seg.msf.cdn.mediaset.net/live/ch-kq/kq-clr.isml/index.m3u8
 #EXTINF:-1 tvg-id="HGTV.it" tvg-name="HGTV.it" tvg-logo="https://raw.githubusercontent.com/adminquindici/Repository/refs/heads/main/Foto/hgtv.png",56 HGTV
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/HGTV/CMAF/index.m3u8
-#EXTINF:-1 tvg-id="RaiScuola.it" tvg-name="RaiScuola.it" tvg-logo="https://raw.githubusercontent.com/adminquindici/Repository/refs/heads/main/Foto/ra.png",57 Rai Scuola
+#EXTINF:-1 tvg-id="Italiana.it" tvg-name="Italiana.it" tvg-logo="https://raw.githubusercontent.com/adminquindici/Repository/refs/heads/main/Foto/ra.png",57 Italiana
 https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=747011&output=7
 #EXTINF:-1 tvg-id="Rai.Sport.+.ch" tvg-name="Rai.Sport.+.ch" tvg-logo="https://raw.githubusercontent.com/adminquindici/Repository/refs/heads/main/Foto/ra.png",58 Rai Sport
 https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=358025&output=7
@@ -113,6 +109,8 @@ https://sportsitalia-samsungitaly.amagi.tv/playlist.m3u8
 https://5a1178b42cc03.streamlock.net/travel/travel/playlist.m3u8
 #EXTINF:-1 tvg-id="DonnaTV.it" tvg-name="Donna TV" tvg-logo="https://i.imgur.com/Aa1Abme.png",62 Donna TV
 https://5f11919dca3bd.streamlock.net/donnatv/donnatv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://provider-static.plex.tv/epg/cms/production/81e4bfb2-79b6-433f-9501-7e93698aa587/251113_IlSole24OreTV_logoKWHT_REALLYRDX.png" tvg-chno="63" channel-number="63",63 IL Sole 24 Ore TV
+https://amg14891-amg14891c8-amgplt0395.playout.now3.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="SuperTennis.it" tvg-name="SuperTennis.it" tvg-logo="https://i.imgur.com/GzsPlbX.png",64 Super Tennis
 https://live-embed.supertennix.hiway.media/restreamer/supertennix_client/gpu-a-c0-16/restreamer/outgest/aa3673f1-e178-44a9-a947-ef41db73211a/manifest.m3u8
 #EXTINF:-1 tvg-id="AlmaTV.it" tvg-name="AlmaTV.it" tvg-logo="https://i.imgur.com/Y8JiDwN.png",65 Alma TV
@@ -121,6 +119,8 @@ https://5f11919dca3bd.streamlock.net/almatv/almatv/playlist.m3u8
 https://live02-seg.msr.cdn.mediaset.net/live/ch-ec/ec-clr.isml/index.m3u8
 #EXTINF:-1 tvg-id="R101 TV" tvg-name="R101 TV" tvg-logo="https://i.imgur.com/mWeEa9T.png",67 R101 TV
 https://live02-seg.msr.cdn.mediaset.net/live/ch-er/er-clr.isml/index.m3u8
+#EXTINF:-1 tvg-name="BOM Channel" tvg-logo="https://i.imgur.com/hISoOK3.png" tvg-country="IT",68 BOM Channel
+https://5f22d76e220e1.streamlock.net/canale6/canale6/playlist.m3u8
 #EXTINF:-1 tvg-id="Deejay TV" tvg-name="Deejay TV" tvg-logo="https://i.imgur.com/rlaKH6k.png",69 Deejay TV
 https://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S85984808/sMO0tz9Sr2Rk/playlist.m3u8
 #EXTINF:-1 tvg-id="Radio Italia TV" tvg-name="Radio Italia TV" tvg-logo="https://i.imgur.com/4VCEJuJ.png",70 Radio Italia TV
@@ -141,45 +141,19 @@ https://fox-foxnewsnow-vizio.amagi.tv/playlist.m3u8
 https://dqmhiwgbe98iq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-1e8xhm2nv4xdw/index.m3u8
 #EXTINF:-1 tvg-id="Rally TV" tvg-name="Rally TV" tvg-logo="https://raw.githubusercontent.com/adminquindici/Repository/refs/heads/main/Foto/w.jpg",Rally TV
 https://dms.redbull.tv/v5/destination/rallytv/07f960dc-fd36-466c-971f-64a597518b83/personal_computer/http/us/en_US/playlist.m3u8
-#EXTINF:-1 tvg-id="Sky Sports Tennis" tvg-name="Sky Sports Tennis" tvg-logo="https://raw.githubusercontent.com/adminquindici/Repository/refs/heads/main/Foto/sy.jpg",Sky Sports Tennis
-https://bl.rutube.ru/livestream/5f5dc9d64b43dfc740e92f2bdf2b0d38/index.m3u8?s=q1hKYo31V3o7J2bvt5hUqQ&e=2066519930&scheme=https
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/adminquindici/Repository/refs/heads/main/Foto/sport.jpg",Sport 01
-http://31.148.5.241/Match_Football_2_HD/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/adminquindici/Repository/refs/heads/main/Foto/sport.jpg",Sport 02
-http://31.148.5.241/Match_Football_3_HD/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/adminquindici/Repository/refs/heads/main/Foto/sport.jpg",Sport 03
-http://91.205.196.7:8000/play/a030
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/adminquindici/Repository/refs/heads/main/Foto/sport.jpg",Sport 04
-http://31.148.5.241/Match_Football_1_HD/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/adminquindici/Repository/refs/heads/main/Foto/sport.jpg",Sport 10
-http://91.205.196.7:8000/play/a02z
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/adminquindici/Repository/refs/heads/main/Foto/sport.jpg" tvg-chno="11" channel-number="11",Sport 11
+#EXTINF:-1 tvg-chno="11" channel-number="11",Sport 11
 https://antik.zappr.stream/test_sport1_25p/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/adminquindici/Repository/refs/heads/main/Foto/sport.jpg" tvg-chno="12" channel-number="12",Sport 12
+#EXTINF:-1 tvg-chno="12" channel-number="12",Sport 12
 https://antik.zappr.stream/test_sport_2/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/adminquindici/Repository/refs/heads/main/Foto/sport.jpg" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",Sport 13
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-http://stream.mcquack.net/235/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/adminquindici/Repository/refs/heads/main/Foto/sport.jpg" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",Sport 14
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-http://stream.mcquack.net/234/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/adminquindici/Repository/refs/heads/main/Foto/sport.jpg",Sport 18
-http://superxlatino.com:8880/heNedBhs57gv/5Pmeg34YzzaC/167742
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/adminquindici/Repository/refs/heads/main/Foto/sport.jpg",Sport 19
-http://superxlatino.com:8880/gonzalo@2983/4yT3Mt9abarh/167742
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/adminquindici/Repository/refs/heads/main/Foto/sport.jpg",Sport 20
-http://superxlatino.com:8880/gonzalo8829291@/YjzfesrxAG6V/167742
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/adminquindici/Repository/refs/heads/main/Foto/sport.jpg",Sport 21
-http://play.pelusa.online:8080/Anmtz23/5QkDV4upQ7rC/335439
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/adminquindici/Repository/refs/heads/main/Foto/sport.jpg",Sport 22
-http://play.pelusa.online:8080/AOrtiz/6ndLaJp2qG6K/335439
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/adminquindici/Repository/refs/heads/main/Foto/sport.jpg",Sport 25
-http://play.pelusa.online:8080/AOrtiz/6ndLaJp2qG6K/260357
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/adminquindici/Repository/refs/heads/main/Foto/sport.jpg",Sport 26
-http://vlcdc.org:80/lYG1EKR6m8/uXcRu8sQ2S/24718
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/adminquindici/Repository/refs/heads/main/Foto/sport.jpg",Sport 27
-http://vlcdc.org:80/lYG1EKR6m8/uXcRu8sQ2S/24717
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/adminquindici/Repository/refs/heads/main/Foto/sport.jpg",Sport 28
-http://vlcdc.org:80/lYG1EKR6m8/uXcRu8sQ2S/4385
+#EXTINF:-1,Sport 52
+http://85.117.61.84/setanta2/index.m3u8
+#EXTINF:-1,Sport 54
+http://88.212.15.50/live/test_sport1_25p/playlist.m3u8
+#EXTINF:-1,Sport 55
+http://88.212.7.14/live/sport1_hun/index.m3u8
+#EXTINF:-1,Sport 56
+http://88.212.7.14/live/spiler1/index.m3u8
+#EXTINF:-1,Sport 57
+http://88.212.7.14/live/spiler2/index.m3u8
 #EXTINF:-1 tvg-id="TGR Liguria" tvg-name="TGR Liguria" tvg-logo="https://i1.wp.com/livornopress.it/wp-content/uploads/2021/11/TGR_logo.jpg",TGR Liguria
 https://tgrliguria-dash-live.akamaized.net/dash/live/2025588/tgrliguria/manifest.mpd
