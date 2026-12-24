@@ -102,12 +102,6 @@
   <channel id="Tv8.it">
     <display-name lang="it">Tv8.it</display-name>
   </channel>
-  <programme start="20261224024700 +0100" stop="20261224032700 +0100" channel="20Mediaset.it">
-    <title lang="it">The Flash - Negativo - I parte</title>
-    <desc lang="it">Dopo aver ucciso il Thawne nel carcere dell'A.R.G.U.S., le Forze Negative si presentano ai laboratori Fast Track per uccidere anche l'ultimo Thawne rimasto. - -</desc>
-    <episode-num system="onscreen">S8 E19</episode-num>
-    <episode-num system="xmltv_ns">7 . 18 . </episode-num>
-  </programme>
   <programme start="20261224032700 +0100" stop="20261224040700 +0100" channel="20Mediaset.it">
     <title lang="it">The Flash - Negativo - II parte</title>
     <desc lang="it">Cecile scopre il motivo della sua recente impennata di poteri: le Forze Positive hanno bisogno del suo aiuto per poter riportare equilibrio nell'Universo. - -</desc>
@@ -1031,12 +1025,6 @@ Intanto, House viene a sapere che Amber e Wilson stanno insieme da alcuni mesi. 
     <category lang="it">azione</category>
     <category lang="it">fantascienza</category>
     <category lang="it">dimensioni parallele</category>
-  </programme>
-  <programme start="20261224023000 +0100" stop="20261224031300 +0100" channel="27Mediaset.it">
-    <title lang="it">La signora del West - La spedizione - II parte</title>
-    <desc lang="it">Grace, Myra e Dorothy si rendono conto che non possono sprecare l'opportunita' di scalare la montagna. Sulla strada trovano Michaela e la soccorrono. - -</desc>
-    <episode-num system="onscreen">S4 E9</episode-num>
-    <episode-num system="xmltv_ns">3 . 8 . </episode-num>
   </programme>
   <programme start="20261224031300 +0100" stop="20261224035800 +0100" channel="27Mediaset.it">
     <title lang="it">La signora del West - La natura e i suoi tempi</title>
@@ -2462,20 +2450,6 @@ Intanto, House viene a sapere che Amber e Wilson stanno insieme da alcuni mesi. 
   </programme>
   <programme start="20261229060000 +0100" stop="20261229070000 +0100" channel="AlmaTV.it">
     <title lang="it">Dolci tentazioni</title>
-  </programme>
-  <programme start="20261224030500 +0100" stop="20261224031500 +0100" channel="Boing.it">
-    <title lang="it">Lo straordinario mondo di Gumball - La fila</title>
-    <desc lang="it">Gumball è un simpatico gatto blu combina - guai che ogni giorno vive straordinarie avventure assieme a Darwin, l'amico pesciolino. - -</desc>
-    <category lang="it">scoperta e avventura</category>
-    <episode-num system="onscreen">S5 E38</episode-num>
-    <episode-num system="xmltv_ns">4 . 37 . </episode-num>
-  </programme>
-  <programme start="20261224031500 +0100" stop="20261224032500 +0100" channel="Boing.it">
-    <title lang="it">Lo straordinario mondo di Gumball - Cantando</title>
-    <desc lang="it">Gumball è un simpatico gatto blu combina - guai che ogni giorno vive straordinarie avventure assieme a Darwin, l'amico pesciolino. - -</desc>
-    <category lang="it">scoperta e avventura</category>
-    <episode-num system="onscreen">S5 E39</episode-num>
-    <episode-num system="xmltv_ns">4 . 38 . </episode-num>
   </programme>
   <programme start="20261224032500 +0100" stop="20261224033500 +0100" channel="Boing.it">
     <title lang="it">Lo straordinario mondo di Gumball - I pupazzi</title>
@@ -6174,12 +6148,6 @@ Intanto, House viene a sapere che Amber e Wilson stanno insieme da alcuni mesi. 
     <episode-num system="onscreen">S4 E25</episode-num>
     <episode-num system="xmltv_ns">3 . 24 . </episode-num>
   </programme>
-  <programme start="20261224020400 +0100" stop="20261224031000 +0100" channel="Canale5.it">
-    <title lang="it">Ok il prezzo e' giusto!</title>
-    <desc lang="it">Ogni cosa ha un prezzo, ma solo uno è quello giusto! Tra intuito, strategia e colpi di scena, i concorrenti si mettono alla prova in una sfida all'ultimo prezzo. Conduce Ilary Blasi con Megan Ria. - -</desc>
-    <category lang="it">varietà</category>
-    <category lang="it">quiz</category>
-  </programme>
   <programme start="20261224031000 +0100" stop="20261224044600 +0100" channel="Canale5.it">
     <title lang="it">Fantaghiro'</title>
     <desc lang="it">[Fantastico/Favolistico] - La giovane regina Fantaghiro', in procinto di convolare a nozze con il re Romualdo, guida i propri gendarmi contro i banditi. Regia di L. Bava; ITA 1992 - -</desc>
@@ -7040,33 +7008,6 @@ Intanto, House viene a sapere che Amber e Wilson stanno insieme da alcuni mesi. 
     <title lang="it">1% Club - La risposta e' sotto i vostri occhi</title>
     <desc lang="it">Quanto vale il tuo intuito? Michelle Hunziker guida Club dell'1%, il game show che mette alla prova logica e ingegno per conquistare un ricco jackpot. - -</desc>
     <category lang="it">talent show</category>
-  </programme>
-  <programme start="20261224030500 +0100" stop="20261224031500 +0100" channel="Cartoonito.it">
-    <title lang="it">Simone - L'aquilone</title>
-    <desc lang="it">Simone è un coniglietto pieno di energia, dinamico, creativo e birichino, gli piace credere di essere un supereroe mascherandosi da Superconiglio! Di fronte a una difficoltà o a una paura, torna spesso ad essere un piccolo coniglio. E non si vergogna di confidarsi con i suoi genitori e di chiedere loro un consiglio e la loro protezione. - -</desc>
-    <category lang="it">per i bimbi piccoli</category>
-    <episode-num system="onscreen">S1 E21</episode-num>
-    <episode-num system="xmltv_ns">0 . 20 . </episode-num>
-  </programme>
-  <programme start="20261224031500 +0100" stop="20261224032000 +0100" channel="Cartoonito.it">
-    <title lang="it">Simone - La macchinina scomparsa</title>
-    <desc lang="it">Simone è un coniglietto pieno di energia, dinamico, creativo e birichino, gli piace credere di essere un supereroe mascherandosi da Superconiglio! Di fronte a una difficoltà o a una paura, torna spesso ad essere un piccolo coniglio. E non si vergogna di confidarsi con i suoi genitori e di chiedere loro un consiglio e la loro protezione. - -</desc>
-    <category lang="it">per i bimbi piccoli</category>
-    <episode-num system="onscreen">S1 E22</episode-num>
-    <episode-num system="xmltv_ns">0 . 21 . </episode-num>
-  </programme>
-  <programme start="20261224032000 +0100" stop="20261224032500 +0100" channel="Cartoonito.it">
-    <title lang="it">Simone - La band dei coniglietti</title>
-    <desc lang="it">Simone è un coniglietto pieno di energia, dinamico, creativo e birichino, gli piace credere di essere un supereroe mascherandosi da Superconiglio! Di fronte a una difficoltà o a una paura, torna spesso ad essere un piccolo coniglio. E non si vergogna di confidarsi con i suoi genitori e di chiedere loro un consiglio e la loro protezione. - -</desc>
-    <episode-num system="onscreen">S1 E23</episode-num>
-    <episode-num system="xmltv_ns">0 . 22 . </episode-num>
-  </programme>
-  <programme start="20261224032500 +0100" stop="20261224033000 +0100" channel="Cartoonito.it">
-    <title lang="it">Simone - Il piccolo infermiere</title>
-    <desc lang="it">Simone è un coniglietto pieno di energia, dinamico, creativo e birichino, gli piace credere di essere un supereroe mascherandosi da Superconiglio! Di fronte a una difficoltà o a una paura, torna spesso ad essere un piccolo coniglio. E non si vergogna di confidarsi con i suoi genitori e di chiedere loro un consiglio e la loro protezione. - -</desc>
-    <category lang="it">per i bimbi piccoli</category>
-    <episode-num system="onscreen">S1 E24</episode-num>
-    <episode-num system="xmltv_ns">0 . 23 . </episode-num>
   </programme>
   <programme start="20261224033000 +0100" stop="20261224033500 +0100" channel="Cartoonito.it">
     <title lang="it">Simone - Il migliore amico di Simone</title>
@@ -13833,13 +13774,6 @@ Gli animali più evoluti, poi, oltre a occuparsi del nutrimento e della difesa d
     <episode-num system="onscreen">S3 E4</episode-num>
     <episode-num system="xmltv_ns">2 . 3 . </episode-num>
   </programme>
-  <programme start="20261224023500 +0100" stop="20261224032500 +0100" channel="HGTV.it">
-    <title lang="it">Donne in affari (Grandi trasformazioni)</title>
-    <desc lang="it">Mina e Karen acquistano una casa molto piccola, che pero' ha grossi problemi. Le due riusciranno ad ingrandirla e ad attirare qualche acquirente? - -</desc>
-    <category lang="it" />
-    <episode-num system="onscreen">S1 E2</episode-num>
-    <episode-num system="xmltv_ns">0 . 1 . </episode-num>
-  </programme>
   <programme start="20261224032500 +0100" stop="20261224041500 +0100" channel="HGTV.it">
     <title lang="it">Donne in affari (Casa vittoriana)</title>
     <desc lang="it">Mina e Karen tentano di non spendere troppo in una vecchia casa sulla quale stanno lavorando. Riusciranno a salvare questo tesoro dell'epoca vittoriana? - -</desc>
@@ -15904,13 +15838,6 @@ Un premio oscar per il film che racconta dei difficili rapporti familiari tra Ca
     <category lang="it">azione</category>
     <category lang="it">drammatico</category>
   </programme>
-  <programme start="20261224024900 +0100" stop="20261224031200 +0100" channel="Italia2.it">
-    <title lang="it">Detective conan - Minaccia allo stadio - i parte</title>
-    <desc lang="it">Conan, Ai e gli altri vanno allo stadio a vedere una partita di pallone. Per camuffare meglio Ai da occhi indiscreti, Conan le presta il suo cappellino. - -</desc>
-    <category lang="it">anime</category>
-    <episode-num system="onscreen">S2 E10</episode-num>
-    <episode-num system="xmltv_ns">1 . 9 . </episode-num>
-  </programme>
   <programme start="20261224031200 +0100" stop="20261224033400 +0100" channel="Italia2.it">
     <title lang="it">Detective conan - Minaccia allo stadio - ii parte</title>
     <desc lang="it">Le indagini continuano ma tutti sembrano brancolare nel buio. Soltanto Conan pare capirci qualcosa. - -</desc>
@@ -17523,13 +17450,6 @@ Un premio oscar per il film che racconta dei difficili rapporti familiari tra Ca
     <episode-num system="onscreen">S12 E22</episode-num>
     <episode-num system="xmltv_ns">11 . 21 . </episode-num>
   </programme>
-  <programme start="20261224015400 +0100" stop="20261224031900 +0100" channel="LA5.it">
-    <title lang="it">Elisa di Rivombrosa - S1 Ep6</title>
-    <desc lang="it">Elisa e Fabrizio trascorrono la loro prima notte insieme. Decidono di sposarsi in segreto e contattano don Tognino, che prima rifiuta poi acconsente. Il giorno delle nozze, trovano il parroco misteriosamente sgozzato sull'altare. - -</desc>
-    <category lang="it">sentimentale</category>
-    <episode-num system="onscreen">S1 E6</episode-num>
-    <episode-num system="xmltv_ns">0 . 5 . </episode-num>
-  </programme>
   <programme start="20261224031900 +0100" stop="20261224040000 +0100" channel="LA5.it">
     <title lang="it">Love, Reason, Get Even - S1 Ep47</title>
     <desc lang="it">Yalcin ha ipotecato il ristorante per poter avere il denaro e restituirlo a Ozan, e lo consegna a Esra. Ekrem è ancora a casa di Zeynep con Elif, e quando esce per comprare il pane viene riconosciuto da tutti, e la notizia arriva a Zumrut. - -</desc>
@@ -18438,13 +18358,6 @@ Un premio oscar per il film che racconta dei difficili rapporti familiari tra Ca
   <programme start="20261228225800 +0100" stop="20261229005000 +0100" channel="LA5.it">
     <title lang="it">La piccola principessa</title>
     <desc lang="it">[Commedia] - Nella Londra vittoriana un ufficiale vedovo parte per una guerra coloniale in Africa, lasciando la figlia in un collegio. Sola, dovra' affrontare le avversita' della vita. Regia di A. Cuaron; USA 1995 - -</desc>
-  </programme>
-  <programme start="20261224024500 +0100" stop="20261224032500 +0100" channel="La7.it">
-    <title lang="it">Le parole della salute</title>
-    <desc lang="it">Salute e benessere con Annalisa Manduca: i progressi della medicina, la ricerca, la prevenzione e gli aspetti della quotidianita' che contribuiscono a migliorare la vita delle persone. - -</desc>
-    <category lang="it" />
-    <episode-num system="onscreen">S8 E14</episode-num>
-    <episode-num system="xmltv_ns">7 . 13 . </episode-num>
   </programme>
   <programme start="20261224032500 +0100" stop="20261224052000 +0100" channel="La7.it">
     <title lang="it">L'aria che tira</title>
@@ -21056,13 +20969,6 @@ Arriva cosi'poco dopo il direttore della Sip il quale assicura a Sandra che il c
     <category lang="it" />
     <episode-num system="onscreen">S9 E2</episode-num>
     <episode-num system="xmltv_ns">8 . 1 . </episode-num>
-  </programme>
-  <programme start="20261224024500 +0100" stop="20261224033000 +0100" channel="Rai1.it">
-    <title lang="it">Tutti pazzi per amore - S2E4 - Cosa resterà (di questi anni '80)</title>
-    <desc lang="it">Lea ed Ermanno passano la notte insieme e, per Lea, l'evento deve restare un segreto. Nel frattempo, Cristina si iscrive ad un corso di kick - boxing dove incontra Raoul, un ragazzo bellissimo, che si rivela essere il suo insegnante. Laura cerca di far reagire Paolo, facendogli leggere un tema di Cristina, nel quale la figlia ha parlato di Michele. Monica fa un annuncio sconvolgente. - -</desc>
-    <category lang="it" />
-    <episode-num system="onscreen">S2 E4</episode-num>
-    <episode-num system="xmltv_ns">1 . 3 . </episode-num>
   </programme>
   <programme start="20261224033000 +0100" stop="20261224041500 +0100" channel="Rai1.it">
     <title lang="it">Doc Martin S5E4</title>
@@ -24980,13 +24886,6 @@ Arriva cosi'poco dopo il direttore della Sip il quale assicura a Sandra che il c
     <desc lang="it">In Alaska, Chris Cringle, alias Babbo Natale, affronta una crisi economica e accetta un insolito incarico dall'esercito per salvare la sua attività. Ma quando un ragazzino ricco e viziato riceve del carbone, decide di vendicarsi assoldando un killer per eliminarlo. - -</desc>
     <category lang="it" />
   </programme>
-  <programme start="20261224021500 +0100" stop="20261224030700 +0100" channel="Rai5.it">
-    <title lang="it">Overland 19 - Le Indie di Overland - L'India tra ricchezza e povertà - 06/08/2018</title>
-    <desc lang="it">Goa, un porto coloniale creato dai portoghesi e tuttora permeato di questa cultura, religione e storia regala fondali marini della baia nei quali il team decide di immergersi alla ricerca dei relitti di antichi navi mercantili. La spedizione continua verso nord in un'India antica e allo stesso tempo moderna che stupisce i viaggiatori tra secolari mercati di fiori, frutta e spezie. Overland si immerge poi in una sorprendente baraccopoli di Mumbai dalle strette viuzze strabordanti di umanità in cui gli abitanti, nonostante le difficoltà alla quali sono sottoposti quotidianamente, accolgono il team a braccia aperte, sfidandolo addirittura a giocare a cricket! - -</desc>
-    <category lang="it" />
-    <episode-num system="onscreen">S19 E3</episode-num>
-    <episode-num system="xmltv_ns">18 . 2 . </episode-num>
-  </programme>
   <programme start="20261224030700 +0100" stop="20261224041100 +0100" channel="Rai5.it">
     <title lang="it">Newton. La scienza in miniera pt.6</title>
     <desc lang="it">In Italia da almeno due decenni non esistono più miniere metallifere attive. Chiuse a causa della concorrenza di materiali più economici provenienti dall'estero, oggi sono spesso state trasformate in parchi e svolgono un'importante funzione turistica, culturale e scientifica. Davide Coero Borga comincia questo viaggio dal parco Archeo Minerario di San Silvestro, nell'antica miniera del Temperino - Lanzi tra le colline metallifere toscane, dove la coordinatrice Debora Brocchini, responsabile del Parco Archeominerario di S. Silvestro, racconta la genesi e le finalità scientifiche del parco. Con Andrea Dini, geologo dell'Istituto di Geoscienze e Georisorse del CNR di Pisa, entriamo in galleria per scoprire cosa può trovare un geologo in un luogo del genere e quali siano i meccanismi che nel corso di centinaia di milioni di anni hanno creato quelle vene. All'Istituto di Geoscienze e Georisorse del CNR di Pisa scopriamo quali sono le tecniche e gli strumenti di indagine di un geologo quando si analizza un sito, mentre a Firenze, all'Istituto Nazionale di Fisica Nucleare, viene messa a punto un'altra tecnica che sfrutta l'energia cosmica, la radiografia muonica, con la quale è stata mappata la miniera del Temperino e sono state effettuate nuove scoperte: Lorenzo Bonechi e Vitaliano Ciulli, fisici dell'istituto, raccontano le difficoltà e i risultati ottenuti. Ma le miniere non sono solo il passato: la transizione energetica richiede l'utilizzo di numerose materie prime, cosiddette "critiche"; oggi arrivano per lo più da paesi extracomunitari, ma l'Unione Europea ha deciso per i prossimi anni di aumentarne la produzione e la trasformazione sul suolo continentale. - -</desc>
@@ -26027,20 +25926,6 @@ Arriva cosi'poco dopo il direttore della Sip il quale assicura a Sandra che il c
     <title lang="it">Maratona di New York (Film)</title>
     <desc lang="it">Mario e Steve si allenano da settimane per la Maratona di New York, ma quella sera qualcosa è diverso. Tra boschi e silenzi, la loro corsa diventa un confronto serrato, sospeso tra mistero e verità nascoste che affiorano lentamente nella nebbia. - -</desc>
     <category lang="it" />
-  </programme>
-  <programme start="20261224030000 +0100" stop="20261224031000 +0100" channel="RaiGulp.it">
-    <title lang="it">Boyster - Super Mollusco - S1E14 - Il party degli scienziati</title>
-    <desc lang="it">Per fare una sorpresa a Shelby, Boyster decide di dare un party di scienziati a casa loro! - -</desc>
-    <category lang="it" />
-    <episode-num system="onscreen">S1 E14</episode-num>
-    <episode-num system="xmltv_ns">0 . 13 . </episode-num>
-  </programme>
-  <programme start="20261224031000 +0100" stop="20261224032500 +0100" channel="RaiGulp.it">
-    <title lang="it">Boyster - Super Mollusco - S1E15 - Un terzo braccio</title>
-    <desc lang="it">Boyster è in pericolo, quando un terzo braccio che spunta dalla sua testa lo salva. - -</desc>
-    <category lang="it" />
-    <episode-num system="onscreen">S1 E15</episode-num>
-    <episode-num system="xmltv_ns">0 . 14 . </episode-num>
   </programme>
   <programme start="20261224032500 +0100" stop="20261224033500 +0100" channel="RaiGulp.it">
     <title lang="it">OGM Travels - S2E9 - L'oasi deserta nel deserto</title>
@@ -30322,12 +30207,6 @@ Arriva cosi'poco dopo il direttore della Sip il quale assicura a Sandra che il c
     <desc lang="it">North Carolina, 1929. George Pemberton e sua moglie Serena lottano per espandere il loro impero del legname tra spietate ambizioni e illegalità. Ma la perdita di un figlio e la scoperta di un erede illegittimo di George scateneranno la folle gelosia di Serena, trascinando la coppia in un vortice di violenza e autodistruzione senza ritorno. - -</desc>
     <category lang="it" />
   </programme>
-  <programme start="20261224011000 +0100" stop="20261224031000 +0100" channel="RaiPremium.it">
-    <title lang="it">Storie italiane - Puntata del 23/12/2026</title>
-    <desc lang="it">Eleonora Daniele conduce il programma dedicato ai temi di stretta attualità e ai principali casi di cronaca. In studio storie e protagonisti che raccontano in prima persona le loro esperienze. - -</desc>
-    <category lang="it" />
-    <episode-num system="xmltv_ns">2025 .  . </episode-num>
-  </programme>
   <programme start="20261224031000 +0100" stop="20261224043500 +0100" channel="RaiPremium.it">
     <title lang="it">La nave dei sogni - Walfishbay</title>
     <desc lang="it">Sulla nave da crociera MS Amedea, una donna è in viaggio per ritrovare la sua vera figlia. Una professoressa di Latino e Biologia, indurita dalla vita, cerca di rimediare ai danni provocati da sua sorella. - -</desc>
@@ -32502,41 +32381,6 @@ Arriva cosi'poco dopo il direttore della Sip il quale assicura a Sandra che il c
     <category lang="it" />
     <episode-num system="onscreen">S2026 E8</episode-num>
     <episode-num system="xmltv_ns">2025 . 7 . </episode-num>
-  </programme>
-  <programme start="20261224030500 +0100" stop="20261224031000 +0100" channel="RaiYoyo.it">
-    <title lang="it">Dixiland - S2E16 - Dixi e il sole che ha caldo</title>
-    <desc lang="it">Dixi è un elefantino pieno di contentezza, grazia e buon umore. È poetico, dolce, imprevedibile, sognante, sensibile, giocherellone, amichevole, curioso, diretto, esuberante, timido, buffo, allegro... - -</desc>
-    <category lang="it" />
-    <episode-num system="onscreen">S2 E16</episode-num>
-    <episode-num system="xmltv_ns">1 . 15 . </episode-num>
-  </programme>
-  <programme start="20261224031000 +0100" stop="20261224031500 +0100" channel="RaiYoyo.it">
-    <title lang="it">Dixiland - S2E17 - Dixi e il profumo di volpetta</title>
-    <desc lang="it">Dixi è un elefantino pieno di contentezza, grazia e buon umore. È poetico, dolce, imprevedibile, sognante, sensibile, giocherellone, amichevole, curioso, diretto, esuberante, timido, buffo, allegro... - -</desc>
-    <category lang="it" />
-    <episode-num system="onscreen">S2 E17</episode-num>
-    <episode-num system="xmltv_ns">1 . 16 . </episode-num>
-  </programme>
-  <programme start="20261224031500 +0100" stop="20261224032000 +0100" channel="RaiYoyo.it">
-    <title lang="it">Dixiland - S2E18 - Dixi e la paura dei topini</title>
-    <desc lang="it">Dixi è un elefantino pieno di contentezza, grazia e buon umore. È poetico, dolce, imprevedibile, sognante, sensibile, giocherellone, amichevole, curioso, diretto, esuberante, timido, buffo, allegro... - -</desc>
-    <category lang="it" />
-    <episode-num system="onscreen">S2 E18</episode-num>
-    <episode-num system="xmltv_ns">1 . 17 . </episode-num>
-  </programme>
-  <programme start="20261224032000 +0100" stop="20261224032500 +0100" channel="RaiYoyo.it">
-    <title lang="it">Dixiland - S2E19 - Dixi che cosa sono le nuvole?</title>
-    <desc lang="it">Dixi è un elefantino pieno di contentezza, grazia e buon umore. È poetico, dolce, imprevedibile, sognante, sensibile, giocherellone, amichevole, curioso, diretto, esuberante, timido, buffo, allegro... - -</desc>
-    <category lang="it" />
-    <episode-num system="onscreen">S2 E19</episode-num>
-    <episode-num system="xmltv_ns">1 . 18 . </episode-num>
-  </programme>
-  <programme start="20261224032500 +0100" stop="20261224033000 +0100" channel="RaiYoyo.it">
-    <title lang="it">Dixiland - S2E20 - Dixi e la pioggia che bagna</title>
-    <desc lang="it">Dixi è un elefantino pieno di contentezza, grazia e buon umore. È poetico, dolce, imprevedibile, sognante, sensibile, giocherellone, amichevole, curioso, diretto, esuberante, timido, buffo, allegro... - -</desc>
-    <category lang="it" />
-    <episode-num system="onscreen">S2 E20</episode-num>
-    <episode-num system="xmltv_ns">1 . 19 . </episode-num>
   </programme>
   <programme start="20261224033000 +0100" stop="20261224033500 +0100" channel="RaiYoyo.it">
     <title lang="it">Molang - S5E39 - Il robot perfetto</title>
@@ -39798,11 +39642,6 @@ Enver torna a casa per raccogliere le ultime cose e discute con Hatice riguardo 
   <programme start="20261229060000 +0100" stop="20261230000000 +0100" channel="SkyTG24.it">
     <title lang="it">EPG non disponibile</title>
   </programme>
-  <programme start="20261224010000 +0100" stop="20261224032500 +0100" channel="SuperTennis.it">
-    <title lang="it">WTA 1000 Pechino 2026</title>
-    <desc lang="it">Karolina Muchova vs Naoimi Osaka WTA1000 Pechino - -</desc>
-    <category lang="it" />
-  </programme>
   <programme start="20261224032500 +0100" stop="20261224044000 +0100" channel="SuperTennis.it">
     <title lang="it">ATP 500 Vienna 2025</title>
     <desc lang="it">Jannik Sinner vs Alexander Bublik ATP 500 Vienna 2025 - -</desc>
@@ -40113,10 +39952,6 @@ Enver torna a casa per raccogliere le ultime cose e discute con Hatice riguardo 
     <title lang="it">News</title>
     <desc lang="it">News - -</desc>
     <category lang="it" />
-  </programme>
-  <programme start="20261224030100 +0100" stop="20261224031600 +0100" channel="TGCom24.it">
-    <title lang="it">Tgcom rassegna stampa 2026</title>
-    <desc lang="it">Tgcom rassegna stampa 2026 - -</desc>
   </programme>
   <programme start="20261224031600 +0100" stop="20261224034200 +0100" channel="TGCom24.it">
     <title lang="it">Tgcom24 diretta roma 2026</title>
@@ -40892,11 +40727,6 @@ Enver torna a casa per raccogliere le ultime cose e discute con Hatice riguardo 
   <programme start="20261229000000 +0100" stop="20261229001800 +0100" channel="TGCom24.it">
     <title lang="it">Sport Mediaset - La giornata</title>
     <desc lang="it">Le principali notizie sportive della giornata a cura della redazione giornalistica di Sport Mediaset. - -</desc>
-  </programme>
-  <programme start="20261224030000 +0100" stop="20261224033000 +0100" channel="TV2000.it">
-    <title lang="it">SIAMO NOI</title>
-    <desc lang="it">Siamo Noi - Raccontare l attualita , sfidando il pessimismo e accendendo i riflettori sulle buone pratiche di un Italia che ogni giorno costruisce bene comune. - -</desc>
-    <category lang="it" />
   </programme>
   <programme start="20261224033000 +0100" stop="20261224041500 +0100" channel="TV2000.it">
     <title lang="it">Avanzi il prossimo</title>
@@ -41697,14 +41527,6 @@ Enver torna a casa per raccogliere le ultime cose e discute con Hatice riguardo 
     <title lang="it">La Bibbia</title>
     <desc lang="it">La Bibbia - Un film di John Huston. Con Richard Harris, Peter O Toole, Franco Nero. (1966) I primi 22 capitoli della Genesi raccontati da John Huston - -</desc>
     <category lang="it" />
-  </programme>
-  <programme start="20261224023600 +0100" stop="20261224031700 +0100" channel="TopCrime.it">
-    <title lang="it">Law &amp; Order: Special Victims Unit - Il mostro di Glasgow</title>
-    <desc lang="it">Nella notte dopo Halloweene amiche adolescenti, Mia e Perry, e la sorellina di Mia, Zoe, si inoltrano nel fitto bosco di Inwood alla ricerca del misterioso Uomo di Glasgow. Ma durante il tragitto sembrano subire una violenta aggressione: Mia e Perry scompaiono e la piccola Zoe viene ritrovata il mattino dopo in fin di vita, accoltellata. I medici riescono a salvarle la vita e, in base alle sue indicazioni, la polizia trova il probabile colpevole dell'aggressione.... PUÒ NUOCERE AI MINORI. - -</desc>
-    <category lang="it">drammatico</category>
-    <category lang="it">poliziesco</category>
-    <episode-num system="onscreen">S16 E6</episode-num>
-    <episode-num system="xmltv_ns">15 . 5 . </episode-num>
   </programme>
   <programme start="20261224031700 +0100" stop="20261224035900 +0100" channel="TopCrime.it">
     <title lang="it">Law &amp; Order: Special Victims Unit - Privilegi matrimoniali</title>
@@ -42624,11 +42446,6 @@ Enver torna a casa per raccogliere le ultime cose e discute con Hatice riguardo 
     <category lang="it">crime</category>
     <episode-num system="onscreen">S9 E22</episode-num>
     <episode-num system="xmltv_ns">8 . 21 . </episode-num>
-  </programme>
-  <programme start="20261224015000 +0100" stop="20261224033000 +0100" channel="Tv8.it">
-    <title lang="it">Il mio fiocco di neve</title>
-    <desc lang="it">Una fotografa parte alla ricerca di un rarissimo fiocco di neve. - -</desc>
-    <category lang="it" />
   </programme>
   <programme start="20261224033000 +0100" stop="20261224042500 +0100" channel="Tv8.it">
     <title lang="it">Lady Killer</title>
@@ -45735,11 +45552,6 @@ Enver torna a casa per raccogliere le ultime cose e discute con Hatice riguardo 
     <country lang="it">IT</country>
     <episode-num system="onscreen">S2 E2</episode-num>
   </programme>
-  <programme channel="Rai.News.24.ch" start="20261224030000 +0000" stop="20261224033000 +0000">
-    <title lang="it">TG notte</title>
-    <desc lang="it">Il TG1 Notte riassume i fatti principali della giornata. Un racconto tempestivo dall'Italia e dal mondo, curato in diretta dalla redazione, con gli ultimi aggiornamenti di cronaca, politica ed economia, e l'anteprima dei quotidiani in edicola.</desc>
-    <country lang="it">IT</country>
-  </programme>
   <programme channel="Rai.News.24.ch" start="20261224033000 +0000" stop="20261224040000 +0000">
     <title lang="it">Rassegna stampa</title>
     <desc lang="it">Una panoramica sulla rassegna stampa italiana e internazionale, a cura della redazione della rete, in cui vengono analizzati e approfonditi i principali titoli quotidiani.</desc>
@@ -46647,19 +46459,6 @@ Enver torna a casa per raccogliere le ultime cose e discute con Hatice riguardo 
     <date>2022</date>
     <country lang="it">ES</country>
   </programme>
-  <programme channel="Real.Time.ch" start="20261224022000 +0000" stop="20261224031000 +0000">
-    <title lang="it">Incidenti di bellezza</title>
-    <desc lang="it">Incontriamo la giovane operaia Charlotte, che cerca di nascondere gli effetti di un disastroso intervento al seno.</desc>
-    <credits>
-      <director>Francois Gandolfi</director>
-    </credits>
-    <date>2013</date>
-    <country lang="it">GB</country>
-    <episode-num system="onscreen">S1 E4</episode-num>
-    <rating system="FSK">
-      <value>12+</value>
-    </rating>
-  </programme>
   <programme channel="Real.Time.ch" start="20261224031000 +0000" stop="20261224040500 +0000">
     <title lang="it">Incidenti di bellezza</title>
     <desc lang="it">Il chirurgo plastico Vik Vijh e il suo team incontrano Hannah che nasconde le ricadute di un'operazione cosmetica mal riuscita.</desc>
@@ -47133,16 +46932,6 @@ Enver torna a casa per raccogliere le ultime cose e discute con Hatice riguardo 
       <value>12+</value>
     </rating>
   </programme>
-  <programme channel="Motor.Trend.ch" start="20261224023000 +0000" stop="20261224032000 +0000">
-    <title lang="it">Reperti d'assalto</title>
-    <desc lang="it">Michael aiuta le forze armate Bundeswehr a disinnescare una mina sottomarina. In questa occasione, riesce a esaudire un sogno tanto atteso: immergersi con un sottomarino della marina.</desc>
-    <date>2019</date>
-    <country lang="it">DE</country>
-    <episode-num system="onscreen">S7 E13</episode-num>
-    <rating system="FSK">
-      <value>12+</value>
-    </rating>
-  </programme>
   <programme channel="Motor.Trend.ch" start="20261224032000 +0000" stop="20261224034500 +0000">
     <title lang="it">Come è fatto</title>
     <sub-title lang="it">Pompe per il carburante; Mazze da cricket; Macchinette per il resto</sub-title>
@@ -47610,12 +47399,6 @@ Enver torna a casa per raccogliere le ultime cose e discute con Hatice riguardo 
     <rating system="FSK">
       <value>12+</value>
     </rating>
-  </programme>
-  <programme channel="sky.TG.24.ch" start="20261224030000 +0000" stop="20261224033000 +0000">
-    <title lang="it">Tg24 Edicola</title>
-    <desc lang="it">Seguiamo insieme la dettagliata rassegna stampa riguardo ai quotidiani più importanti e rinomati attualmente presenti in edicola.</desc>
-    <date>2014</date>
-    <country lang="it">IT</country>
   </programme>
   <programme channel="sky.TG.24.ch" start="20261224033000 +0000" stop="20261224040000 +0000">
     <title lang="it">Tg24 Edicola</title>
@@ -48437,17 +48220,6 @@ Enver torna a casa per raccogliere le ultime cose e discute con Hatice riguardo 
     <desc lang="it">Seguiamo insieme la dettagliata rassegna stampa riguardo ai quotidiani più importanti e rinomati attualmente presenti in edicola.</desc>
     <date>2014</date>
     <country lang="it">IT</country>
-  </programme>
-  <programme channel="Food.Network.IT.ch" start="20261224025500 +0000" stop="20261224032000 +0000">
-    <title lang="it">Spie al ristorante</title>
-    <sub-title lang="it">Fratello in incognito</sub-title>
-    <desc lang="it">Il proprietario di 3 Tomatoes &amp; A Mozzarella a Las Vegas teme che il direttore del suo ristorante non stia facendo un buon lavoro. La parte più difficile è che il manager è suo fratello.</desc>
-    <date>2012</date>
-    <country lang="it">US</country>
-    <episode-num system="onscreen">S1 E7</episode-num>
-    <rating system="FSK">
-      <value>12+</value>
-    </rating>
   </programme>
   <programme channel="Food.Network.IT.ch" start="20261224032000 +0000" stop="20261224034500 +0000">
     <title lang="it">Spie al ristorante</title>
@@ -50016,11 +49788,6 @@ Enver torna a casa per raccogliere le ultime cose e discute con Hatice riguardo 
     <desc lang="it">Allo York Barbican si accendono i riflettori sul primo dei tre eventi del Triple Crown: si gioca l'UK Championship. Detentore del titolo l'inglese Mark Selby.</desc>
     <date>2026</date>
   </programme>
-  <programme channel="Rai.Sport.+.ch" start="20261224023000 +0000" stop="20261224033000 +0000">
-    <title lang="it">FIS Sci alpino Coppa del Mondo: Madonna Di Campiglio, Slalom maschile: 1a manche</title>
-    <desc lang="it">Le gare del circuito internazionale di Coppa del Mondo FIS di sci alpino.</desc>
-    <date>2026</date>
-  </programme>
   <programme channel="Rai.Sport.+.ch" start="20261224033000 +0000" stop="20261224043000 +0000">
     <title lang="it">FIS Sci alpino Coppa del Mondo: Madonna Di Campiglio, Slalom maschile: 2a manche</title>
     <desc lang="it">Le gare del circuito internazionale di Coppa del Mondo FIS di sci alpino.</desc>
@@ -50275,12 +50042,6 @@ Enver torna a casa per raccogliere le ultime cose e discute con Hatice riguardo 
     <sub-title lang="it">Campionati Italiani Rho: Best of</sub-title>
     <desc lang="it">Segui l'evento di pattinaggio artistico in programma.</desc>
     <date>2026</date>
-  </programme>
-  <programme channel="SPORTITALIA.ch" start="20261224030000 +0000" stop="20261224033000 +0000">
-    <title lang="it">SI Live 24</title>
-    <desc lang="it">L'approfondimento pomeridiano a cura di Sportitalia, con notizie in tempo reale e collegamenti con gli inviati della redazione.</desc>
-    <date>2017</date>
-    <country lang="it">IT</country>
   </programme>
   <programme channel="SPORTITALIA.ch" start="20261224033000 +0000" stop="20261224040000 +0000">
     <title lang="it">SI Live 24</title>
@@ -50802,34 +50563,6 @@ Enver torna a casa per raccogliere le ultime cose e discute con Hatice riguardo 
     <desc lang="it">Sintesi e approfondimenti dedicati alle partite del Manchester City.</desc>
     <date>2014</date>
     <country lang="it">IT</country>
-  </programme>
-  <programme channel="K2.ch" start="20261224025000 +0000" stop="20261224031000 +0000">
-    <title lang="it">Zig &amp; Sharko</title>
-    <sub-title lang="it">Mania di robot</sub-title>
-    <desc lang="it">Marina ha una nuova passione: i robot giganti. Zig è convinto che con una tenuta da robot potrà finalmente sbarazzarsi di Sharko. L'iena, successivamente, decide di procurarsi una vera e propria armatura.</desc>
-    <credits>
-      <director>Olivier Jean-Marie</director>
-    </credits>
-    <date>2019</date>
-    <country lang="it">FR</country>
-    <episode-num system="onscreen">S3 E25</episode-num>
-    <rating system="FSK">
-      <value>6+</value>
-    </rating>
-  </programme>
-  <programme channel="K2.ch" start="20261224031000 +0000" stop="20261224033000 +0000">
-    <title lang="it">Zig &amp; Sharko</title>
-    <sub-title lang="it">Maggiordomo bionico</sub-title>
-    <desc lang="it">Marina ordina un robot tuttofare ma riceve al suo posto una strana macchina costruita da Bernie e controllata da Zig. La sirena è contenta della sua nuova macchina ma Sharko non è della stessa idea.</desc>
-    <credits>
-      <director>Olivier Jean-Marie</director>
-    </credits>
-    <date>2019</date>
-    <country lang="it">FR</country>
-    <episode-num system="onscreen">S3 E26</episode-num>
-    <rating system="FSK">
-      <value>6+</value>
-    </rating>
   </programme>
   <programme channel="K2.ch" start="20261224033000 +0000" stop="20261224035500 +0000">
     <title lang="it">Zig &amp; Sharko</title>
@@ -52707,13 +52440,6 @@ Enver torna a casa per raccogliere le ultime cose e discute con Hatice riguardo 
     <rating system="FSK">
       <value>6+</value>
     </rating>
-  </programme>
-  <programme channel="Frisbee.ch" start="20261224030500 +0000" stop="20261224032500 +0000">
-    <title lang="it">Floopaloo</title>
-    <sub-title lang="it">Dolci risate</sub-title>
-    <desc lang="it">Lisa trova il seme più sorprendente dal terreno della foresta. Questo comincia a crescere non appena sente una risata, e il frutto che produce non è altro che un delizioso dolcino.</desc>
-    <date>2013</date>
-    <episode-num system="onscreen">S1 E8</episode-num>
   </programme>
   <programme channel="Frisbee.ch" start="20261224032500 +0000" stop="20261224034500 +0000">
     <title lang="it">Oggy e i maledetti scarafaggi</title>
@@ -54638,13 +54364,6 @@ Enver torna a casa per raccogliere le ultime cose e discute con Hatice riguardo 
     <rating system="FSK">
       <value>6+</value>
     </rating>
-  </programme>
-  <programme channel="Super!.ch" start="20261224030500 +0000" stop="20261224032500 +0000">
-    <title lang="it">Steven Street of Magic</title>
-    <sub-title lang="it">Rugby</sub-title>
-    <desc lang="it">Steven si allena fin da quando era bambino per diventare un grande mago. Tuttavia, quando era piccolo faceva anche tantissimo sport e la cosa che più gli manca è il senso di squadra.</desc>
-    <country lang="it">IT</country>
-    <episode-num system="onscreen">S1 E9</episode-num>
   </programme>
   <programme channel="Super!.ch" start="20261224032500 +0000" stop="20261224035000 +0000">
     <title lang="it">Steven Street of Magic</title>
