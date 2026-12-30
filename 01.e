@@ -2079,13 +2079,6 @@ Ethan va al lavoro sul campo e si imbatte in un giovane rapinatore che come lui 
   <programme start="20270104060000 +0100" stop="20270104070000 +0100" channel="AlmaTV.it">
     <title lang="it">Dolci tentazioni</title>
   </programme>
-  <programme start="20261230135500 +0100" stop="20261230141000 +0100" channel="Boing.it">
-    <title lang="it">Lo straordinario mondo di Gumball - Dottor Demolitore</title>
-    <desc lang="it">Gumball è un simpatico gatto blu combina - guai che ogni giorno vive straordinarie avventure assieme a Darwin, l'amico pesciolino. - -</desc>
-    <category lang="it">scoperta e avventura</category>
-    <episode-num system="onscreen">S4 E2</episode-num>
-    <episode-num system="xmltv_ns">3 . 1 . </episode-num>
-  </programme>
   <programme start="20261230141000 +0100" stop="20261230142000 +0100" channel="Boing.it">
     <title lang="it">Lo straordinario mondo di Gumball - La gang</title>
     <desc lang="it">Gumball è un simpatico gatto blu combina - guai che ogni giorno vive straordinarie avventure assieme a Darwin, l'amico pesciolino. - -</desc>
@@ -6139,13 +6132,6 @@ Ethan va al lavoro sul campo e si imbatte in un giovane rapinatore che come lui 
   <programme start="20270103234900 +0100" stop="20270104012500 +0100" channel="Canale5.it">
     <title lang="it">Pressing - Nel cuore dello sport</title>
     <desc lang="it">Il programma in diretta con highlights, gol, interviste e commenti della giornata di calcio di Serie A. Condotto da Alberto Brandi e Monica Bertini. - -</desc>
-  </programme>
-  <programme start="20261230134500 +0100" stop="20261230141000 +0100" channel="Cartoonito.it">
-    <title lang="it">La casa delle bambole di Gabby - La caccia al tesoro dei ciondoli</title>
-    <desc lang="it">Gabby e la sua schiera di amici felini si fanno strada nella loro spettacolare casa delle bambole, che nasconde un mondo di incredibili sorprese. - -</desc>
-    <category lang="it">per i bimbi piccoli</category>
-    <episode-num system="onscreen">S3 E17</episode-num>
-    <episode-num system="xmltv_ns">2 . 16 . </episode-num>
   </programme>
   <programme start="20261230141000 +0100" stop="20261230142500 +0100" channel="Cartoonito.it">
     <title lang="it">Chi ha sfidato Ninna e Matti? - Episodio 3</title>
@@ -13567,10 +13553,6 @@ George e Margaret affrontano la spietata famiglia Weboy per riportare a casa il 
     <desc lang="it">Grecia, isola di Cefalonia, durante la seconda guerra mondiale. Il Capitano Corelli conosce la bella Pelagia, il cui fidanzato, il pescatore Mandras, si è unito ai partigiani greci per combattere gli invasori. Tra i due nasce l'amore, ma nel frattempo la guerra prende una piega diversa e gli italiani si trovano a combattere contro i loro ex alleati tedeschi. - -</desc>
     <category lang="it">drammatico</category>
     <category lang="it">sentimentale</category>
-  </programme>
-  <programme start="20261230135200 +0100" stop="20261230141300 +0100" channel="Italia1.it">
-    <title lang="it">Sport Mediaset Extra</title>
-    <desc lang="it">Approfondimento quotidiano in diretta dedicato al mondo dei motori a cura della redazione giornalistica di Sport Mediaset. - -</desc>
   </programme>
   <programme start="20261230141300 +0100" stop="20261230160100 +0100" channel="Italia1.it">
     <title lang="it">I Croods</title>
@@ -23414,13 +23396,6 @@ Rientra a casa ed esultante urla a Sandra di aver trovato una fortuna in dobloni
     <desc lang="it">Maria lavora per una ditta di pulizie, ma è una sognatrice che non si separa mai dal quaderno dove, da 25 anni, appunta in segreto le sue poesie. Quando comincia a lavorare nella "Scuola delle Belle Arti" incontra Hubert, che ne è il guardiano e che le apre un mondo diverso da quello a cui è abituata: un mondo di libertà individuale, di creatività e di esplorazione di nuove possibilità. - -</desc>
     <category lang="it" />
   </programme>
-  <programme start="20261230135500 +0100" stop="20261230141000 +0100" channel="RaiGulp.it">
-    <title lang="it">Robin Hood – S4E14 - Tutti per uno!</title>
-    <desc lang="it">Stig, Liv e Solveig litigano per chi deve portare un forziere di Harald dal Re Riccardo. Harald decide di mandare i suoi tre figli dal re insieme a Robin. Ma lungo la strada, il barone Fitzwalter tenta di rubare il forziere. - -</desc>
-    <category lang="it" />
-    <episode-num system="onscreen">S4 E14</episode-num>
-    <episode-num system="xmltv_ns">3 . 13 . </episode-num>
-  </programme>
   <programme start="20261230141000 +0100" stop="20261230143500 +0100" channel="RaiGulp.it">
     <title lang="it">Ronja - Figlia di brigante - S1E7 - Un canto nella nebbia</title>
     <desc lang="it">Ronja incontra Birk nel bosco. All'improvviso, si forma un fitto banco di nebbia e Ronja viene incantata dal richiamo dei Sottoterrestri. Birk riesce a salvarla tenendola stretta a sé, ma Ronja lo graffia e lo morde nel tentativo di liberarsi. Quando la nebbia svanisce, Ronja non ricorda nulla dell'accaduto, ma trova Birk più simpatico. Al suo ritorno alla rocca, chiede a Mattis se abbia mai preso qualcosa a qualcuno senza chiedere il permesso. Così, Mattis decide di spiegarle cos'è e cosa fa un capobrigante e le dice che un giorno lei dovrà prendere il suo posto. Tuttavia, al solo pensiero di far piangere qualcuno, Ronja sbotta e si rifiuta di seguire le orme del padre. Una volta a letto, la bambina riflette sul fatto che Mattis è e resterà sempre suo padre e che gli vorrà bene a prescindere dalle sue azioni. Quella notte, sogna di svanire nella nebbia insieme ai Sottoterrestri, ma al suo risveglio non ricorda più nulla. - -</desc>
@@ -29221,13 +29196,6 @@ Rientra a casa ed esultante urla a Sandra di aver trovato una fortuna in dobloni
     <title lang="it">Il sole tramonta alle spalle</title>
     <desc lang="it">La storia di Sergio Zavoli, quella più intima, con il legame di amicizia con Fellini, le sue origini romagnole, l'inizio di una grande avventura professionale. - -</desc>
     <category lang="it" />
-  </programme>
-  <programme start="20261230140500 +0100" stop="20261230141000 +0100" channel="RaiYoyo.it">
-    <title lang="it">Peppa Pig - S4E25</title>
-    <desc lang="it">Peppa si diverte a giocare, a provarsi i vestiti e a saltare da una pozzanghera all'altra, combinandone ogni giorno di tutti i colori e vivendo mille divertenti avventure - -</desc>
-    <category lang="it" />
-    <episode-num system="onscreen">S4 E25</episode-num>
-    <episode-num system="xmltv_ns">3 . 24 . </episode-num>
   </programme>
   <programme start="20261230141000 +0100" stop="20261230141500 +0100" channel="RaiYoyo.it">
     <title lang="it">Peppa Pig - S4E26</title>
@@ -37754,12 +37722,6 @@ Nisan per riuscire a parlarle. - -</desc>
     <desc lang="it">Angeli con la pistola - Regia di F. Capra (1961). Avuta la notizia che la figlia Louise sta per arrivare dalla Spagna con il suo promesso sposo, una senza tetto di New York viene aiutata da una banda di - -</desc>
     <category lang="it" />
   </programme>
-  <programme start="20261230132100 +0100" stop="20261230141300 +0100" channel="TopCrime.it">
-    <title lang="it">Cold Case - Delitti irrisolti - Il biglietto dei sogni</title>
-    <desc lang="it">La squadra riapre un caso del 1999 sulla morte di una senzatetto quando i resti della donna vengono rinvenuti in un'auto ritrovata sul fondo di un lago. - -</desc>
-    <episode-num system="onscreen">S4 E18</episode-num>
-    <episode-num system="xmltv_ns">3 . 17 . </episode-num>
-  </programme>
   <programme start="20261230141300 +0100" stop="20261230150300 +0100" channel="TopCrime.it">
     <title lang="it">Rizzoli &amp; Isles - Gli sposi di una notte</title>
     <desc lang="it">In un parco vengono rinvenuti due corpi. Il primo e' il cadavere di un contabile forense, il secondo ancora vivo, e' Edward, l'ex marito di Maura. - -</desc>
@@ -44240,16 +44202,6 @@ Nisan per riuscire a parlarle. - -</desc>
     <date>2014</date>
     <country lang="it">IT</country>
   </programme>
-  <programme channel="K2.ch" start="20261230135500 +0000" stop="20261230141000 +0000">
-    <title lang="it">Alvinnn!!! and the Chipmunks</title>
-    <sub-title lang="it">Il tour</sub-title>
-    <desc lang="it">I Chipmunks non vedono l'ora di dare il via al loro tour mondiale, almeno finché Theodore e Alvin non si rendono conto di tutto ciò che si lasceranno alle spalle.</desc>
-    <credits>
-      <director>Janice Karman</director>
-    </credits>
-    <date>2022</date>
-    <country lang="it">US</country>
-  </programme>
   <programme channel="K2.ch" start="20261230141000 +0000" stop="20261230142000 +0000">
     <title lang="it">Alvinnn!!! and the Chipmunks</title>
     <sub-title lang="it">L'orsetto parlante; La nuova preside</sub-title>
@@ -47288,25 +47240,6 @@ Nisan per riuscire a parlarle. - -</desc>
     <date>2007</date>
     <country lang="it">FR</country>
     <episode-num system="onscreen">S3 E11</episode-num>
-    <rating system="FSK">
-      <value>6+</value>
-    </rating>
-  </programme>
-  <programme channel="Super!.ch" start="20261230134100 +0000" stop="20261230140900 +0000">
-    <title lang="it">I Thunderman</title>
-    <sub-title lang="it">Sfida al country club</sub-title>
-    <desc lang="it">Phoebe chiede aiuto a Max per un torneo di tennis. Il fratello la aiuta, ma, durante la competizione al Link's Family Country Club, Max ha un assaggio di com'è vivere nel lusso.</desc>
-    <credits>
-      <actor role="Phoebe Thunderman">Kira Kosarin</actor>
-      <actor role="Max Thunderman">Jack Griffo</actor>
-      <actor role="Barb Thunderman">Rosa Blasi</actor>
-      <actor role="Hank Thunderman">Christian Tallman</actor>
-      <actor role="Nora Thunderman">Addison Riecke</actor>
-      <actor role="Billy Thunderman">Diego Velázquez</actor>
-    </credits>
-    <date>2015</date>
-    <country lang="it">US</country>
-    <episode-num system="onscreen">S2 E16</episode-num>
     <rating system="FSK">
       <value>6+</value>
     </rating>
