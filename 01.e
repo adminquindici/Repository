@@ -105,14 +105,6 @@
   <channel id="Tv8.it">
     <display-name lang="it">Tv8.it</display-name>
   </channel>
-  <programme start="20261230135000 +0100" stop="20261230143800 +0100" channel="20Mediaset.it">
-    <title lang="it">Chicago Fire - Uccelli predatori</title>
-    <desc lang="it">Dopo aver spento un incendio in un deposito, Severide trova in una delle unità di stoccaggio un carico di armi illegali. Sulla scena arrivano anche due poliziotti, che sembra stiamo indagando su un'organizzazione criminale e che impediscono ai vigili del fuoco di indagare sulla causa dell'incendio. - -</desc>
-    <category lang="it">drammatico</category>
-    <category lang="it">azione</category>
-    <episode-num system="onscreen">S13 E6</episode-num>
-    <episode-num system="xmltv_ns">12 . 5 . </episode-num>
-  </programme>
   <programme start="20261230143800 +0100" stop="20261230152200 +0100" channel="20Mediaset.it">
     <title lang="it">Chicago Med - Non ti faro' del male</title>
     <desc lang="it">Natalie e il dottor Charles si occupano di un attore che finge di essere il padre di una bambina e preferisce avvelenarsi piuttosto che dirle la verità. - -</desc>
@@ -1508,9 +1500,6 @@ Ethan va al lavoro sul campo e si imbatte in un giovane rapinatore che come lui 
   <programme start="20270103230600 +0100" stop="20270104005800 +0100" channel="27Mediaset.it">
     <title lang="it">Superman</title>
     <desc lang="it">[Fantastico/Favolistico] - Arrivato sulla Terra dal pianeta Krypton, Clark Kent diventera' l'indiscusso eroe difensore della giustizia, celandosi dietro l'immagine di un mite reporter. Regia di R. Donner; USA 1978 - -</desc>
-  </programme>
-  <programme start="20261230140000 +0100" stop="20261230143000 +0100" channel="AlmaTV.it">
-    <title lang="it">I sapori del sole</title>
   </programme>
   <programme start="20261230143000 +0100" stop="20261230150000 +0100" channel="AlmaTV.it">
     <title lang="it">In Cucina Con Dani</title>
@@ -5384,14 +5373,6 @@ Ethan va al lavoro sul campo e si imbatte in un giovane rapinatore che come lui 
     <category lang="it">scoperta e avventura</category>
     <episode-num system="onscreen">S4 E32</episode-num>
     <episode-num system="xmltv_ns">3 . 31 . </episode-num>
-  </programme>
-  <programme start="20261230135400 +0100" stop="20261230143000 +0100" channel="Canale5.it">
-    <title lang="it">Beautiful - PrimaTv - S35 Ep190</title>
-    <desc lang="it">Alla casa sulla scogliera, Finn è schiacciato da un peso insostenibile: le sconvolgenti rivelazioni di Li sui suoi sospetti familiari hanno provocato un effetto a catena che lo ha portato a scoprire di essere il padre biologico di Luna. - -</desc>
-    <category lang="it">soap opera</category>
-    <category lang="it">sentimentale</category>
-    <episode-num system="onscreen">S35 E190</episode-num>
-    <episode-num system="xmltv_ns">34 . 189 . </episode-num>
   </programme>
   <programme start="20261230143000 +0100" stop="20261230150000 +0100" channel="Canale5.it">
     <title lang="it">Forbidden Fruit - PrimaTv - S5 Ep26</title>
@@ -23338,13 +23319,6 @@ Rientra a casa ed esultante urla a Sandra di aver trovato una fortuna in dobloni
     <desc lang="it">Maria lavora per una ditta di pulizie, ma è una sognatrice che non si separa mai dal quaderno dove, da 25 anni, appunta in segreto le sue poesie. Quando comincia a lavorare nella "Scuola delle Belle Arti" incontra Hubert, che ne è il guardiano e che le apre un mondo diverso da quello a cui è abituata: un mondo di libertà individuale, di creatività e di esplorazione di nuove possibilità. - -</desc>
     <category lang="it" />
   </programme>
-  <programme start="20261230141000 +0100" stop="20261230143500 +0100" channel="RaiGulp.it">
-    <title lang="it">Ronja - Figlia di brigante - S1E7 - Un canto nella nebbia</title>
-    <desc lang="it">Ronja incontra Birk nel bosco. All'improvviso, si forma un fitto banco di nebbia e Ronja viene incantata dal richiamo dei Sottoterrestri. Birk riesce a salvarla tenendola stretta a sé, ma Ronja lo graffia e lo morde nel tentativo di liberarsi. Quando la nebbia svanisce, Ronja non ricorda nulla dell'accaduto, ma trova Birk più simpatico. Al suo ritorno alla rocca, chiede a Mattis se abbia mai preso qualcosa a qualcuno senza chiedere il permesso. Così, Mattis decide di spiegarle cos'è e cosa fa un capobrigante e le dice che un giorno lei dovrà prendere il suo posto. Tuttavia, al solo pensiero di far piangere qualcuno, Ronja sbotta e si rifiuta di seguire le orme del padre. Una volta a letto, la bambina riflette sul fatto che Mattis è e resterà sempre suo padre e che gli vorrà bene a prescindere dalle sue azioni. Quella notte, sogna di svanire nella nebbia insieme ai Sottoterrestri, ma al suo risveglio non ricorda più nulla. - -</desc>
-    <category lang="it" />
-    <episode-num system="onscreen">S1 E7</episode-num>
-    <episode-num system="xmltv_ns">0 . 6 . </episode-num>
-  </programme>
   <programme start="20261230143500 +0100" stop="20261230150500 +0100" channel="RaiGulp.it">
     <title lang="it">Ronja - Figlia di brigante - S1E8 - Il buio dell'autunno</title>
     <desc lang="it">Con l'arrivo dell'autunno, Mattis è troppo impegnato a capire come liberarsi dei briganti di Borka per dedicarsi alle scorribande da briganti. L'ozio tuttavia crea tensioni all'interno della banda. Lovis mette tutti al lavoro per calmare gli animi. Intanto, con l'avvicinarsi dell'inverno, il bosco diventa silenzioso e Ronja è triste di non vedere più gli animali. Forse è triste anche perché non vede Birk per tutto l'inverno. - -</desc>
@@ -29133,20 +29107,6 @@ Rientra a casa ed esultante urla a Sandra di aver trovato una fortuna in dobloni
     <title lang="it">Il sole tramonta alle spalle</title>
     <desc lang="it">La storia di Sergio Zavoli, quella più intima, con il legame di amicizia con Fellini, le sue origini romagnole, l'inizio di una grande avventura professionale. - -</desc>
     <category lang="it" />
-  </programme>
-  <programme start="20261230142500 +0100" stop="20261230143000 +0100" channel="RaiYoyo.it">
-    <title lang="it">Peppa Pig - S3E3 - La tosse</title>
-    <desc lang="it">A Pedro viene la tosse a scuola. Il dottor Orso Bruno gli dà una medicina cattivissima, ma la tosse si diffonde fra i bambini. Tutti vengono curati, ma ora sono gli adulti ad ammalarsi. Quando prende la tosse anche il dottor Orso Bruno, i bambini vanno a casa sua e si prendono cura di lui... - -</desc>
-    <category lang="it" />
-    <episode-num system="onscreen">S3 E3</episode-num>
-    <episode-num system="xmltv_ns">2 . 2 . </episode-num>
-  </programme>
-  <programme start="20261230143000 +0100" stop="20261230143500 +0100" channel="RaiYoyo.it">
-    <title lang="it">Pino &amp; Shinoby - S1E11 - Un pizzico di fortuna in più</title>
-    <desc lang="it">Shinoby sta lanciano i biscottini a Ninmaru, ma oggi non ne riesce a prendere uno! E proprio sfortunato! Gli ci vorrebbe un po' di fortuna, ma la soluzione non è la piccola carpa che Miaomiao ha al collo, meglio vedere cosa porta fortuna in Italia e in Giappone! Nei due paesi scoprono tantissimi oggetti portafortuna e una volta tornati tutti ne hanno uno, ma Ninmaru? Per lui la fortuna arriva volando, è piccola, nera e con puntini rossi: una coccinella! E funziona perché ora il biscottino lo riesce a prendere al volo al primo colpo. - -</desc>
-    <category lang="it" />
-    <episode-num system="onscreen">S1 E11</episode-num>
-    <episode-num system="xmltv_ns">0 . 10 . </episode-num>
   </programme>
   <programme start="20261230143500 +0100" stop="20261230144000 +0100" channel="RaiYoyo.it">
     <title lang="it">Pino &amp; Shinoby - S1E12 - Che bel castello</title>
@@ -36133,14 +36093,6 @@ Nisan per riuscire a parlarle. - -</desc>
     <desc lang="it">News - -</desc>
     <category lang="it" />
   </programme>
-  <programme start="20261230142000 +0100" stop="20261230143400 +0100" channel="TGCom24.it">
-    <title lang="it">Tgcom24 diretta 2026</title>
-    <desc lang="it">Tgcom24 diretta 2026 - -</desc>
-  </programme>
-  <programme start="20261230143400 +0100" stop="20261230143900 +0100" channel="TGCom24.it">
-    <title lang="it">Tgcom24 - meteo</title>
-    <desc lang="it">Previsioni meteorologiche del territorio italiano, diviso per zone geografiche, dettagliate e costantemente aggiornate. - -</desc>
-  </programme>
   <programme start="20261230143900 +0100" stop="20261230150600 +0100" channel="TGCom24.it">
     <title lang="it">Tgcom24 diretta 2026</title>
     <desc lang="it">Tgcom24 diretta 2026 - -</desc>
@@ -40903,12 +40855,6 @@ Nisan per riuscire a parlarle. - -</desc>
     <date>2025</date>
     <episode-num system="onscreen">S1 E1</episode-num>
   </programme>
-  <programme channel="Rai.News.24.ch" start="20261230140000 +0000" stop="20261230143000 +0000">
-    <title lang="it">Pomeriggio 24</title>
-    <desc lang="it">Striscia informativa pomeridiana dedicata agli aggiornamenti e alle notizie più rilevanti del giorno: attualità, politica, sport, cultura e cronaca. A cura della redazione di Rai News.</desc>
-    <date>2024</date>
-    <country lang="it">IT</country>
-  </programme>
   <programme channel="Rai.News.24.ch" start="20261230143000 +0000" stop="20261230150000 +0000">
     <title lang="it">Pomeriggio 24</title>
     <desc lang="it">Striscia informativa pomeridiana dedicata agli aggiornamenti e alle notizie più rilevanti del giorno: attualità, politica, sport, cultura e cronaca. A cura della redazione di Rai News.</desc>
@@ -42319,13 +42265,6 @@ Nisan per riuscire a parlarle. - -</desc>
       <value>12+</value>
     </rating>
   </programme>
-  <programme channel="sky.TG.24.ch" start="20261230140000 +0000" stop="20261230143000 +0000">
-    <title lang="it">Timeline</title>
-    <desc lang="it">Appuntamento quotidiano pomeridiano per discutere dei fatti di attualità più eclatanti, analizzando quanto accade ogni giorno nella società di cui facciamo parte e in cui interagiamo.</desc>
-    <date>2019</date>
-    <country lang="it">IT</country>
-    <premiere />
-  </programme>
   <programme channel="sky.TG.24.ch" start="20261230143000 +0000" stop="20261230150000 +0000">
     <title lang="it">Timeline</title>
     <desc lang="it">Appuntamento quotidiano pomeridiano per discutere dei fatti di attualità più eclatanti, analizzando quanto accade ogni giorno nella società di cui facciamo parte e in cui interagiamo.</desc>
@@ -42939,16 +42878,6 @@ Nisan per riuscire a parlarle. - -</desc>
     <date>2014</date>
     <country lang="it">IT</country>
   </programme>
-  <programme channel="Food.Network.IT.ch" start="20261230140000 +0000" stop="20261230143500 +0000">
-    <title lang="it">In cucina con Imma e Matteo</title>
-    <desc lang="it">Sfiziose cozze e dolcetti alle mandorle.</desc>
-    <credits>
-      <director>Raffaele Brunetti</director>
-    </credits>
-    <date>2025</date>
-    <country lang="it">IT</country>
-    <episode-num system="onscreen">S3 E4</episode-num>
-  </programme>
   <programme channel="Food.Network.IT.ch" start="20261230143500 +0000" stop="20261230151000 +0000">
     <title lang="it">In cucina con Imma e Matteo</title>
     <sub-title lang="it">Il menu della domenica</sub-title>
@@ -43441,12 +43370,6 @@ Nisan per riuscire a parlarle. - -</desc>
     <rating system="FSK">
       <value>12+</value>
     </rating>
-  </programme>
-  <programme channel="ALMA.TV.ch" start="20261230140000 +0000" stop="20261230143000 +0000">
-    <title lang="it">Il Film è Servito</title>
-    <desc lang="it">Rassegna di film a tema gastronomico allo spazio Alfieri, nella città di Firenze.</desc>
-    <date>2024</date>
-    <country lang="it">IT</country>
   </programme>
   <programme channel="ALMA.TV.ch" start="20261230143000 +0000" stop="20261230150000 +0000">
     <title lang="it">Frittanza: Altro fritto altra corsa</title>
@@ -44088,17 +44011,6 @@ Nisan per riuscire a parlarle. - -</desc>
     <desc lang="it">L'appuntamento con le notizie sui temi della giornata e sul mondo dello sport.</desc>
     <date>2014</date>
     <country lang="it">IT</country>
-  </programme>
-  <programme channel="K2.ch" start="20261230142000 +0000" stop="20261230143500 +0000">
-    <title lang="it">Alvinnn!!! and the Chipmunks</title>
-    <sub-title lang="it">A Is for Alien; Jeanette Enchanted</sub-title>
-    <desc lang="it">Alvin e Simon sono convinti che Theodore sia stato rapito dagli alieni, e devono trovare un modo per salvarlo. Intanto, i Chipmunks organizzano una festa di compleanno da favola per Jeanette.</desc>
-    <credits>
-      <director>Janice Karman</director>
-    </credits>
-    <date>2015</date>
-    <country lang="it">US</country>
-    <episode-num system="onscreen">S1 E2</episode-num>
   </programme>
   <programme channel="K2.ch" start="20261230143500 +0000" stop="20261230144500 +0000">
     <title lang="it">Alvinnn!!! and the Chipmunks</title>
@@ -45524,46 +45436,6 @@ Nisan per riuscire a parlarle. - -</desc>
     <date>2015</date>
     <country lang="it">FR</country>
     <episode-num system="onscreen">S1 E8</episode-num>
-    <rating system="FSK">
-      <value>6+</value>
-    </rating>
-  </programme>
-  <programme channel="Frisbee.ch" start="20261230142000 +0000" stop="20261230143000 +0000">
-    <title lang="it">Grizzy e i Lemming</title>
-    <sub-title lang="it">La Casa dello Yeti</sub-title>
-    <desc lang="it">Grizzy usa un estintore per scacciare i Lemming, ma l'attrezzo vola fuori dalla finestra finendo per colpire una parete di ghiaccio. Questa, crepandosi, svela una creatura spaventosa.</desc>
-    <credits>
-      <director>Victor-Emmanuel Moulin</director>
-      <director>Cédric Lachenaud</director>
-      <director>Alexandre Wahl</director>
-      <director>Corentin Lecourt</director>
-      <director>Clément Girard</director>
-      <director>Idriss Benseghir</director>
-      <director>Célestine Jacquel-Plays</director>
-    </credits>
-    <date>2024</date>
-    <country lang="it">FR</country>
-    <episode-num system="onscreen">S4 E26</episode-num>
-    <rating system="FSK">
-      <value>6+</value>
-    </rating>
-  </programme>
-  <programme channel="Frisbee.ch" start="20261230143000 +0000" stop="20261230143500 +0000">
-    <title lang="it">Grizzy e i Lemming</title>
-    <sub-title lang="it">Noce di cocco</sub-title>
-    <desc lang="it">Una noce di cocco sembra un volto sorridente, così Grizzy inizia a giocarci come se fosse il suo bambolotto, stuzzicando la curiosità dei Lemming.</desc>
-    <credits>
-      <director>Victor-Emmanuel Moulin</director>
-      <director>Cédric Lachenaud</director>
-      <director>Alexandre Wahl</director>
-      <director>Corentin Lecourt</director>
-      <director>Clément Girard</director>
-      <director>Idriss Benseghir</director>
-      <director>Célestine Jacquel-Plays</director>
-    </credits>
-    <date>2024</date>
-    <country lang="it">FR</country>
-    <episode-num system="onscreen">S4 E27</episode-num>
     <rating system="FSK">
       <value>6+</value>
     </rating>
@@ -47109,24 +46981,6 @@ Nisan per riuscire a parlarle. - -</desc>
     <date>2007</date>
     <country lang="it">FR</country>
     <episode-num system="onscreen">S3 E11</episode-num>
-    <rating system="FSK">
-      <value>6+</value>
-    </rating>
-  </programme>
-  <programme channel="Super!.ch" start="20261230140900 +0000" stop="20261230143100 +0000">
-    <title lang="it">Henry Danger</title>
-    <sub-title lang="it">Effetti collaterali</sub-title>
-    <desc lang="it">Mentre cerca di adattarsi al suo nuovo ruolo di Kid Danger, Henry tenta di dividere il suo tempo tra la lotta al crimine, la scuola e la famiglia.</desc>
-    <credits>
-      <actor role="Henry">Jace Norman</actor>
-      <actor role="Ray Manchester">Cooper Barnes</actor>
-      <actor role="Charlotte">Riele Downs</actor>
-      <actor role="Jasper">Sean Ryan Fox</actor>
-      <actor role="Piper">Ella Anderson</actor>
-    </credits>
-    <date>2014</date>
-    <country lang="it">US</country>
-    <episode-num system="onscreen">S1 E3</episode-num>
     <rating system="FSK">
       <value>6+</value>
     </rating>
