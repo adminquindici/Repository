@@ -943,12 +943,6 @@ Ethan va al lavoro sul campo e si imbatte in un giovane rapinatore che come lui 
     <title lang="it">First Strike</title>
     <desc lang="it">[Azione] - Un agente della polizia di Hong Kong e' incaricato dalla CIA e dal KGB di ritrovare una testata nucleare rubata in Ucraina. Regia di S. Tong; HKG 1996 - -</desc>
   </programme>
-  <programme start="20261230132000 +0100" stop="20261230142000 +0100" channel="27Mediaset.it">
-    <title lang="it">La signora del West - Scelte difficili</title>
-    <desc lang="it">Il Dr. Mike sembra non riuscire a conciliare l'esercizio della professione di medico con le cure per la figlia Katie. - -</desc>
-    <episode-num system="onscreen">S5 E2</episode-num>
-    <episode-num system="xmltv_ns">4 . 1 . </episode-num>
-  </programme>
   <programme start="20261230142000 +0100" stop="20261230152000 +0100" channel="27Mediaset.it">
     <title lang="it">La signora del West - Negligenza</title>
     <desc lang="it">Il Dr. Mike somministra a un bambino con una forte diarrea una medicina indiana che ha usato piu' volte con successo. Durante la notte, purtroppo il piccolo Michael muore. - -</desc>
@@ -2078,13 +2072,6 @@ Ethan va al lavoro sul campo e si imbatte in un giovane rapinatore che come lui 
   </programme>
   <programme start="20270104060000 +0100" stop="20270104070000 +0100" channel="AlmaTV.it">
     <title lang="it">Dolci tentazioni</title>
-  </programme>
-  <programme start="20261230141000 +0100" stop="20261230142000 +0100" channel="Boing.it">
-    <title lang="it">Lo straordinario mondo di Gumball - La gang</title>
-    <desc lang="it">Gumball è un simpatico gatto blu combina - guai che ogni giorno vive straordinarie avventure assieme a Darwin, l'amico pesciolino. - -</desc>
-    <category lang="it">scoperta e avventura</category>
-    <episode-num system="onscreen">S4 E3</episode-num>
-    <episode-num system="xmltv_ns">3 . 2 . </episode-num>
   </programme>
   <programme start="20261230142000 +0100" stop="20261230144000 +0100" channel="Boing.it">
     <title lang="it">Lo straordinario mondo di Gumball - Gli altri</title>
@@ -12332,13 +12319,6 @@ Questo straordinario documentario segue le ultime indagini sulla terraferma e so
     <episode-num system="onscreen">S1 E1</episode-num>
     <episode-num system="xmltv_ns">0 . 0 . </episode-num>
   </programme>
-  <programme start="20261230134500 +0100" stop="20261230141500 +0100" channel="HGTV.it">
-    <title lang="it">Casa fuori dal comune (Gli esterni)</title>
-    <desc lang="it">Jasmine aiuta una famiglia a sistemare gli esterni della casa e gli spazi poco pratici all'interno. Inoltre, realizza un bagno straordinario. - -</desc>
-    <category lang="it" />
-    <episode-num system="onscreen">S2 E4</episode-num>
-    <episode-num system="xmltv_ns">1 . 3 . </episode-num>
-  </programme>
   <programme start="20261230141500 +0100" stop="20261230144000 +0100" channel="HGTV.it">
     <title lang="it">Casa fuori dal comune (Casa sull'albero)</title>
     <desc lang="it">Jasmine si occupa di una casa d Huntington Beach, costruendo un salotto accogliente all'aperto e una casa sull'albero. - -</desc>
@@ -16276,11 +16256,6 @@ George e Margaret affrontano la spietata famiglia Weboy per riportare a casa il 
     <category lang="it">commedia</category>
     <category lang="it">natale</category>
   </programme>
-  <programme start="20261230133000 +0100" stop="20261230141500 +0100" channel="La7.it">
-    <title lang="it">TG La7 ore 13.30</title>
-    <desc lang="it">S2025 - Notizie di attualita', cronaca e societa' selezionate dalla redazione di La7. - -</desc>
-    <category lang="it" />
-  </programme>
   <programme start="20261230141500 +0100" stop="20261230163000 +0100" channel="La7.it">
     <title lang="it">Tagada', tutto quanto fa politica</title>
     <desc lang="it">Programma di attualita' che racconta l'Italia reale e quella 'nascosta', tra politica, spettacolo, economia e cronaca. Conduce Tiziana Panella. - -</desc>
@@ -17420,12 +17395,6 @@ George e Margaret affrontano la spietata famiglia Weboy per riportare a casa il 
     <title lang="it">Barbero risponde</title>
     <desc lang="it">S1 - Appuntamento settimanale con lo storico professor Alessandro Barbero, che risponde alle tante domande del suo pubblico. - -</desc>
     <category lang="it" />
-  </programme>
-  <programme start="20261230131100 +0100" stop="20261230141600 +0100" channel="MediasetExtra.it">
-    <title lang="it">Carabinieri - Furto in biblioteca</title>
-    <desc lang="it">Nel liceo di Citta' della Pieve, qualcuno si e' introdotto in sala professori, ha acceso il PC e copiato una versione di greco. - -</desc>
-    <episode-num system="onscreen">S3 E11</episode-num>
-    <episode-num system="xmltv_ns">2 . 10 . </episode-num>
   </programme>
   <programme start="20261230141600 +0100" stop="20261230152300 +0100" channel="MediasetExtra.it">
     <title lang="it">Carabinieri - Delitto tra le orchidee</title>
@@ -20671,14 +20640,6 @@ Rientra a casa ed esultante urla a Sandra di aver trovato una fortuna in dobloni
     <category lang="it" />
     <episode-num system="xmltv_ns">2025 .  . </episode-num>
   </programme>
-  <programme start="20261230140000 +0100" stop="20261230141900 +0100" channel="Rai3.it">
-    <title lang="it">TG Regione</title>
-    <category lang="it" />
-  </programme>
-  <programme start="20261230141900 +0100" stop="20261230142000 +0100" channel="Rai3.it">
-    <title lang="it">TG Regione Meteo</title>
-    <category lang="it" />
-  </programme>
   <programme start="20261230142000 +0100" stop="20261230144900 +0100" channel="Rai3.it">
     <title lang="it">TG3</title>
     <category lang="it" />
@@ -21627,13 +21588,6 @@ Rientra a casa ed esultante urla a Sandra di aver trovato una fortuna in dobloni
     <title lang="it">Lasciateci perdere</title>
     <desc lang="it">Undici ragazzi ciechi e una passione in comune: il calcio. Sono i giocatori della Nazionale italiana non vedenti che per la prima volta nella storia del nostro Paese partecipano ai mondiali in Inghilterra. Il loro obiettivo è arrivare tra le prime cinque squadre del torneo per qualificarsi direttamente alle Paralimpiadi. - -</desc>
     <category lang="it" />
-  </programme>
-  <programme start="20261230133300 +0100" stop="20261230141800 +0100" channel="Rai4.it">
-    <title lang="it">Elementary S4E16 - Braccato</title>
-    <desc lang="it">Il magnate Charles Baskerville, inseguito da una misteriosa creatura, viene travolto da un camion. Suo fratello Henry si rivolge a Sherlock Holmes per indagare... - -</desc>
-    <category lang="it" />
-    <episode-num system="onscreen">S4 E16</episode-num>
-    <episode-num system="xmltv_ns">3 . 15 . </episode-num>
   </programme>
   <programme start="20261230141800 +0100" stop="20261230155700 +0100" channel="Rai4.it">
     <title lang="it">Krampus - Natale non è sempre Natale</title>
@@ -28079,11 +28033,6 @@ Rientra a casa ed esultante urla a Sandra di aver trovato una fortuna in dobloni
     <desc lang="it">Los Angeles, anni '80. La quindicenne Alina partecipa in segreto a un casting per modelle. Qui incontra William, un fotografo carismatico che dietro i modi professionali nasconde la doppia vita di un feroce serial killer. Alina non sa di essere la sua prossima vittima. Disponibile anche in lingua originale. - -</desc>
     <category lang="it" />
   </programme>
-  <programme start="20261230135500 +0100" stop="20261230141500 +0100" channel="RaiStoria.it">
-    <title lang="it">Il giorno e la storia</title>
-    <desc lang="it">Persone, eventi e ricorrenze del 30 dicembre 2026. - -</desc>
-    <category lang="it" />
-  </programme>
   <programme start="20261230141500 +0100" stop="20261230145500 +0100" channel="RaiStoria.it">
     <title lang="it">Passato e Presente - La Roma di Anna Magnani - 18/12/2025</title>
     <desc lang="it">Incarnazione della romanità e antidiva per eccellenza, Anna Magnani ha avuto con Roma un rapporto osmotico. Roma è il suo luogo di nascita e di elezione: la città che ha scelto e che l'ha scelta, per rappresentarla sullo schermo e riconoscersi nella popolana Nannarella. La capitale è il trait d'union tra la natura e l'opera dell'attrice, che attraversa quarant'anni di storia del nostro Paese. Dal cinema degli anni Quaranta con il ruolo della vita in Roma città aperta, alla critica sociale lambita nei Cinquanta di Bellissima; dall'altra faccia del boom degli anni Sessanta, con le miserie della borgata romana di Mamma Roma, fino al disincanto dei Settanta raccontato da Roma di Fellini, ultima apparizione cinematografica di Anna Magnani nel ruolo di sé stessa. I funerali dell'attrice nella sua città richiamano centocinquantamila persone, quale ultima testimonianza di un legame – quello tra Nannarella e Roma – eterno. Maria Sole Sanasi ripercorre, nei luoghi più rappresentativi della città, le tappe di questo fecondo rapporto da cui sono nati intramontabili capolavori. In studio con Paolo Mieli la professoressa Ivelise Perniola. - -</desc>
@@ -29196,20 +29145,6 @@ Rientra a casa ed esultante urla a Sandra di aver trovato una fortuna in dobloni
     <title lang="it">Il sole tramonta alle spalle</title>
     <desc lang="it">La storia di Sergio Zavoli, quella più intima, con il legame di amicizia con Fellini, le sue origini romagnole, l'inizio di una grande avventura professionale. - -</desc>
     <category lang="it" />
-  </programme>
-  <programme start="20261230141000 +0100" stop="20261230141500 +0100" channel="RaiYoyo.it">
-    <title lang="it">Peppa Pig - S4E26</title>
-    <desc lang="it">Peppa si diverte a giocare, a provarsi i vestiti e a saltare da una pozzanghera all'altra, combinandone ogni giorno di tutti i colori e vivendo mille divertenti avventure - -</desc>
-    <category lang="it" />
-    <episode-num system="onscreen">S4 E26</episode-num>
-    <episode-num system="xmltv_ns">3 . 25 . </episode-num>
-  </programme>
-  <programme start="20261230141500 +0100" stop="20261230142000 +0100" channel="RaiYoyo.it">
-    <title lang="it">Peppa Pig - S3E1 - Tutti al lavoro!</title>
-    <desc lang="it">Papà Pig è in ufficio, Mamma Pig al computer, Peppa e Suzy all'asilo, dove fingono di fare i venditori di un negozio. Ma, alla fine della giornata, si gioca! - -</desc>
-    <category lang="it" />
-    <episode-num system="onscreen">S3 E1</episode-num>
-    <episode-num system="xmltv_ns">2 . 0 . </episode-num>
   </programme>
   <programme start="20261230142000 +0100" stop="20261230142500 +0100" channel="RaiYoyo.it">
     <title lang="it">Peppa Pig - S3E2 - L'arcobaleno</title>
@@ -36217,11 +36152,6 @@ Nisan per riuscire a parlarle. - -</desc>
     <desc lang="it">News - -</desc>
     <category lang="it" />
   </programme>
-  <programme start="20261230133300 +0100" stop="20261230142000 +0100" channel="TGCom24.it">
-    <title lang="it">Sport mediaset 2026</title>
-    <desc lang="it">Approfondimento quotidiano in diretta sul mondo del calcio e dello sport a cura della redazione giornalistica di Sport Mediaset. - -</desc>
-    <category lang="it">sport</category>
-  </programme>
   <programme start="20261230142000 +0100" stop="20261230143400 +0100" channel="TGCom24.it">
     <title lang="it">Tgcom24 diretta 2026</title>
     <desc lang="it">Tgcom24 diretta 2026 - -</desc>
@@ -39698,30 +39628,6 @@ Nisan per riuscire a parlarle. - -</desc>
     </credits>
     <date>1991</date>
     <country lang="it">US</country>
-  </programme>
-  <programme channel="Giallo.ch" start="20261230132000 +0000" stop="20261230142000 +0000">
-    <title lang="it">Shakespeare &amp; Hathaway: Investigatori privati</title>
-    <sub-title lang="it">Il gioco di ruolo</sub-title>
-    <desc lang="it">Frank, Lu e Sebastian partecipano a un gioco di ruolo dal vivo per raccogliere le prove di un tradimento. Nel corso della battaglia, nei boschi, il confine tra realtà e finzione diviene sempre più sottile.</desc>
-    <credits>
-      <actor role="Frank Hathaway">Mark Benton</actor>
-      <actor role="Luella Shakespeare">Jo Joyner</actor>
-      <actor role="Sebastian Brudenell">Patrick Walshe McBride</actor>
-      <actor role="DI Marlowe">Amber Aga</actor>
-      <actor role="Gloria Fonteyn">Roberta Taylor</actor>
-      <actor role="Adrian Messenger">Dominic Coleman</actor>
-      <actor role="Maggie Messenger">Emma Fryer</actor>
-      <actor role="Major Tony Suffolk">Ray Fearon</actor>
-      <actor role="Ewan Clarence">Marek Larwood</actor>
-      <actor role="Katie Harper">Sophie Stone</actor>
-      <director>Matt Carter</director>
-    </credits>
-    <date>2019</date>
-    <country lang="it">GB</country>
-    <episode-num system="onscreen">S2 E2</episode-num>
-    <rating system="FSK">
-      <value>12+</value>
-    </rating>
   </programme>
   <programme channel="Giallo.ch" start="20261230142000 +0000" stop="20261230161500 +0000">
     <title lang="it">I misteri di Brokenwood</title>
@@ -44202,17 +44108,6 @@ Nisan per riuscire a parlarle. - -</desc>
     <date>2014</date>
     <country lang="it">IT</country>
   </programme>
-  <programme channel="K2.ch" start="20261230141000 +0000" stop="20261230142000 +0000">
-    <title lang="it">Alvinnn!!! and the Chipmunks</title>
-    <sub-title lang="it">L'orsetto parlante; La nuova preside</sub-title>
-    <desc lang="it">Il nuovo orsacchiotto parla da solo, facendo impazzire Theodore, Alvin e Simon. Alvin non è affatto entusiasta di tornare a scuola finché non vede il nuovo direttore.</desc>
-    <credits>
-      <director>Janice Karman</director>
-    </credits>
-    <date>2015</date>
-    <country lang="it">US</country>
-    <episode-num system="onscreen">S1 E1</episode-num>
-  </programme>
   <programme channel="K2.ch" start="20261230142000 +0000" stop="20261230143500 +0000">
     <title lang="it">Alvinnn!!! and the Chipmunks</title>
     <sub-title lang="it">A Is for Alien; Jeanette Enchanted</sub-title>
@@ -45651,13 +45546,6 @@ Nisan per riuscire a parlarle. - -</desc>
     <rating system="FSK">
       <value>6+</value>
     </rating>
-  </programme>
-  <programme channel="Frisbee.ch" start="20261230140500 +0000" stop="20261230142000 +0000">
-    <title lang="it">Giust'in tempo</title>
-    <sub-title lang="it">In carrozza</sub-title>
-    <desc lang="it">Giustino e Ciuffetto stanno guidando un treno a vapore in Canada e Olivia ha fatto scorta di sciroppo d'acero da portare alla festa nazionale. I tre incontrano alcune difficoltà, ma sono determinati a portare a termine il loro compito.</desc>
-    <date>2011</date>
-    <country lang="it">CA</country>
   </programme>
   <programme channel="Frisbee.ch" start="20261230142000 +0000" stop="20261230143000 +0000">
     <title lang="it">Grizzy e i Lemming</title>
