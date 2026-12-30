@@ -6120,12 +6120,6 @@ Ethan va al lavoro sul campo e si imbatte in un giovane rapinatore che come lui 
     <title lang="it">Pressing - Nel cuore dello sport</title>
     <desc lang="it">Il programma in diretta con highlights, gol, interviste e commenti della giornata di calcio di Serie A. Condotto da Alberto Brandi e Monica Bertini. - -</desc>
   </programme>
-  <programme start="20261230141000 +0100" stop="20261230142500 +0100" channel="Cartoonito.it">
-    <title lang="it">Chi ha sfidato Ninna e Matti? - Episodio 3</title>
-    <desc lang="it">Gli amatissimi Ninna e Matti sono tornati per affrontare coi loro amici tutte le divertenti sfide lanciate loro dal pubblico di Cartoonito! - -</desc>
-    <episode-num system="onscreen">S2 E3</episode-num>
-    <episode-num system="xmltv_ns">1 . 2 . </episode-num>
-  </programme>
   <programme start="20261230142500 +0100" stop="20261230144500 +0100" channel="Cartoonito.it">
     <title lang="it">Chi ha sfidato Ninna e Matti? - Episodio 4</title>
     <desc lang="it">Gli amatissimi Ninna e Matti sono tornati per affrontare coi loro amici tutte le divertenti sfide lanciate loro dal pubblico di Cartoonito! - -</desc>
@@ -22443,12 +22437,6 @@ Rientra a casa ed esultante urla a Sandra di aver trovato una fortuna in dobloni
     <desc lang="it">Ohio, estate 1979. Un gruppo di ragazzi gira un film per un festival e diventa testimone di un disastro ferroviario, da cui scappa qualcosa. La cittadina si riempie di militari e spariscono oggetti, persone e cani. I ragazzi devono affrontare il mistero e cercare di sopravvivere. Regia di J.J. Abrams. - -</desc>
     <category lang="it" />
   </programme>
-  <programme start="20261230135600 +0100" stop="20261230142400 +0100" channel="Rai5.it">
-    <title lang="it">Ricetta a tempo pieno - 30/09/2020</title>
-    <desc lang="it">Alla scoperta di un bellissimo angolo di Toscana ricco di torrenti, tra le Alpi Apuane e l'Appennino, dove i boschi sono pieni di castagne e la terra è carica di funghi e di tartufi. Un territorio dotato di profumi e sapori inimitabili. Di Salvatore Braca - -</desc>
-    <category lang="it" />
-    <episode-num system="xmltv_ns">2019 .  . </episode-num>
-  </programme>
   <programme start="20261230142400 +0100" stop="20261230151500 +0100" channel="Rai5.it">
     <title lang="it">Overland 20 - Verso l'Africa che cambia - Verso l'Africa che cambia - 26/07/2019</title>
     <desc lang="it">Overland è pronta a partire da Verona per fare ritorno in Africa dopo 10 anni dall'ultima volta. Non appena le gomme dei mezzi toccheranno il suolo marocchino, oltrepassato lo Stretto di Gibilterra via nave, si incorrerà subito nei primi problemi doganali: una lunga, estenuante attesa, farà riconsiderare i tempi di percorrenza stabiliti per raggiungere Dakar, la capitale del Senegal. Una volta superato l'ingresso in Marocco, si andrà alla volta della Mauritania: si avrà modo di tornare con calma a visitare questi due Paesi a fine viaggio, dopo aver compiuto il giro di boa in Nigeria. Si arriverà a Nouakchott, capitale della Mauritania, attraverso strade deserte che sembrano dimenticate. Si rallenterà la tabella di marcia per scoprirne gli usi e i costumi, i mercati e gli alimenti, i sorrisi e i colori, e sarà anche l'occasione per divertirsi con un po' di offroad sulle dune del Sahara. Purtroppo emergeranno anche fatti raccapriccianti, come il tema dell'infibulazione ancora praticata e delle tristi storie dei pescatori che, migrati dalle nazioni interne, non avendo mai nemmeno visto il mare, troppo spesso muoiono annegati lungo queste coste. - -</desc>
@@ -29145,13 +29133,6 @@ Rientra a casa ed esultante urla a Sandra di aver trovato una fortuna in dobloni
     <title lang="it">Il sole tramonta alle spalle</title>
     <desc lang="it">La storia di Sergio Zavoli, quella più intima, con il legame di amicizia con Fellini, le sue origini romagnole, l'inizio di una grande avventura professionale. - -</desc>
     <category lang="it" />
-  </programme>
-  <programme start="20261230142000 +0100" stop="20261230142500 +0100" channel="RaiYoyo.it">
-    <title lang="it">Peppa Pig - S3E2 - L'arcobaleno</title>
-    <desc lang="it">Durante una gita in montagna, piove con il sole e compare l'arcobaleno, che comprende tutti i colori preferiti dalla famiglia Pig. Si decide di inseguirne la fine alla ricerca del tesoro che consiste in una grande pozzanghera di fango! - -</desc>
-    <category lang="it" />
-    <episode-num system="onscreen">S3 E2</episode-num>
-    <episode-num system="xmltv_ns">2 . 1 . </episode-num>
   </programme>
   <programme start="20261230142500 +0100" stop="20261230143000 +0100" channel="RaiYoyo.it">
     <title lang="it">Peppa Pig - S3E3 - La tosse</title>
