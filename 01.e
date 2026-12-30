@@ -105,12 +105,6 @@
   <channel id="Tv8.it">
     <display-name lang="it">Tv8.it</display-name>
   </channel>
-  <programme start="20261230130000 +0100" stop="20261230135000 +0100" channel="20Mediaset.it">
-    <title lang="it">The Flash - Un nuovo mondo: riunioni - I parte</title>
-    <desc lang="it">La Forza della Velocita' Negativa trascina Barry nell'anno 2000, tenendolo bloccato nel giorno in cui perse i genitori per mano di Thawne. - -</desc>
-    <episode-num system="onscreen">S9 E10</episode-num>
-    <episode-num system="xmltv_ns">8 . 9 . </episode-num>
-  </programme>
   <programme start="20261230135000 +0100" stop="20261230143800 +0100" channel="20Mediaset.it">
     <title lang="it">Chicago Fire - Uccelli predatori</title>
     <desc lang="it">Dopo aver spento un incendio in un deposito, Severide trova in una delle unità di stoccaggio un carico di armi illegali. Sulla scena arrivano anche due poliziotti, che sembra stiamo indagando su un'organizzazione criminale e che impediscono ai vigili del fuoco di indagare sulla causa dell'incendio. - -</desc>
@@ -1521,9 +1515,6 @@ Ethan va al lavoro sul campo e si imbatte in un giovane rapinatore che come lui 
     <title lang="it">Superman</title>
     <desc lang="it">[Fantastico/Favolistico] - Arrivato sulla Terra dal pianeta Krypton, Clark Kent diventera' l'indiscusso eroe difensore della giustizia, celandosi dietro l'immagine di un mite reporter. Regia di R. Donner; USA 1978 - -</desc>
   </programme>
-  <programme start="20261230133000 +0100" stop="20261230140000 +0100" channel="AlmaTV.it">
-    <title lang="it">Dolci tentazioni</title>
-  </programme>
   <programme start="20261230140000 +0100" stop="20261230143000 +0100" channel="AlmaTV.it">
     <title lang="it">I sapori del sole</title>
   </programme>
@@ -2087,13 +2078,6 @@ Ethan va al lavoro sul campo e si imbatte in un giovane rapinatore che come lui 
   </programme>
   <programme start="20270104060000 +0100" stop="20270104070000 +0100" channel="AlmaTV.it">
     <title lang="it">Dolci tentazioni</title>
-  </programme>
-  <programme start="20261230134500 +0100" stop="20261230135500 +0100" channel="Boing.it">
-    <title lang="it">Lo straordinario mondo di Gumball - Si torna a scuola</title>
-    <desc lang="it">Gumball è un simpatico gatto blu combina - guai che ogni giorno vive straordinarie avventure assieme a Darwin, l'amico pesciolino. - -</desc>
-    <category lang="it">scoperta e avventura</category>
-    <episode-num system="onscreen">S4 E1</episode-num>
-    <episode-num system="xmltv_ns">3 . 0 . </episode-num>
   </programme>
   <programme start="20261230135500 +0100" stop="20261230141000 +0100" channel="Boing.it">
     <title lang="it">Lo straordinario mondo di Gumball - Dottor Demolitore</title>
@@ -5420,14 +5404,6 @@ Ethan va al lavoro sul campo e si imbatte in un giovane rapinatore che come lui 
     <category lang="it">scoperta e avventura</category>
     <episode-num system="onscreen">S4 E32</episode-num>
     <episode-num system="xmltv_ns">3 . 31 . </episode-num>
-  </programme>
-  <programme start="20261230134400 +0100" stop="20261230135400 +0100" channel="Canale5.it">
-    <title lang="it">Beautiful - PrimaTv - S35 Ep189</title>
-    <desc lang="it">Finn rimprovera Poppy per avergli tenuto nascosto che esisteva la possibilità che Luna fosse sua figlia. Poppy lo prega di mantenere il segreto, altrimenti entrambe le loro vite sarebbero distrutte. Finn si reca al penitenziario per vedere Luna e scopre che la ragazza non è più lì. - -</desc>
-    <category lang="it">soap opera</category>
-    <category lang="it">sentimentale</category>
-    <episode-num system="onscreen">S35 E189</episode-num>
-    <episode-num system="xmltv_ns">34 . 188 . </episode-num>
   </programme>
   <programme start="20261230135400 +0100" stop="20261230143000 +0100" channel="Canale5.it">
     <title lang="it">Beautiful - PrimaTv - S35 Ep190</title>
@@ -10316,13 +10292,6 @@ Ethan va al lavoro sul campo e si imbatte in un giovane rapinatore che come lui 
     <episode-num system="onscreen">S2 E28</episode-num>
     <episode-num system="xmltv_ns">1 . 27 . </episode-num>
   </programme>
-  <programme start="20261230125000 +0100" stop="20261230135500 +0100" channel="Cielo.it">
-    <title lang="it">MasterChef Italia</title>
-    <desc lang="it">La Mystery Box riserva una sorpresa per i 9 chef: ogni concorrente puo' "rubare" un ingrediente agli altri. Per l'Invention Test solo uno avra' un vantaggio grazie all'ospite, lo chef Valentino Marcattilii. - -</desc>
-    <category lang="it" />
-    <episode-num system="onscreen">S2 E13</episode-num>
-    <episode-num system="xmltv_ns">1 . 12 . </episode-num>
-  </programme>
   <programme start="20261230135500 +0100" stop="20261230151500 +0100" channel="Cielo.it">
     <title lang="it">Masterchef Italia S.6 - Ep.19</title>
     <desc lang="it">Masterchef Italia S.6 - Ep.19 - Masterchef Italia - -</desc>
@@ -11583,13 +11552,6 @@ Ethan va al lavoro sul campo e si imbatte in un giovane rapinatore che come lui 
   <programme start="20270103230100 +0100" stop="20270104005700 +0100" channel="Cine34.it">
     <title lang="it">In vacanza su Marte</title>
     <desc lang="it">Siamo nel 2030, e in vacanza si va su Marte. Dopo aver fatto perdere da anni le sue tracce alla moglie e al figlio Giulio, Fabio sta per sposare su Marte la facoltosa Bea. Ma cosa potrebbe succedere se durante un'escursione nello spazio, qualcosa andasse storto e Giulio diventasse di colpo un arzillo vecchietto? Tra esilaranti imprevisti e divertenti equivoci, Fabio si ritroverà a far i conti con un figlio settantenne e un matrimonio che rischia di saltare. - -</desc>
-  </programme>
-  <programme start="20261230123800 +0100" stop="20261230135100 +0100" channel="Focus.it">
-    <title lang="it">Incontri ravvicinati nel meraviglioso mondo degli animali - Gli animali della foresta</title>
-    <desc lang="it">Canada, Alaska, Australia, Messico, Laos. In tutto il mondo, foreste di ogni tipo sono l'habitat di una vasta gamma di specie animali, alcuni dei quali oggi a rischio di estinzione. Avviciniamo gli animali della foresta, tra cui orsi, koala, alci e diavoli della Tasmania. - -</desc>
-    <category lang="it">il regno animale</category>
-    <episode-num system="onscreen">S1 E3</episode-num>
-    <episode-num system="xmltv_ns">0 . 2 . </episode-num>
   </programme>
   <programme start="20261230135100 +0100" stop="20261230144800 +0100" channel="Focus.it">
     <title lang="it">Storie segrete - S1 Ep3</title>
@@ -13606,11 +13568,6 @@ George e Margaret affrontano la spietata famiglia Weboy per riportare a casa il 
     <category lang="it">drammatico</category>
     <category lang="it">sentimentale</category>
   </programme>
-  <programme start="20261230130600 +0100" stop="20261230135200 +0100" channel="Italia1.it">
-    <title lang="it">Sport mediaset 2026</title>
-    <desc lang="it">Approfondimento quotidiano in diretta sul mondo del calcio e dello sport a cura della redazione giornalistica di Sport Mediaset. - -</desc>
-    <category lang="it">sport</category>
-  </programme>
   <programme start="20261230135200 +0100" stop="20261230141300 +0100" channel="Italia1.it">
     <title lang="it">Sport Mediaset Extra</title>
     <desc lang="it">Approfondimento quotidiano in diretta dedicato al mondo dei motori a cura della redazione giornalistica di Sport Mediaset. - -</desc>
@@ -14376,13 +14333,6 @@ George e Margaret affrontano la spietata famiglia Weboy per riportare a casa il 
     <title lang="it">Zelig On</title>
     <desc lang="it">Nuovi talenti comici tra sketch originali e sperimentazione: uno show che unisce tradizione e innovazione. Conducono Paolo Ruffini e Lodovica Comello con la partecipazione di Ale e Franz. - -</desc>
     <category lang="it">comico</category>
-  </programme>
-  <programme start="20261230133400 +0100" stop="20261230140400 +0100" channel="Italia2.it">
-    <title lang="it">Camera Cafe' - Camera cafe' '07</title>
-    <desc lang="it">Le vicende degli impiegati di un'azienda si intrecciano intorno alla macchinetta del caffè tra colleghi, superiori e buffe vicende quotidiane. - -</desc>
-    <category lang="it">sit-com</category>
-    <episode-num system="onscreen">S5 E40</episode-num>
-    <episode-num system="xmltv_ns">4 . 39 . </episode-num>
   </programme>
   <programme start="20261230140400 +0100" stop="20261230145800 +0100" channel="Italia2.it">
     <title lang="it">Chuck - Chuck vs. la Delorean</title>
@@ -18095,13 +18045,6 @@ Rientra a casa ed esultante urla a Sandra di aver trovato una fortuna in dobloni
     <desc lang="it">Le spericolate, divertenti, emozionanti esibizioni degli artisti e… - -</desc>
     <category lang="it">talent show</category>
   </programme>
-  <programme start="20261230124000 +0100" stop="20261230135500 +0100" channel="Nove.it">
-    <title lang="it">Cash or Trash - Chi offre di piu'? (St.8 Ep.11)</title>
-    <desc lang="it">Puntata a tema con oggetti legati alla tradizione e al design: seggiole da gondola, lampade iconiche e tessili sardi. Episodio ricco di identita' culturale. - -</desc>
-    <category lang="it" />
-    <episode-num system="onscreen">S8 E11</episode-num>
-    <episode-num system="xmltv_ns">7 . 10 . </episode-num>
-  </programme>
   <programme start="20261230135500 +0100" stop="20261230153000 +0100" channel="Nove.it">
     <title lang="it">Little Big Italy (Tenerife)</title>
     <desc lang="it">Francesco Panella cavalca l'onda e sbarca a Tenerife in cerca di vera italianita'. - -</desc>
@@ -18900,10 +18843,6 @@ Rientra a casa ed esultante urla a Sandra di aver trovato una fortuna in dobloni
   <programme start="20270104000000 +0100" stop="20270104030000 +0100" channel="RTL102.5TV.it">
     <title lang="it">I Nottambuli</title>
     <desc lang="it">I Nottambuli vi tengono compagnia dal lunedi' al venerdi', dalle 00:00 alle 03:00, con tanta bella musica, chiacchiere, sorrisi e la loro inconfondibile ironia. Un appuntamento dedicato alle emozioni, - -</desc>
-    <category lang="it" />
-  </programme>
-  <programme start="20261230133000 +0100" stop="20261230140500 +0100" channel="Rai1.it">
-    <title lang="it">TELEGIORNALE</title>
     <category lang="it" />
   </programme>
   <programme start="20261230140500 +0100" stop="20261230160000 +0100" channel="Rai1.it">
@@ -19728,16 +19667,6 @@ Rientra a casa ed esultante urla a Sandra di aver trovato una fortuna in dobloni
   <programme start="20270104235500 +0100" stop="20270105020000 +0100" channel="Rai1.it">
     <title lang="it">Uno sguardo dal cielo</title>
     <desc lang="it">Il reverendo Biggs, pastore della chiesa di San Matteo, ha più di un problema con la sua parrocchia e Natale è in arrivo. Ha una bella moglie e un figlio, ma questo non basta. Ci vuole una mano dal cielo! - -</desc>
-    <category lang="it" />
-  </programme>
-  <programme start="20261230133000 +0100" stop="20261230135000 +0100" channel="Rai2.it">
-    <title lang="it">TG2 Costume e Società</title>
-    <desc lang="it">Direttore Antonio Preziosi Di Francesco Paolo Cozza - -</desc>
-    <category lang="it" />
-  </programme>
-  <programme start="20261230135000 +0100" stop="20261230140000 +0100" channel="Rai2.it">
-    <title lang="it">TG2 Medicina 33</title>
-    <desc lang="it">Direttore Antonio Preziosi A cura di Alfonso Samengo - -</desc>
     <category lang="it" />
   </programme>
   <programme start="20261230140000 +0100" stop="20261230153000 +0100" channel="Rai2.it">
@@ -20759,12 +20688,6 @@ Rientra a casa ed esultante urla a Sandra di aver trovato una fortuna in dobloni
     <desc lang="it">A partire dal posticipo, giornalisti, ex calciatori e tifosi si confrontano sugli episodi più controversi e sulle polemiche più accese del weekend di Campionato. - -</desc>
     <category lang="it" />
     <episode-num system="xmltv_ns">2025 .  . </episode-num>
-  </programme>
-  <programme start="20261230132000 +0100" stop="20261230140000 +0100" channel="Rai3.it">
-    <title lang="it">Passato e Presente - Isadora Duncan. L'essenza divina della danza - 11/05/2026</title>
-    <desc lang="it">Lo scultore Auguste Rodin disse di lei: "Ha preso in prestito dalla natura quella forza che non può essere chiamata talento, ma che è genio". Isadora Duncan, la "divina", la più celebre tra le pioniere della danza moderna, all'alba del nuovo secolo, incanta l'opinione pubblica e influenza profondamente il mondo artistico occidentale, portando ovunque la sua danza libera, fondata su principi estetici radicalmente nuovi. Acclamata e venerata a Parigi, Londra, Berlino, Mosca dall'élite artistica, Isadora è stata un'ispiratrice per il nascente movimento modernista. Costumi, scenografie e scarpette con le punte erano per lei ingombranti zavorre. Si presentava in scena appena velata da una tunica bianca, a piedi nudi o indossando sandali dorati e lasciava il pubblico in preda a forti emozioni. Il suo processo creativo era intuitivo, ispirato dalla musica, sulla quale improvvisava seguendo le emozioni e gli stati d'animo. Il suo sogno era riportare la danza alla dignità che rivestiva nel teatro greco. Aprì la sua prima scuola di danza a Berlino e poi nella Russia di Lenin. La sua vita oscillerà tra grandi successi e profonde depressioni, dalle quali si rialzerà, sempre, grazie alla danza. Morirà a bordo di una Bugatti aperta, strangolata dalla sua lunga sciarpa rossa impigliatasi nella ruota dell'auto in corsa. Due mesi prima di morire in quella maniera tanto tragica quanto teatrale, si era esibita al teatro Mogador di Parigi, davanti a un pubblico commosso. In studio con Paolo Mieli la professoressa Carlotta Sorba. - -</desc>
-    <category lang="it" />
-    <episode-num system="xmltv_ns">2024 .  . </episode-num>
   </programme>
   <programme start="20261230140000 +0100" stop="20261230141900 +0100" channel="Rai3.it">
     <title lang="it">TG Regione</title>
@@ -22584,12 +22507,6 @@ Rientra a casa ed esultante urla a Sandra di aver trovato una fortuna in dobloni
     <desc lang="it">Ohio, estate 1979. Un gruppo di ragazzi gira un film per un festival e diventa testimone di un disastro ferroviario, da cui scappa qualcosa. La cittadina si riempie di militari e spariscono oggetti, persone e cani. I ragazzi devono affrontare il mistero e cercare di sopravvivere. Regia di J.J. Abrams. - -</desc>
     <category lang="it" />
   </programme>
-  <programme start="20261230110200 +0100" stop="20261230135600 +0100" channel="Rai5.it">
-    <title lang="it">Geo - Puntata del 23/12/2026</title>
-    <desc lang="it">Sveva Sagramola ed Emanuele Biggi raccontano le persone, le meraviglie e le fragilità del nostro pianeta, grazie agli esperti in studio e i grandi documentari di "Geo". - -</desc>
-    <category lang="it" />
-    <episode-num system="xmltv_ns">2025 .  . </episode-num>
-  </programme>
   <programme start="20261230135600 +0100" stop="20261230142400 +0100" channel="Rai5.it">
     <title lang="it">Ricetta a tempo pieno - 30/09/2020</title>
     <desc lang="it">Alla scoperta di un bellissimo angolo di Toscana ricco di torrenti, tra le Alpi Apuane e l'Appennino, dove i boschi sono pieni di castagne e la terra è carica di funghi e di tartufi. Un territorio dotato di profumi e sapori inimitabili. Di Salvatore Braca - -</desc>
@@ -23496,13 +23413,6 @@ Rientra a casa ed esultante urla a Sandra di aver trovato una fortuna in dobloni
     <title lang="it">Maria e l'amore</title>
     <desc lang="it">Maria lavora per una ditta di pulizie, ma è una sognatrice che non si separa mai dal quaderno dove, da 25 anni, appunta in segreto le sue poesie. Quando comincia a lavorare nella "Scuola delle Belle Arti" incontra Hubert, che ne è il guardiano e che le apre un mondo diverso da quello a cui è abituata: un mondo di libertà individuale, di creatività e di esplorazione di nuove possibilità. - -</desc>
     <category lang="it" />
-  </programme>
-  <programme start="20261230134500 +0100" stop="20261230135500 +0100" channel="RaiGulp.it">
-    <title lang="it">Robin Hood - S4E39 - Il piccione del malaugurio</title>
-    <desc lang="it">Nelly, gelosa del titolo nobiliare di Marian, cerca un modo per agire da "eroe" ed essere così nobilitata. Per farlo, mette Lord Gudfred contro Re Riccardo servendosi di un piccione messaggero, che ha il compito di creare dissapore tra i due trasportando falsi messaggi. In questo modo, però, Nelly rischia di mettere in pericolo il regno, finché non viene smascherata. - -</desc>
-    <category lang="it" />
-    <episode-num system="onscreen">S4 E39</episode-num>
-    <episode-num system="xmltv_ns">3 . 38 . </episode-num>
   </programme>
   <programme start="20261230135500 +0100" stop="20261230141000 +0100" channel="RaiGulp.it">
     <title lang="it">Robin Hood – S4E14 - Tutti per uno!</title>
@@ -27068,11 +26978,6 @@ Rientra a casa ed esultante urla a Sandra di aver trovato una fortuna in dobloni
     <episode-num system="onscreen">S2 E21</episode-num>
     <episode-num system="xmltv_ns">1 . 20 . </episode-num>
   </programme>
-  <programme start="20261230125000 +0100" stop="20261230135500 +0100" channel="RaiMovie.it">
-    <title lang="it">Stanlio e Ollio - I figli del deserto</title>
-    <desc lang="it">Stanlio e Ollio ingannano le rispettive consorti inventando una malattia e relativo soggiorno di salute a Honolulu, per potersi, in realtà, recare a Chicago. Versione completa, restaurata con doppio audio. - -</desc>
-    <category lang="it" />
-  </programme>
   <programme start="20261230135500 +0100" stop="20261230161000 +0100" channel="RaiMovie.it">
     <title lang="it">Il Grinta</title>
     <desc lang="it">Arkansas, 1880. Lo sceriffo "Il Grinta" aiuta un'adolescente a rintracciare l'assassino di suo padre, insieme a un giovane agente. Tre caratteri forti, uniti contro il nemico. Dal romanzo "Un vero uomo per Mattie Ross" di Charles Portis. Oscar e Golden Globe 1970 a John Wayne. - -</desc>
@@ -28199,13 +28104,6 @@ Rientra a casa ed esultante urla a Sandra di aver trovato una fortuna in dobloni
     <desc lang="it">Los Angeles, anni '80. La quindicenne Alina partecipa in segreto a un casting per modelle. Qui incontra William, un fotografo carismatico che dietro i modi professionali nasconde la doppia vita di un feroce serial killer. Alina non sa di essere la sua prossima vittima. Disponibile anche in lingua originale. - -</desc>
     <category lang="it" />
   </programme>
-  <programme start="20261230125500 +0100" stop="20261230135500 +0100" channel="RaiStoria.it">
-    <title lang="it">Que viva musica! - E3 - Argentina: la notte del sabato</title>
-    <desc lang="it">Canzoni, spettacoli, artisti dell'America Latina. Nella terza puntata, la Buenos Aires notturna, culla e patria del tango argentino. - -</desc>
-    <category lang="it" />
-    <episode-num system="onscreen">S1977 E3</episode-num>
-    <episode-num system="xmltv_ns">1976 . 2 . </episode-num>
-  </programme>
   <programme start="20261230135500 +0100" stop="20261230141500 +0100" channel="RaiStoria.it">
     <title lang="it">Il giorno e la storia</title>
     <desc lang="it">Persone, eventi e ricorrenze del 30 dicembre 2026. - -</desc>
@@ -29323,27 +29221,6 @@ Rientra a casa ed esultante urla a Sandra di aver trovato una fortuna in dobloni
     <title lang="it">Il sole tramonta alle spalle</title>
     <desc lang="it">La storia di Sergio Zavoli, quella più intima, con il legame di amicizia con Fellini, le sue origini romagnole, l'inizio di una grande avventura professionale. - -</desc>
     <category lang="it" />
-  </programme>
-  <programme start="20261230134500 +0100" stop="20261230135500 +0100" channel="RaiYoyo.it">
-    <title lang="it">Bluey - S3E6 - Mini Bluey</title>
-    <desc lang="it">Quando il papà si lamenta di quanto Bluey e Bingo siano diverse tra loro, Bluey escogita un piano per renderle più simili ed ecco a voi... Mini Bluey! - -</desc>
-    <category lang="it" />
-    <episode-num system="onscreen">S3 E6</episode-num>
-    <episode-num system="xmltv_ns">2 . 5 . </episode-num>
-  </programme>
-  <programme start="20261230135500 +0100" stop="20261230140000 +0100" channel="RaiYoyo.it">
-    <title lang="it">Bluey - S3E7 - Unicorse</title>
-    <desc lang="it">Bluey non riesce a dormire, quindi la mamma le legge un'ultima storia. Ma vengono interrotte da Unicorse, il burattino più irritante del mondo, che Bluey cerca di rendere più divertente... - -</desc>
-    <category lang="it" />
-    <episode-num system="onscreen">S3 E7</episode-num>
-    <episode-num system="xmltv_ns">2 . 6 . </episode-num>
-  </programme>
-  <programme start="20261230140000 +0100" stop="20261230140500 +0100" channel="RaiYoyo.it">
-    <title lang="it">Peppa Pig - S4E24</title>
-    <desc lang="it">Peppa si diverte a giocare, a provarsi i vestiti e a saltare da una pozzanghera all'altra, combinandone ogni giorno di tutti i colori e vivendo mille divertenti avventure - -</desc>
-    <category lang="it" />
-    <episode-num system="onscreen">S4 E24</episode-num>
-    <episode-num system="xmltv_ns">3 . 23 . </episode-num>
   </programme>
   <programme start="20261230140500 +0100" stop="20261230141000 +0100" channel="RaiYoyo.it">
     <title lang="it">Peppa Pig - S4E25</title>
@@ -35626,12 +35503,6 @@ Rientra a casa ed esultante urla a Sandra di aver trovato una fortuna in dobloni
     <episode-num system="onscreen">S5 E10</episode-num>
     <episode-num system="xmltv_ns">4 . 9 . </episode-num>
   </programme>
-  <programme start="20261230122500 +0100" stop="20261230140000 +0100" channel="Rete4.it">
-    <title lang="it">La Signora in Giallo - S1 Ep11</title>
-    <desc lang="it">Jessica eredita da suo Zio Cirus alcune azioni di una squadra di football americano che interessano in modo sospetto a troppe persone. - -</desc>
-    <episode-num system="onscreen">S1 E11</episode-num>
-    <episode-num system="xmltv_ns">0 . 10 . </episode-num>
-  </programme>
   <programme start="20261230140000 +0100" stop="20261230153400 +0100" channel="Rete4.it">
     <title lang="it">Lo sportello di forum</title>
     <desc lang="it">Programma storico delle reti Mediaset che vede due contendenti affidare la soluzione del loro contrasto al giudizio di un giudice arbitro. - -</desc>
@@ -38766,13 +38637,6 @@ Nisan per riuscire a parlarle. - -</desc>
     <title lang="it">Il ritorno di Perry Mason</title>
     <desc lang="it">[Giallo] - Della Street viene accusata dell'omicidio del suo multimiliardario datore di lavoro e Perry Mason vuole difendere la sua amica. Regia di R. Satlof; USA 1984 - -</desc>
   </programme>
-  <programme start="20261230124000 +0100" stop="20261230140000 +0100" channel="Tv8.it">
-    <title lang="it">Alessandro Borghese - 4 Ristoranti</title>
-    <desc lang="it">Edimburgo - E' Natale e Alessandro e' volato ad Edimburgo, la capitale della Scozia! Giuliano, Ilaria, Pasquale e Rosario devono tenere alto il nome della cucina italiana in terra britannica. - -</desc>
-    <category lang="it" />
-    <episode-num system="onscreen">S8 E7</episode-num>
-    <episode-num system="xmltv_ns">7 . 6 . </episode-num>
-  </programme>
   <programme start="20261230140000 +0100" stop="20261230154500 +0100" channel="Tv8.it">
     <title lang="it">Due cuccioli per Natale</title>
     <desc lang="it">Mia, una meticolosa redattrice web per l'ente del turismo di Seattle, si ritrova inaspettatamente a trascorrere le festivita' da sola. Essendo l'unica a lavorare, si vede coinvolta in un incontro insolito quando si imbatte in un cane randagio. - -</desc>
@@ -40431,17 +40295,6 @@ Nisan per riuscire a parlarle. - -</desc>
     <country lang="it">US</country>
     <episode-num system="onscreen">S2 E4</episode-num>
   </programme>
-  <programme channel="Discovery.Channel.I.ch" start="20261230120500 +0000" stop="20261230135500 +0000">
-    <title lang="it">Cose di questo mondo</title>
-    <sub-title lang="it">Killer</sub-title>
-    <desc lang="it">Gli esperti analizzano alcune renne anomale che infestano le montagne della Norvegia. Strani cerchi nella sabbia appaiono nei pressi di una base militare degli Stati Uniti. Una striscia nell'Artico potrebbe indicare la presenza di vita aliena.</desc>
-    <date>2019</date>
-    <country lang="it">US</country>
-    <episode-num system="onscreen">S5 E4</episode-num>
-    <rating system="FSK">
-      <value>12+</value>
-    </rating>
-  </programme>
   <programme channel="Discovery.Channel.I.ch" start="20261230135500 +0000" stop="20261230145500 +0000">
     <title lang="it">Avventure impossibili con Josh Gates</title>
     <sub-title lang="it">Il triangolo no!</sub-title>
@@ -40838,17 +40691,6 @@ Nisan per riuscire a parlarle. - -</desc>
       <value>6+</value>
     </rating>
   </programme>
-  <programme channel="DMAX.Italia.ch" start="20261230130000 +0000" stop="20261230135500 +0000">
-    <title lang="it">Affari al buio</title>
-    <sub-title lang="it">Affari da capogiro a Long Beach</sub-title>
-    <desc lang="it">È una bella giornata rilassante a Long Beach, ma per Lisa il trambusto è reale. Ivy e Pops passano a trovarla mentre tornano dalle vacanze e finiscono per dare lezioni agli altri acquirenti. Dave parte all'attacco, ma finisce per giocare e basta.</desc>
-    <date>2025</date>
-    <country lang="it">US</country>
-    <episode-num system="onscreen">S16 E9</episode-num>
-    <rating system="FSK">
-      <value>12+</value>
-    </rating>
-  </programme>
   <programme channel="DMAX.Italia.ch" start="20261230135500 +0000" stop="20261230145000 +0000">
     <title lang="it">Affari al buio</title>
     <sub-title lang="it">Esperienza da vendere</sub-title>
@@ -41211,12 +41053,6 @@ Nisan per riuscire a parlarle. - -</desc>
     <desc lang="it">Quando milioni di persone si sfogano, le cose possono farsi movimentate.</desc>
     <date>2025</date>
     <episode-num system="onscreen">S1 E1</episode-num>
-  </programme>
-  <programme channel="Rai.News.24.ch" start="20261230134500 +0000" stop="20261230140000 +0000">
-    <title lang="it">Focus 24</title>
-    <desc lang="it">Un'intervista, indagine o discussione su un argomento di particolare rilevanza e interesse.</desc>
-    <date>2024</date>
-    <country lang="it">IT</country>
   </programme>
   <programme channel="Rai.News.24.ch" start="20261230140000 +0000" stop="20261230143000 +0000">
     <title lang="it">Pomeriggio 24</title>
@@ -41887,17 +41723,6 @@ Nisan per riuscire a parlarle. - -</desc>
     <date>2022</date>
     <country lang="it">ES</country>
   </programme>
-  <programme channel="Real.Time.ch" start="20261230125000 +0000" stop="20261230135000 +0000">
-    <title lang="it">Casa a prima vista</title>
-    <sub-title lang="it">Elisa</sub-title>
-    <desc lang="it">Ci si chiede chi tra Ida, Gianluca e Mariana soddisferà le richieste di Elisa e delle sue figlie.</desc>
-    <credits>
-      <director>Giuseppe Bianchi</director>
-    </credits>
-    <date>2025</date>
-    <country lang="it">IT</country>
-    <episode-num system="onscreen">S7 E13</episode-num>
-  </programme>
   <programme channel="Real.Time.ch" start="20261230135000 +0000" stop="20261230145000 +0000">
     <title lang="it">Casa a prima vista</title>
     <sub-title lang="it">Niccolò</sub-title>
@@ -42273,16 +42098,6 @@ Nisan per riuscire a parlarle. - -</desc>
       <value>12+</value>
     </rating>
   </programme>
-  <programme channel="Motor.Trend.ch" start="20261230123000 +0000" stop="20261230140000 +0000">
-    <title lang="it">Vintage garage</title>
-    <desc lang="it">François, sempre alla ricerca di audaci sfide meccaniche, ha messo le mani su un gioiello raro: una Ferrari 456 M GT, una youngtimer italiana con il suo leggendario motore V12. Un compito colossale attende il nostro esperto di automobili.</desc>
-    <credits>
-      <director>Karim Mahmoud</director>
-    </credits>
-    <date>2025</date>
-    <country lang="it">FR</country>
-    <episode-num system="onscreen">S9 E19</episode-num>
-  </programme>
   <programme channel="Motor.Trend.ch" start="20261230140000 +0000" stop="20261230145500 +0000">
     <title lang="it">Salt Lake Garage</title>
     <sub-title lang="it">We Build Bitchin Rides</sub-title>
@@ -42654,13 +42469,6 @@ Nisan per riuscire a parlarle. - -</desc>
     <rating system="FSK">
       <value>12+</value>
     </rating>
-  </programme>
-  <programme channel="sky.TG.24.ch" start="20261230133000 +0000" stop="20261230140000 +0000">
-    <title lang="it">Tg24 Mezz'ora</title>
-    <desc lang="it">Edizione di trenta minuti del notiziario televisivo firmato dalla redazione giornalistica di Sky. Ogni giorno, le informazioni più aggiornate a livello nazionale e internazionale.</desc>
-    <date>2014</date>
-    <country lang="it">IT</country>
-    <premiere />
   </programme>
   <programme channel="sky.TG.24.ch" start="20261230140000 +0000" stop="20261230143000 +0000">
     <title lang="it">Timeline</title>
@@ -43282,14 +43090,6 @@ Nisan per riuscire a parlarle. - -</desc>
     <date>2014</date>
     <country lang="it">IT</country>
   </programme>
-  <programme channel="Food.Network.IT.ch" start="20261230132500 +0000" stop="20261230140000 +0000">
-    <title lang="it">In cucina con Imma e Matteo</title>
-    <sub-title lang="it">Patate bollenti</sub-title>
-    <desc lang="it">Zio Sabatino e Ciro arrivano con le patate del nuovo raccolto. Donna Imma si mette all'opera per preparare un fantastico menù a base di patate: pasta patate e provola, Gattò e patate al forno.</desc>
-    <date>2020</date>
-    <country lang="it">IT</country>
-    <episode-num system="onscreen">S1 E6</episode-num>
-  </programme>
   <programme channel="Food.Network.IT.ch" start="20261230140000 +0000" stop="20261230143500 +0000">
     <title lang="it">In cucina con Imma e Matteo</title>
     <desc lang="it">Sfiziose cozze e dolcetti alle mandorle.</desc>
@@ -43793,12 +43593,6 @@ Nisan per riuscire a parlarle. - -</desc>
       <value>12+</value>
     </rating>
   </programme>
-  <programme channel="ALMA.TV.ch" start="20261230133000 +0000" stop="20261230140000 +0000">
-    <title lang="it">In cucina con Dani!</title>
-    <desc lang="it">Scopriamo come preparare tante ricette facili, veloci, gustose e con pochi carboidrati. Pietanze in cui le tradizioni si mescolano, si contaminano, e danno vita a qualcosa di nuovo.</desc>
-    <date>2025</date>
-    <country lang="it">IT</country>
-  </programme>
   <programme channel="ALMA.TV.ch" start="20261230140000 +0000" stop="20261230143000 +0000">
     <title lang="it">Il Film è Servito</title>
     <desc lang="it">Rassegna di film a tema gastronomico allo spazio Alfieri, nella città di Firenze.</desc>
@@ -44100,11 +43894,6 @@ Nisan per riuscire a parlarle. - -</desc>
     <desc lang="it">Con Giampaolo Doti in un lungo viaggio in diverse città italiane incontrerà tre gelatieri che si sfideranno nella realizzazione del gelato migliore. L'obiettivo: trovare l'eccellenza del gusto in ogni città.</desc>
     <date>2023</date>
     <country lang="it">IT</country>
-  </programme>
-  <programme channel="Rai.Sport.+.ch" start="20261230123500 +0000" stop="20261230140000 +0000">
-    <title lang="it">FIS Sci alpino Coppa del Mondo: Dachstein West / Gosau, Slalom, Donne: 1a manche</title>
-    <desc lang="it">Le gare del circuito internazionale di Coppa del Mondo FIS di sci alpino.</desc>
-    <date>2026</date>
   </programme>
   <programme channel="Rai.Sport.+.ch" start="20261230140000 +0000" stop="20261230151000 +0000">
     <title lang="it">FIS Sci alpino Coppa del Mondo: Dachstein West / Gosau, Slalom, Donne: 2a manche</title>
@@ -44450,16 +44239,6 @@ Nisan per riuscire a parlarle. - -</desc>
     <desc lang="it">L'appuntamento con le notizie sui temi della giornata e sul mondo dello sport.</desc>
     <date>2014</date>
     <country lang="it">IT</country>
-  </programme>
-  <programme channel="K2.ch" start="20261230134000 +0000" stop="20261230135500 +0000">
-    <title lang="it">Alvinnn!!! and the Chipmunks</title>
-    <sub-title lang="it">La cena</sub-title>
-    <desc lang="it">Alvin invita a cena un rivale di Dave per dimostrargli che il fratello è all'apice della sua gloria.</desc>
-    <credits>
-      <director>Janice Karman</director>
-    </credits>
-    <date>2022</date>
-    <country lang="it">US</country>
   </programme>
   <programme channel="K2.ch" start="20261230135500 +0000" stop="20261230141000 +0000">
     <title lang="it">Alvinnn!!! and the Chipmunks</title>
@@ -45920,20 +45699,6 @@ Nisan per riuscire a parlarle. - -</desc>
     <rating system="FSK">
       <value>6+</value>
     </rating>
-  </programme>
-  <programme channel="Frisbee.ch" start="20261230134500 +0000" stop="20261230135500 +0000">
-    <title lang="it">Giust'in tempo</title>
-    <sub-title lang="it">La parola magica</sub-title>
-    <desc lang="it">Giustino è un fantino molto determinato a vincere, ma il suo cavallo non lo ascolta e non vuole correre dritto, fin quando Giustino non riesce a trovare la parola magica per spronarlo.</desc>
-    <date>2011</date>
-    <country lang="it">CA</country>
-  </programme>
-  <programme channel="Frisbee.ch" start="20261230135500 +0000" stop="20261230140500 +0000">
-    <title lang="it">Giust'in tempo</title>
-    <sub-title lang="it">Benvenuti alle Hawaii</sub-title>
-    <desc lang="it">Giustino e Ciuffetto, alle Hawaii per la festa di Olivia, si dirigono verso un'isola per raccogliere delle orchidee da portare alla ragazza. La loro barca, però, viene spinta via dalle correnti.</desc>
-    <date>2011</date>
-    <country lang="it">CA</country>
   </programme>
   <programme channel="Frisbee.ch" start="20261230140500 +0000" stop="20261230142000 +0000">
     <title lang="it">Giust'in tempo</title>
@@ -48757,12 +48522,6 @@ Nisan per riuscire a parlarle. - -</desc>
     <date>2022</date>
     <country lang="it">IT</country>
     <episode-num system="onscreen">S1 E7</episode-num>
-  </programme>
-  <programme channel="Mezzo.ch" start="20261230123000 +0000" stop="20261230140000 +0000">
-    <title lang="fr">Berliner Philharmoniker, Kirill Gerstein, Kirill Petrenko: Waldbühne 2022</title>
-    <desc lang="fr">Kirill Petrenko dirige l'Orchestre philharmonique de Berlin dans une interprétation d'oeuvres de Lyadov, Kreisler, Moussorgski, Tchaïkovski et Rachmaninov, avec la participation du pianiste Kirill Gerstein.</desc>
-    <date>2022</date>
-    <country lang="fr">CA</country>
   </programme>
   <programme channel="Mezzo.ch" start="20261230140000 +0000" stop="20261230155000 +0000">
     <title lang="fr">Finale du concours international de piano Arthur-Rubinstein 2026</title>
